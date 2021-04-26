@@ -3,7 +3,9 @@
 In order to run the DK64 Randomizer program and patch your DK64 rom, you must have Python (version 3.6 or later) and Lua (version 5.1 or later) installed on your computer. You also must have a program called Beat downloaded to apply a BPS file to your DK64 rom for patching setup. (This only needs to be done one time, any subsequent games you generate from DK64 Randomizer will use the setup rom you generated the first time.)
 
 [Click here](https://www.python.org/downloads/) to go to the Python download page.
+
 [Click here](https://github.com/rjpcomputing/luaforwindows/releases) to go to the Lua download page.
+
 [Click here](https://www.romhacking.net/utilities/893/) to go to the Beat download page.
 
 If for whatever reason you are not able to install either Python or Lua on your computer, 5 BPS files with various settings have been pre-generated and included in the "Demo Patches" folder. You will still need Beat to apply these BPS files to your DK64 rom.
