@@ -14,7 +14,7 @@ If for whatever reason you are not able to install either Python or Lua on your 
 
 Once Python is installed, you can download the program from the [main code page](https://github.com/2dos/DK64-Randomizer) on GitHub, click the green "Code" button and then download the ZIP (or open one of the other listed methods if preferred). Double click "GUI.py" and the main window will open.
 
-The script currently has two tabs with various options to select from. Hover over the options for a description on what each one does. Once you are satisfied with the selected options, click "Generate Game" at the bottom of the window. A popup window will appear saying the game was generated if successful (or if you entered an invalid option, it will tell you why) and two files called "settings.asm" and "spoilerlog.txt" will appear in the root folder. Do not modify or open settings.asm; you can open spoilerlog.txt for an overview of the options you selected as well as the log of anything that was randomized.
+The script currently has two tabs with various options to select from. Hover over the options for a description on what each one does. Once you are satisfied with the selected options, click "Generate Game" at the bottom of the window. A popup window will appear saying the game was generated if successful (or if you entered an invalid option, it will tell you why) and two files called "settings.asm" and "spoilerlog.txt" will appear in the root folder. Do not modify or open settings.asm; you can open spoilerlog.txt for an overview of the options you selected as well as the log of anything that was randomized. Note that "settings.asm" and "spoilerlog.txt" get overwritten every time you use the program; save them as a different filename and/or move it to a different folder if you want to keep them archived on your computer.
 
 ## Set up your DK64 rom for patching
 
@@ -22,4 +22,4 @@ This step only needs to be done once. Using Beat, apply the file in the root fol
 
 ## Generate you randomized DK64 rom
 
-Run "ROM_Generator.py", which is located in the "asm2gs" folder. A Python terminal window will open. **Do not close this window. It will auto-close once the rom is generated.** A DK64 Randomizer rom will have appeared in the "asm2gs" folder. You can then load the rom using your desired emulator or console.
+Run "ROM_Generator.py", which is located in the "asm2gs" folder. A Python terminal window will open. **Do not close this window. It will auto-close once the rom is generated.** A DK64 Randomizer rom called "DK64_Randomizer.z64" will have appeared in the "asm2gs" folder. You can then load the rom using your desired emulator or console. Note that "DK64_Randomizer.z64" gets overwritten every time you use the program; save it as a different filename and/or move it to a different folder if you want to keep it archived on your computer.
