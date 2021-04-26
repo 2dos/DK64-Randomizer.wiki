@@ -14,7 +14,7 @@ The DK64 randomizer is likely to work on Wii U VC. Instructions on how to set up
 
 ## Bizhawk
 
-Bizhawk is the recommended emulator for any DK64 romhack due to having the overall best compatibility. The recommended versions specifically for DK64 is 1.11.5 to 1.13.2. Bizhawk setup will be added to the wiki soon.
+Bizhawk is the recommended emulator for any DK64 romhack due to having the overall best compatibility. The recommended versions specifically for DK64 is 1.11.5 to 1.13.2 (and any version in between). Bizhawk setup will be added to the wiki soon.
 
 # Unsupported / Not Recommended
 
