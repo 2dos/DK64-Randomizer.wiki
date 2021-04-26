@@ -26,5 +26,5 @@ The DK64 vanilla game was not released for Wii VC, therefore WAD injections will
 
 All versions of Project 64 are not recommended for DK64 randomizer due to [massive graphics bugs and void out issues](https://www.youtube.com/watch?v=NrBxIr4zSPA). We will not offer support for playing DK64 randomizer on Project 64 at this time.
 
-Any other emulators not listed will not be supported (such as Retroarch) will not be supported until more testing is done.
+Any other emulators not listed (such as Retroarch) will not be supported until more testing is done.
 
