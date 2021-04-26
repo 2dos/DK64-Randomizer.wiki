@@ -16,6 +16,10 @@ The DK64 randomizer is likely to work on Wii U VC. Instructions on how to set up
 
 Bizhawk is the recommended emulator for any DK64 romhack due to having the overall best compatibility. The recommended versions specifically for DK64 is 1.11.5 to 1.13.2 (and any version in between). Bizhawk setup will be added to the wiki soon.
 
+## Mupen64 Plus FZ (Android)
+
+Mupen64 Plus FZ is the recommended emulator if you are playing on Android. Mupen64 Plus FZ setup will be added to the wiki soon.
+
 # Unsupported / Not Recommended
 
 ## Wii
@@ -26,5 +30,5 @@ The DK64 vanilla game was not released for Wii VC, therefore WAD injections will
 
 All versions of Project 64 are not recommended for DK64 randomizer due to [massive graphics bugs and void out issues](https://www.youtube.com/watch?v=NrBxIr4zSPA). We will not offer support for playing DK64 randomizer on Project 64 at this time.
 
-Any other emulators not listed (such as Retroarch) will not be supported until more testing is done.
+Any other emulators not listed (such as Retroarch and other Mupen branches) will not be supported until more testing is done.
 
