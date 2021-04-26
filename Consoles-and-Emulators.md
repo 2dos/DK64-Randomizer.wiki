@@ -1,0 +1,26 @@
+The DK64 Randomizer is able to be played on many different consoles and emulators. We will list more emulators in here as we test them; both ones that are recommended and ones to avoid.
+
+## N64
+
+The DK64 Randomizer is confirmed to work with any Everdrive version 2.5 and above. This includes 2.5, 3, X5 and X7. No special setup is needed, just simply drop the ROM into its SD card and load it as normal.
+
+Everdrive version 2.0 and lower will likely not work. The 64drive likely works but has not been tested.
+
+## Wii U VC
+
+The DK64 randomizer is likely to work on Wii U VC. Instructions on how to set up a DK64 ROM injection will be added to the wiki soon.
+
+## Wii
+
+The DK64 vanilla game was not released for Wii VC, therefore WAD injections will not be supported. However, Not64 (the Wii N64 emulator) has been reported to work with DK64 romhacks and will require more testing before we can support it.
+
+## Bizhawk
+
+Bizhawk is the recommended emulator for any DK64 romhack due to having the overall best compatibility. Bizhawk setup will be added to the wiki soon.
+
+## Other N64 emulators
+
+All versions of Project 64 are not recommended for DK64 randomizer due to [massive graphics bugs and void out issues](https://www.youtube.com/watch?v=NrBxIr4zSPA). We will not offer support for playing DK64 randomizer on Project 64 at this time.
+
+Any other emulators not listed will not be supported (such as Retroarch) will not be supported until more testing is done.
+
