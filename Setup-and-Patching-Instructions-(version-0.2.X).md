@@ -29,4 +29,4 @@ Before running the script, install **Pip** with Python.
 
 The script currently has two tabs with various options to select from. Hover over the options for a description on what each one does. Once you are satisfied with the selected options, upload your DK64 ROM (can take Z64, N64 or V64 file types) and click "Generate Game" at the bottom of the window. A popup window will appear with a progress bar indicating that it's patching. Do not close the program until the popup window says it has completed the patching process. 
 
-Two files will generate: a Z64 file and a text file containing the spoiler log. They will also have the seed number appended to the end of the file name.  Nothing more needs to be done to the Z64 file, just run it with your preferred method of playing N64 games and enjoy!
+Either one or two files will generate: a Z64 file and a text file containing the spoiler log (if you selected the option to generate a log). They will also have the seed number appended to the end of the file name.  Nothing more needs to be done to the Z64 file, just run it with your preferred method of playing N64 games and enjoy!
