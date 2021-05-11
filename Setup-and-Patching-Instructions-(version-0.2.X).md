@@ -16,6 +16,7 @@ Before running the script, install **Pip** with Python.
  - If it says **pip X.X.X** (X being a version number), go to step 3.
  - If you get an unknown command error, install Pip by typing the following:
    `curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`
+
    `python3 get-pip.py`
 3. Set the CMD folder to the DK64 Randomizer folder by typing `cd (directory)`
  - Example: `cd C:\Users\2dos\Programs\DK64 Level Progression Randomizer\dk64-randomizer`
