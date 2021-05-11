@@ -15,6 +15,7 @@ Before running the script, install **Pip** with Python.
 2. Copy `pip --version` into the window and hit enter.
  - If it says **pip X.X.X** (X being a version number), go to step 3.
  - If you get an unknown command error, install Pip by typing the following:
+
    `curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`
 
    `python3 get-pip.py`
