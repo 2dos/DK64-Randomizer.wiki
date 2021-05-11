@@ -19,7 +19,7 @@ Before running the script, install **Pip** with Python.
    `curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`
 
    `python3 get-pip.py`
-3. Set the CMD folder to the DK64 Randomizer folder by typing `cd "(directory)"`
+3. Set the CMD folder to the DK64 Randomizer folder by typing `cd "directory"`
  - Example: `cd "C:\Users\2dos\Programs\DK64 Level Progression Randomizer\dk64-randomizer"`
 4. Copy `pip install -r requirements.txt` into the window and hit enter. If you set it to the correct folder, it will install the rest of the requirements needed to run the program.
 
