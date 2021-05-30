@@ -36,7 +36,7 @@ Mupen64 Plus FZ is the recommended emulator if you are playing on Android. Mupen
 
 ## Project 64 3.0
 
-Project 64 3.0 announced that it introduced several fixes specific to DK64. We will need players to test out DK64 randomizer on PJ 3.0
+PJ64 3.0 announced that it introduced several fixes specific to DK64. We will need players to test out DK64 randomizer on PJ64 3.0
 
 ## Retroarch (or other Mupen-based Emulators)
 
@@ -46,8 +46,8 @@ Mupen-based emulators such as Retroarch may or may not work well with DK64. We w
 
 ## Project 64 versions 0, 1 or 2
 
-Old versions of PJ64 have game breaking bugs such as graphical spiking and warping across the map. Please use 3.0 or above.
+Old versions of PJ64 have game breaking bugs such as random void outs and warping across the map. Please use 3.0 or above.
 
 ## Bizhawk
 
-Use the specific DK64 build of Bizhawk instead; you will not be able to save the game.
+Use the specific DK64 build of Bizhawk instead; you will not be able to save the game otherwise.
