@@ -1,8 +1,8 @@
-Welcome to the DK64-Randomizer wiki!
+## Welcome to the DK64-Randomizer wiki!
 
 Main website - https://dk64randomizer.com 
 
-We recommend reading these two articles before starting:
+## We recommend reading these two articles before starting:
 
 [Using the Program and Patching Information](https://github.com/2dos/DK64-Randomizer/wiki/Using-the-Program-and-Patching-Information)
 
