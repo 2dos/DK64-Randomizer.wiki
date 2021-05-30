@@ -18,11 +18,11 @@ The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up 
 
 At this time, the ONLY emulator the DK64 Randomizer we have tested properly is Bizhawk. DK64 has a special build of Bizhawk, which you can download [here](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-0.1). The game otherwise doesn't save on normal Bizhawk builds.
 
-The main issue with Bizhawk is a graphical spiking bug that hasn't been properly fixed, but does have a workaround. Go to Tools -> Cheat Code Converter, insert the following (the description can be whatever) and then hard reset the game:
+The main issue with Bizhawk is a graphical spiking bug that hasn't been properly fixed, but does have a workaround. Go to Tools -> Cheat Code Converter, insert the following 2 line cheat code (the description can be whatever) and then hard reset the game:
 
-`8161963C 0000
+`8161963C 0000`
 
-8161963E 0000`
+`8161963E 0000`
 
 # Needs Testing
 
