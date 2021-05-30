@@ -6,17 +6,22 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 The DK64 Randomizer is confirmed to work with any Everdrive version 2.5 and above. This includes 2.5, 3, X5 and X7. No special setup is needed, just simply drop the ROM into its SD card and load it as normal.
 
-Everdrive version 2.0 and lower will likely not work. The 64drive likely works but has not been tested.
+Everdrive version 2.0 and lower will likely not work due to early versions having various issues with DK64. 
+
+The 64drive likely works but has not been tested.
 
 ## Wii U VC
 
-The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up a DK64 ROM injection will be added to the wiki soon.
+The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up a Wii U VC inject can be found [on Ballaam's DK64 Practice ROM website](https://theballaam96.github.io/practicerom/install.html?guide=wii_inject).
 
 ## Emulator (PC) - Bizhawk DK64 Edition
 
-At this time, the ONLY emulator the DK64 Randomizer will officially support is Bizhawk. DK64 has a special build of Bizhawk, which you can download [here](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-0.1).
+At this time, the ONLY emulator the DK64 Randomizer we have tested properly is Bizhawk. DK64 has a special build of Bizhawk, which you can download [here](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-0.1). The game otherwise doesn't save on normal Bizhawk builds.
 
-As of the creation of this Wiki page, all other emulators, including all versions of Project 64, Mupen64, Retroarch and other standard versions of Bizhawk, have problems with the way DK64 is emulated. See "Other N64 Emulators"
+The main issue with Bizhawk is a graphical spiking bug that hasn't been properly fixed, but does have a workaround. Go to Tools -> Cheat Code Converter, insert the following (the description can be whatever) and then hard reset the game:
+
+`8161963C 0000`
+`8161963E 0000`
 
 # Needs Testing
 
@@ -28,10 +33,20 @@ The DK64 vanilla game was not released for Wii VC, therefore WAD injections will
 
 Mupen64 Plus FZ is the recommended emulator if you are playing on Android. Mupen64 Plus FZ setup will be added to the wiki soon. This emulator likely suffers from Mupen build issues with DK64, but will be the closest thing to accurate emulation for mobile players.
 
-# Unsupported / Not Recommended
+## Project 64 3.0
 
-## Other N64 emulators for PC
+Project 64 3.0 announced that it introduced several fixes specific to DK64. We will need players to test out DK64 randomizer on PJ 3.0
 
-All versions of Project 64 are not recommended for DK64 randomizer due to [massive graphics bugs and void out issues](https://www.youtube.com/watch?v=NrBxIr4zSPA). We will not offer support for playing DK64 randomizer on Project 64 at this time.
+## Retroarch (or other Mupen-based Emulators)
 
-Any other emulators not listed (such as Retroarch and other Mupen branches) will not be supported until more testing is done.
+Mupen-based emulators such as Retroarch may or may not work well with DK64. We will need players to test out DK64 randomizer on Retroarch and other Mupen emulators. Any emulators that have the graphical spiking bug as mentioned earlier that supports cheat codes should attempt the cheat code fix.
+
+# Do not use
+
+## Project 64 versions 0, 1 or 2
+
+Old versions of PJ64 have game breaking bugs such as graphical spiking and warping across the map. Please use 3.0 or above.
+
+## Bizhawk
+
+Use the specific DK64 build of Bizhawk instead; you will not be able to save the game.
