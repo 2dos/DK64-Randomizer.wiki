@@ -1,5 +1,6 @@
 Welcome to the DK64-Randomizer wiki!
 
-There's not much here at the moment, but you can currently view instructions for setting up and using the program [here](https://github.com/2dos/DK64-Randomizer/wiki/Setup-and-Patching-Instructions-(version-0.1)).
+We recommend reading these two articles before starting:
+[Using the Program and Patching Information](https://github.com/2dos/DK64-Randomizer/wiki/Using-the-Program-and-Patching-Information)
 
 More content will be added in the future as more features are added to the program.
