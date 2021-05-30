@@ -21,6 +21,7 @@ At this time, the ONLY emulator the DK64 Randomizer we have tested properly is B
 The main issue with Bizhawk is a graphical spiking bug that hasn't been properly fixed, but does have a workaround. Go to Tools -> Cheat Code Converter, insert the following (the description can be whatever) and then hard reset the game:
 
 `8161963C 0000
+
 8161963E 0000`
 
 # Needs Testing
