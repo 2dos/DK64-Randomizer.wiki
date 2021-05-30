@@ -10,6 +10,8 @@ The Japanese (NTSC-J) or European/Australian (PAL) versions do not work with the
 
 If you are patching on mobile, there is currently a bug that appends .txt to the end of the generated file. Simply remove the .txt portion from the file name and the ROM should work.
 
+**DK64randomizer.com does not contain or host any copyrighted material. As such, DK64randomizer.com will not provide you with a DK64 ROM.**
+
 ## Running DK64 Randomzier Locally
 
 [Python 3.6 or above](https://www.python.org/downloads/) is needed to run DK64 Randomizer locally. It does not matter which version you install.
