@@ -10,7 +10,7 @@ The Japanese (NTSC-J) or European/Australian (PAL) versions do not work with the
 
 If you are patching on mobile, there is currently a bug that appends .txt to the end of the generated file. Simply remove the .txt portion from the file name and the ROM should work.
 
-**DK64randomizer.com does not contain or host any copyrighted material. As such, DK64randomizer.com will not provide you with a DK64 ROM.**
+**DK64randomizer.com does not contain or host any copyrighted material. You MUST provide your own DK64 ROM.**
 
 ## Running DK64 Randomzier Locally
 
