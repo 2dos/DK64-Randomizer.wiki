@@ -24,6 +24,17 @@ The main issue with Bizhawk is a graphical spiking bug that hasn't been properly
 
 `8161963E 0000`
 
+## Project 64 3.0
+
+[https://www.pj64-emu.com/public-releases](Project 64 3.0) introduced several changes that fixed several problems with DK64 emulation that older versions had. By default, Project 64 should detect that Donkey Kong 64 is the game being played when a DK64 randomizer ROM is loaded. However, there are still adjustments that need to be made to make it fully playable with DK64 Randomizer. 
+
+1. Go to Options -> Settings to access the settings menu.
+2. **Uncheck** "Pause emulation when window is not active" and **uncheck** "Hide advanced settings."
+3. Click "Advanced." Change the "VI refresh rate" value to **1488**.
+4. Click "Plugins." Ensure "GLideN64" is the selected video plugin.
+5. Click "Config: DONKEY KONG 64." Change "Default save type" to **16-kbit EEPROM**.
+6. Click "Recompiler." **Uncheck** "Advanced block linking."
+
 # Needs Testing
 
 ## Wii - Not64
@@ -33,10 +44,6 @@ The DK64 vanilla game was not released for Wii VC, therefore WAD injections will
 ## Emulator (Android) - Mupen64 Plus FZ
 
 Mupen64 Plus FZ is the recommended emulator if you are playing on Android. Mupen64 Plus FZ setup will be added to the wiki soon. This emulator likely suffers from Mupen build issues with DK64, but will be the closest thing to accurate emulation for mobile players.
-
-## Project 64 3.0
-
-PJ64 3.0 announced that it introduced several fixes specific to DK64. We will need players to test out DK64 randomizer on PJ64 3.0
 
 ## Retroarch (or other Mupen-based Emulators)
 
