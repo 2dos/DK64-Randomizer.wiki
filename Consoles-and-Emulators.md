@@ -14,16 +14,6 @@ The 64drive likely works but has not been tested.
 
 The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up a Wii U VC inject can be found [on Ballaam's DK64 Practice ROM website](https://theballaam96.github.io/practicerom/install.html?guide=wii_inject).
 
-## Emulator (PC) - Bizhawk DK64 Edition
-
-At this time, the ONLY emulator the DK64 Randomizer we have tested properly is Bizhawk. DK64 has a special build of Bizhawk, which you can download [here](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-0.1). The game otherwise doesn't save on normal Bizhawk builds.
-
-The main issue with Bizhawk is a graphical spiking bug that hasn't been properly fixed, but does have a workaround. Go to Tools -> Cheat Code Converter, insert the following 2 line cheat code (the description can be whatever) and then hard reset the game:
-
-`8161963C 0000`
-
-`8161963E 0000`
-
 ## Project 64 3.0
 
 [Project 64 3.0](https://www.pj64-emu.com/public-releases) introduced several changes that fixed several problems with DK64 emulation that older versions had. By default, Project 64 should detect that Donkey Kong 64 is the game being played when a DK64 Randomizer ROM is loaded. However, there are still adjustments that need to be made to make it fully playable with DK64 Randomizer. 
@@ -35,15 +25,25 @@ The main issue with Bizhawk is a graphical spiking bug that hasn't been properly
 5. Click "Config: DONKEY KONG 64." Change "Default save type" to **16-kbit EEPROM**.
 6. Click "Recompiler." **Uncheck** "Advanced block linking."
 
+## Bizhawk (DK64 Edition)
+
+[Bizhawk (DK64 Edition)](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-0.1) is a special build of Bizhawk specifically for DK64 randomizer. The game otherwise doesn't save on normal Bizhawk builds.
+
+The main issue with Bizhawk is a graphical spiking bug that hasn't been properly fixed, but does have a workaround. Go to Tools -> Cheat Code Converter, insert the following 2 line cheat code (the description can be whatever) and then hard reset the game:
+
+`8161963C 0000`
+
+`8161963E 0000`
+
+## Emulator (Android) - Mupen64 Plus FZ
+
+Mupen64 Plus FZ is the recommended emulator if you are playing on Android. Mupen64 Plus FZ setup will be added to the wiki soon. This emulator likely suffers from Mupen build issues with DK64, but will be the closest thing to accurate emulation for mobile players.
+
 # Needs Testing
 
 ## Wii - Not64
 
 The DK64 vanilla game was not released for Wii VC, therefore WAD injections will not be supported. However, Not64 (the Wii N64 emulator) has been reported to work with DK64 romhacks and will require more testing before we can support it. This emulator likely suffers from Mupen build issues with DK64, but will be the closest thing to accurate emulation for Wii players.
-
-## Emulator (Android) - Mupen64 Plus FZ
-
-Mupen64 Plus FZ is the recommended emulator if you are playing on Android. Mupen64 Plus FZ setup will be added to the wiki soon. This emulator likely suffers from Mupen build issues with DK64, but will be the closest thing to accurate emulation for mobile players.
 
 ## Retroarch (or other Mupen-based Emulators)
 
