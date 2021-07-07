@@ -27,13 +27,7 @@ The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up 
 
 ## Bizhawk (DK64 Edition)
 
-[Bizhawk (DK64 Edition)](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-0.1) is a special build of Bizhawk specifically for DK64 randomizer. The game otherwise doesn't save on normal Bizhawk builds.
-
-The main issue with Bizhawk is a graphical spiking bug that hasn't been properly fixed, but does have a workaround. Go to Tools -> Cheat Code Converter, insert the following 2 line cheat code (the description can be whatever) and then hard reset the game:
-
-`8161963C 0000`
-
-`8161963E 0000`
+[Bizhawk (DK64 Edition)](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-1.0) is a special build of Bizhawk specifically for DK64 randomizer. The game otherwise doesn't save on normal Bizhawk builds.
 
 ## Emulator (Android) - Mupen64 Plus FZ
 
