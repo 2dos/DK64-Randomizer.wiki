@@ -29,10 +29,6 @@ The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up 
 
 [Bizhawk (DK64 Edition)](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-1.0) is a special build of Bizhawk specifically for DK64 randomizer. The game otherwise doesn't save on normal Bizhawk builds.
 
-## Emulator (Android) - Mupen64 Plus FZ
-
-Mupen64 Plus FZ is the recommended emulator if you are playing on Android. Mupen64 Plus FZ setup will be added to the wiki soon. This emulator likely suffers from Mupen build issues with DK64, but will be the closest thing to accurate emulation for mobile players.
-
 # Needs Testing
 
 ## Wii - Not64
@@ -49,6 +45,6 @@ Mupen-based emulators such as Retroarch may or may not work well with DK64. We w
 
 Old versions of PJ64 have game breaking bugs such as random void outs and warping across the map. Please use 3.0 or above.
 
-## Bizhawk
+## Bizhawk, or any other Mupen-based Emulator
 
-Use the specific DK64 build of Bizhawk instead; you will not be able to save the game otherwise.
+Use the specific DK64 build of Bizhawk instead; you will not be able to save the game otherwise and will likely experience game-affecting graphical glitches.
