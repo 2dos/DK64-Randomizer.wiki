@@ -8,7 +8,7 @@ The DK64 Randomizer is confirmed to work with any Everdrive version 2.5 and abov
 
 Everdrive version 2.0 and lower will likely not work due to early versions having various issues with DK64. 
 
-ED64 (the spinoff Everdrive not built by Krikzz), which will boot and run the game, has experienced excessive crashing issues in testing. Your mileage may vary.
+ED64 Plus (the spinoff Everdrive not built by Krikzz), which will boot and run the game, has experienced excessive crashing issues in testing. Your mileage may vary.
 
 The 64drive likely works but has not been tested.
 
