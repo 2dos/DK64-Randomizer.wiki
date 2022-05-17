@@ -31,9 +31,9 @@ The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up 
 
 `[DONKEY KONG 64-C:45]
 Alt Identifier=69696969-69696969-C:45
-RDRAM Size=8
+RDRAM Size=8`
 
-[69696969-69696969-C:45]
+`[69696969-69696969-C:45]
 Internal Name=DONKEY KONG 64
 Status=Compatible
 Counter Factor=1
