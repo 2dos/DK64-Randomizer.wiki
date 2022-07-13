@@ -11,7 +11,8 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 
 ## Japes
 
-# DK (15)
+<details>
+<summary>DK (15)</summary>
 
 Just after the first gate inside the first tunnel. (3)
 ![DK Japes First Cave Entrance](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/1%20Japes/Donkey/first_cave_entrance.png)
@@ -30,5 +31,7 @@ In the tunnel in the middle/right of the main area by the Kasplat. (1)
 
 In the rainy area behind Cranky's in the coconut gun-locked cage with the Rambi crate. (3)
 ![DK Japes Rambi](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/1%20Japes/Donkey/by_rambi.png)
+
+</details>
 
 Special thanks to user **OnlySpaghettiCode** for the images of the coin locations!
