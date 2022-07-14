@@ -1,4 +1,4 @@
-This wiki page lists all the banana coin locations in the vanilla game along with pictures to help you out with your randomized adventure! _Special thanks to **OnlySpaghettiCode** for the images of the coin locations!_
+This wiki page lists all the banana coin locations in the vanilla game along with pictures to help you out with your randomized adventure! Note that a few coin locations have slightly different requirements than the vanilla game, as some requirements for specific areas have been slightly altered for better playability. _Special thanks to **OnlySpaghettiCode** for the images of the coin locations!_
 
 **Single Coin Totals**
 * DK: 99
@@ -113,4 +113,48 @@ In the beehive area behind Tiny's Mini Monkey tree stump. _Requires collecting t
 
 In the main area on the right side, outside of Lanky's zinger cave. _Requires **Orangstand** to climb the hill or a well-timed DK kick jump from the closest tree to the top of the hill or Tiny's **Pony Tail Twirl** from the closest tree to the top of the hill._
 ![Dirt Patch Japes](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/1%20Japes/dirt.png)
+</details>
+
+## Aztec
+
+<details>
+<summary>DK (18)</summary>
+
+Inside the first tunnel behind the coconut switch door. _Requires **Coconut Gun** to open the door._ (3)
+![DK Aztec First Tunnel](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Donkey/by_entrance.png)
+
+In the first open area in front of the llama cage. (2)
+![DK Aztec Llama](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Donkey/by_llama.png)
+
+Inside the second tunnel by the giant bolder. _Requires **Guitar Gazump** to access the second tunnel._ (3)
+![DK Aztec Second Tunnel](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Donkey/by_chunky_rock.png)
+
+In the second open area by the tag barrel close to Snide's HQ. _Requires **Guitar Gazump** to access the second tunnel._ (3)
+![DK Aztec Snide's HQ](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Donkey/by_tag_barrel.png)
+
+In the llama temple on the right side up the first set of stairs. _Requires **Guitar Gazump** to access the second tunnel and either **Coconut Gun**, **Feather Bow** or **Grape Shooter** to enter the llama temple._ (5)
+![DK Aztec Llama Temple](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Donkey/llama_temple.png)
+
+Inside DK's 5 Door Temple by the second coconut switch.  _Requires **Guitar Gazump** to access the second tunnel, **Rocketbarrel Boost** to spawn the spinning tower, **Peanut Popguns** to feed the tower and **Coconut Gun** to enter the temple._ (2)
+![DK Aztec 5 Door Temple](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Donkey/5door.png)
+</details>
+
+<details>
+<summary>Diddy (17)</summary>
+
+In the first open area in front of the temple surrounding warp 2. (5)
+![Diddy Aztec Warp 2](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Diddy/outside_first_temple.png)
+
+In the domed temple on the Guitar Gazump pad. _Requires **Peanut Popguns** to access the temple and to spawn the bridge to the pad._ (1)
+![Diddy Aztec Guitar Pad](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Diddy/first_temple_guitar_pad.png)
+
+In the domed temple next to the kong cage. _Requires **Peanut Popguns** to access the temple. If tag anywhere is enabled, **Grape Shooter**, **Feather Bow** or **Pineapple Launcher** can also be used to access the temple._ (5)
+![Diddy Aztec Kong Cage](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Diddy/first_temple_by_kong.png)
+
+Inside the second tunnel by the caged bonus barrel. _Requires **Guitar Gazump** to access the second tunnel._ (4)
+![Diddy Aztec Bonus Barrel](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Diddy/chunky_cage.png)
+
+Inside Diddy's 5 Door Temple. One coin is at the end of the first left path, the other on the second right path.  _Requires **Guitar Gazump** to access the second tunnel, **Rocketbarrel Boost** to spawn the spinning tower and **Peanut Popguns** to feed the tower and to enter the temple._ (2)
+![Diddy Aztec 5 Door Temple 1](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Diddy/5door_1.png)
+![Diddy Aztec 5 Door Temple 2](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Diddy/5door_2.png)
 </details>
