@@ -158,3 +158,22 @@ Inside Diddy's 5 Door Temple. One coin is at the end of the first left path, the
 ![Diddy Aztec 5 Door Temple 1](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Diddy/5door_1.png)
 ![Diddy Aztec 5 Door Temple 2](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Diddy/5door_2.png)
 </details>
+
+<details>
+<summary>Lanky (17)</summary>
+
+In the domed temple next to the left of the exit door when facing it. _Requires **Grape Shooter** to access the temple. If tag anywhere is enabled, **Peanut Popguns**, **Feather Bow** or **Pineapple Launcher** can also be used to access the temple._ (3)
+![Lanky Aztec Domed Temple](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Lanky/first_temple_right.png)
+
+Inside the second tunnel by Cranky's Lab. _Requires **Guitar Gazump** to access the second tunnel._ (4)
+![Lanky Aztec Cranky](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Lanky/by_cranky.png)
+
+In the second open area surrounding warp 4 by Funky's Store. _Requires **Guitar Gazump** to access the second tunnel._ (5)
+![Lanky Aztec Funky](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Lanky/by_funky.png)
+
+In the second open area behind the 5 Door Temple, one in each of the alcoves. _Requires **Guitar Gazump** to access the second tunnel._ (3)
+![Lanky Aztec 5 Door Temple Back](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Lanky/temple_alcoves.png)
+
+In the llama temple at the top of the back area in the puzzle room. Defeat the enemies to spawn vines to reach the coins. _Requires **Guitar Gazump** to access the second tunnel and **Grape Shooter** to enter the llama temple as well as access the puzzle area._ (2)
+![Lanky Aztec Llama Temple](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/Lanky/llama_temple.png)
+</details>
