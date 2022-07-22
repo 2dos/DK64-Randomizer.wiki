@@ -76,7 +76,7 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 </details>
 
 <details>
-<summary>In various spots of the Diddy mine area. <i>Requires <b>Peanut Popguns</b> to enter the mountain, while the last coin requires <b>Chimpy Charge**</b>.</i> (4)</summary>
+<summary>In various spots of the Diddy mine area. <i>Requires <b>Peanut Popguns</b> to enter the mountain, while the last coin requires <b>Chimpy Charge</b>.</i> (4)</summary>
 
 ![Diddy Japes Mine 1](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/1%20Japes/Diddy/mine_1.png)
 ![Diddy Japes Mine 2](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/1%20Japes/Diddy/mine_2.png)
