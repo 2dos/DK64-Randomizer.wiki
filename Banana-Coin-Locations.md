@@ -400,3 +400,65 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 ![Dirt Patch Aztec 2](https://github.com/2dos/DK64-Randomizer/blob/dev/static/wiki/BananaCoins/2%20Aztec/dirt_2.png)
 </details>
 </details>
+
+# Template
+
+<details>
+<summary><h3>DK</h3></summary>
+
+<details>
+<summary>DK Coin Location</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Diddy</h3></summary>
+
+<details>
+<summary>Diddy Coin Location</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Lanky</h3></summary>
+
+<details>
+<summary>Lanky Coin Location</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Tiny</h3></summary>
+
+<details>
+<summary>Tiny Coin Location</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Chunky</h3></summary>
+
+<details>
+<summary>Chunky Coin Location</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Dirt Patch</h3></summary>
+
+<details>
+<summary>Dirt PatchLocation</summary>
+
+
+</details>
+</details>
