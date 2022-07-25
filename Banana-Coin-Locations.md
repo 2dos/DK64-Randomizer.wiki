@@ -405,6 +405,193 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 </details>
 </details>
 
+# Factory
+
+<details>
+<summary><h3>DK (13)</h3></summary>
+
+<details>
+<summary>At the bottom of the pole to the left of the entrance. (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the Testing Room on the steps. (3)</summary>
+
+
+</details>
+
+<details>
+<summary>By the number puzzle in the Testing Room area in one of the far corners. (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the R&D area next to Tiny's car race entrance. (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the power shed in the Storage Room. <i>Requires the <b>Coconut Gun</b> to enter the shed.</i> (1)</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Diddy (18)</h3></summary>
+
+<details>
+<summary>In the Storage Room on a ledge reachable by a Simian Spring pad. <i>Requires <b>Simian Spring</b>.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>Around the top of the pole that leads to Snide's HQ. From the entrance, head right, climb the pole, then left. (5)</summary>
+
+
+</details>
+
+<details>
+<summary>Around the bottom of the pole connecting the Testing Room and R&D area. (5)</summary>
+
+
+</details>
+
+<details>
+<summary>Around the top of the hole connecting the R&D area and Storage Room. (5)</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Lanky (18)</h3></summary>
+
+<details>
+<summary>In the Storage Room on the boxes leading to Cranky's Lab and Candy's Store. (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the Testing Room behind the boxes by the tag barrel. (4)</summary>
+
+
+</details>
+
+<details>
+<summary>Around the top of the pole connecting the Testing Room and R&D area. (5)</summary>
+
+
+</details>
+
+<details>
+<summary>Inside the central machine in the Production Room. <i>Requires the <b>Coconut Gun</b> and <b>Gorilla Grab</b> to turn on the Production Room.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the Production Room next to the high W4 on the lifts. <i>Requires the <b>Coconut Gun</b> and <b>Gorilla Grab</b> to turn on the Production Room.</i> (3)</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Tiny (18)</h3></summary>
+
+<details>
+<summary>Around the pole in the Storage Room by the Kasplat. (5)</summary>
+
+
+</details>
+
+<details>
+<summary>Around the bottom of the pole to the right of the entrance. (5)</summary>
+
+
+</details>
+
+<details>
+<summary>In the Production Room around the high W4. <i>Requires the <b>Coconut Gun</b> and <b>Gorilla Grab</b> to turn on the Production Room.</i> (5)</summary>
+
+</details>
+
+<details>
+<summary>At the top of the Production Room up the conveyer belts and after the bonus barrel. <i>Requires the <b>Coconut Gun</b> and <b>Gorilla Grab</b> to turn on the Production Room and <b>Pony Tail Twirl</b> to reach the platform.</i> (3)</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Chunky (28)</h3></summary>
+
+<details>
+<summary>Around the top of the pole to the left of the entrance. (5)</summary>
+
+
+</details>
+
+<details>
+<summary>In the Storage Room around W1. (5)</summary>
+
+
+</details>
+
+<details>
+<summary>By the bonus barrel close to the DK Arcade machine. <i>Requires <b>Primape Punch</b> to knock down the gate</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>By the bonus barrel close to the DK Arcade machine. <i>Requires <b>Primate Punch</b> to knock down the gate.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>Around W3 next to Snide's HQ. (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the Testing Room in various holes in the walls. (4)</summary>
+
+
+</details>
+
+<details>
+<summary>In the R&D area underneath the grating in the hallway. <i>Requires <b>Gorilla Grab</b> to open the grates in the hallway.</i> (4)</summary>
+
+
+</details>
+
+<details>
+<summary>In the Production Room around the center machine about halfway up. <i>Requires the <b>Coconut Gun</b> and <b>Gorilla Grab</b> to turn on the Production Room.</i> (4)</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Dirt Patch</h3></summary>
+
+<details>
+<summary>In Chunky's dark moving platforms room next to the Storage Room. <i>Requires <b>Primate Punch</b> to knock down the gate.</i></summary>
+
+
+</details>
+</details>
+
 # Template
 
 <details>
@@ -461,7 +648,7 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 <summary><h3>Dirt Patch</h3></summary>
 
 <details>
-<summary>Dirt PatchLocation</summary>
+<summary>Dirt Patch Location</summary>
 
 
 </details>
