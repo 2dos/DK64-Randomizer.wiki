@@ -9,6 +9,10 @@ This wiki page lists all the banana coin locations in the vanilla game along wit
 
 Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each_ kong, 80 additional coins per kong in total.
 
+**Table of Contents**
+1. [Japes](https://github.com/2dos/DK64-Randomizer/wiki/Banana-Coin-Locations#japes)
+2. [Aztec](https://github.com/2dos/DK64-Randomizer/wiki/Banana-Coin-Locations#aztec)
+
 # Japes
 
 <details>
