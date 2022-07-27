@@ -12,6 +12,7 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 **Table of Contents**
 1. [Japes](https://github.com/2dos/DK64-Randomizer/wiki/Banana-Coin-Locations#japes)
 2. [Aztec](https://github.com/2dos/DK64-Randomizer/wiki/Banana-Coin-Locations#aztec)
+3. [Factory](https://github.com/2dos/DK64-Randomizer/wiki/Banana-Coin-Locations#factory)
 
 # Japes
 
@@ -73,7 +74,7 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 <details>
 <summary>In the main area taking the cannon up to the kong cage. (2)</summary>
 
-### Image Needed
+**Image Needed**
 </details>
 
 <details>
@@ -376,7 +377,7 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 <details>
 <summary>In the second open area behind the big door close to Funky's Shop next to the DK bonus barrel. <i>Requires <b>Guitar Gazump</b> to access the second tunnel, either <b>Coconut Gun</b>, <b>Feather Bow</b> or <b>Grape Shooter</b> to enter the llama temple and DK to simian slam the switch to open the big door. <b>Strong Kong</b> may be needed to make it to the bonus barrel if you only have one melon of health.</i> (4)</summary>
 
-### [Image Needed]
+**Image Needed**
 </details>
 
 <details>
