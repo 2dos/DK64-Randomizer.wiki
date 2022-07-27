@@ -593,6 +593,104 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 </details>
 </details>
 
+# Galleon
+
+<details>
+<summary><h3>DK (12)</h3></summary>
+
+<details>
+<summary>On the barrel blast course itself. <i>Requires <b>Baboon Blast</b> and <b>Coconut Gun</b> to access the lighthouse area.</i> (2)</summary>
+
+
+</details>
+
+<details>
+<summary>Above the water in the sunken ships area on a plank to the right of the entrance gate. <i>Requires high water, <b>Peanut Popguns</b> to access the sunken ships area and <b>Coconut Gun</b> to access the lighthouse area.</i> (4)</summary>
+
+
+</details>
+
+<details>
+<summary>In DK's 5 door ship in the back right. <i>Requires <b>Peanut Popguns</b> to access the sunken ships area and <b>Bongo Blast</b> to open the ship door.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In a chest by the 5 door ship. <i>Requires <b>Peanut Popguns</b> to access the sunken ships area and Lanky to transform into Enguarde to break the chest.</i> (3)</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Diddy (15)</h3></summary>
+
+<details>
+<summary>Around Cranky's Lab. (5)</summary>
+
+
+</details>
+
+<details>
+<summary>Around the instrument cactus base in the water in the sunken ships area. <i>Requires <b>Peanut Popguns</b> to access the sunken ships area.</i> (4)</summary>
+
+
+</details>
+
+<details>
+<summary>On the seal cage in the lighthouse area. <i>Requires <b>Coconut Gun</b> to access the lighthouse area and <b>Rocketbarrel Boost</b> to reach the cage.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In a chest in the sunken ship area underneath Candy's Shop. <i>Requires <b>Peanut Popguns</b> to access the sunken ships area and Lanky to transform into Enguarde to break the chest.</i> (3)</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Lanky</h3></summary>
+
+<details>
+<summary>Lanky Coin Location</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Tiny</h3></summary>
+
+<details>
+<summary>Tiny Coin Location</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Chunky</h3></summary>
+
+<details>
+<summary>Chunky Coin Location</summary>
+
+
+</details>
+</details>
+
+<details>
+<summary><h3>Dirt Patch</h3></summary>
+
+<details>
+<summary>Dirt Patch Location</summary>
+
+
+</details>
+</details>
+
 # Template
 
 <details>
