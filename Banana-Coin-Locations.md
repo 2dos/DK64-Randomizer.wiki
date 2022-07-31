@@ -759,7 +759,7 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 </details>
 
 <details>
-<summary>In the lighthouse area inside the K Rool Ship on the barrels. <i>Requires <b>Coconut Gun</b> to access the lighthouse area, <b>Gorilla Grab</b> to spawn the ship and <p>Primate Punch</b> to access the barrels in the ship.</i> (3)</summary>
+<summary>In the lighthouse area inside the K Rool Ship on the barrels. <i>Requires <b>Coconut Gun</b> to access the lighthouse area, <b>Gorilla Grab</b> to spawn the ship and <b>Primate Punch</b> to access the barrels in the ship.</i> (3)</summary>
 
 
 </details>
