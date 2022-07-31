@@ -190,7 +190,7 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 </details>
 
 <details>
-<summary><h3>Dirt Patch (x1)</h3></summary>
+<summary><h3>Dirt Patch (1)</h3></summary>
 
 <details>
 <summary>In the main area on the right side, outside of Lanky's zinger cave. <i>Requires <b>Orangstand</b> to climb the hill or a well-timed DK kick jump from the closest tree to the top of the hill or Tiny's <b>Pony Tail Twirl</b> from the closest tree to the top of the hill.</i></summary>
@@ -391,7 +391,7 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 </details>
 
 <details>
-<summary><h3>Dirt Patch (x2)</h3></summary>
+<summary><h3>Dirt Patch (2)</h3></summary>
 
 <details>
 <summary>In the first open area under the tag barrel.</summary>
@@ -584,7 +584,7 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 </details>
 
 <details>
-<summary><h3>Dirt Patch</h3></summary>
+<summary><h3>Dirt Patch (1)</h3></summary>
 
 <details>
 <summary>In Chunky's dark moving platforms room next to the Storage Room. <i>Requires <b>Primate Punch</b> to knock down the gate.</i></summary>
@@ -652,40 +652,136 @@ Plus 16 dirt patches with rainbow coins. One rainbow coin gives 5 coins to _each
 </details>
 
 <details>
-<summary><h3>Lanky</h3></summary>
+<summary><h3>Lanky (16)</h3></summary>
 
 <details>
-<summary>Lanky Coin Location</summary>
+<summary>In the lighthouse area under the water by the Enguarde crate. <i>Requires <b>Coconut Gun</b> to access the lighthouse area.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the lighthouse area under the water beyond the Enguarde wall on the left. <i>Requires <b>Coconut Gun</b> to access the lighthouse area.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the sunken ships area under the water in a chest. <i>Requires <b>Peanut Popguns</b> to access the sunken ships area.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In Lanky's 5 door ship under the desk. <i>Requires <b>Peanut Popguns</b> to access the sunken ships area and <b>Trombone Tremor</b> to open the 5 door ship.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In Lanky's 2 door ship in 3 chests and tunnel before the GB. <i>Requires <b>Peanut Popguns</b> to access the sunken ships area.</i> (4)</summary>
 
 
 </details>
 </details>
 
 <details>
-<summary><h3>Tiny</h3></summary>
+<summary><h3>Tiny (20)</h3></summary>
 
 <details>
-<summary>Tiny Coin Location</summary>
+<summary>In the cannon room by the start of the level in the water to the right. <i>Requires <b>Pineapple Launcher</b> to open the gate.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the lighthouse area under the water outside the mermaid palace. <i>Requires <b>Coconut Gun</b> to access the lighthouse area.</i> (5)</summary>
+
+
+</details>
+
+<details>
+<summary>In the mermaid palace. <i>Requires <b>Coconut Gun</b> to access the lighthouse area and <b>Mini Monkey</b> to enter the mermaid palace.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In Tiny's 5 door ship in a cell opposite the exit. <i>Requires <b>Peanut Popguns</b> to access the sunken ships area and <b>Saxaphone Slam</b> to open the 5 door ship.</i> (2)</summary>
+
+
+</details>
+
+<details>
+<summary>In a chest by the 5 door ship. <i>Requires <b>Peanut Popguns</b> to access the sunken ships area and Lanky to transform into Enguarde to break the chest.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the giant chest around the center gold coin pile. <i>Requires <b>Peanut Popguns</b> to access the sunken ships area, Lanky to transform into Enguarde to unlock the treasure room and <b>Mini Monkey</b> to enter the giant chest.</i> (4)</summary>
 
 
 </details>
 </details>
 
 <details>
-<summary><h3>Chunky</h3></summary>
+<summary><h3>Chunky (28)</h3></summary>
 
 <details>
-<summary>Chunky Coin Location</summary>
+<summary>In the cannon room by the start of the level beyond the gate. <i>Requires <b>Pineapple Launcher</b> to open the gate.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the tunnel opposite of Cranky's leading to Chunky's chest GB. (3)</summary>
+
+
+</details>
+
+<details>
+<summary>By the lighthouse around W1. <i>Requires <b>Coconut Gun</b> to access the lighthouse area.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the lighthouse area under the water by the tag barrel closest to the mermaid palace. <i>Requires <b>Coconut Gun</b> to access the lighthouse area.</i> (5)</summary>
+
+
+</details>
+
+<details>
+<summary>In the lighthouse area under the water at the bottom of the deep hole. <i>Requires <b>Coconut Gun</b> to access the lighthouse area.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the lighthouse area inside the K Rool Ship on the barrels. <i>Requires <b>Coconut Gun</b> to access the lighthouse area, <b>Gorilla Grab</b> to spawn the ship and <p>Primate Punch</b> to access the barrels in the ship.</i> (3)</summary>
+
+
+</details>
+
+<details>
+<summary>In the sunken ships area on top of the instrument cactus by Funky's shop. <i>Requires <b>Peanut Popguns</b> to access the lighthouse area.</i> (5)</summary>
+
+
+</details>
+
+<details>
+<summary>In Chunky's 5 door ship. <i>Requires <b>Coconut Gun</b> to access the lighthouse area, <b>Triangle Trample</b> to open the 5 door ship and <b>Peanut Popguns</b> to access the lighthouse area.</i> (3)</summary>
 
 
 </details>
 </details>
 
 <details>
-<summary><h3>Dirt Patch</h3></summary>
+<summary><h3>Dirt Patch (1)</h3></summary>
 
 <details>
-<summary>Dirt Patch Location</summary>
+<summary>Inside the lighthouse in the back of the room at the bottom. <i>Requires <b>Coconut Gun</b> to access the lighthouse area.</i></summary>
 
 
 </details>
