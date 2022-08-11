@@ -1,4 +1,5 @@
 # Version 1.1
+**NOTE**: This version is still in development. The following lists may grow, shrink or change based on development.
 ## Misc Changes
 The following changes are implemented if **Misc Changes** are enabled:
 
