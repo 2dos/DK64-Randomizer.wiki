@@ -35,10 +35,11 @@ The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up 
 
 [Project 64 3.0](https://www.pj64-emu.com/public-releases) introduced several changes that fixed several problems with DK64 emulation that older versions had. By default, Project 64 should detect that Donkey Kong 64 is the game being played when a DK64 Randomizer ROM is loaded. However, there are still adjustments that need to be made to make it fully playable with DK64 Randomizer. 
 
-1. Go to Options -> Settings to access the settings menu.
+1. Go to Options -> Configurations to access the settings menu.
 2. **Uncheck** "Pause emulation when window is not active" and **uncheck** "Hide advanced settings."
 3. Click "Plugins." Ensure "GLideN64" is the selected video plugin.
-4. Navigate to the Project64 3.0 directory on your computer (usually in the C drive in the Program Files x86 folder). Go to the Config directory and open _Project64.rdb_ in notepad or another text editor. Add the following code to the bottom of this file:
+4. Close Project64.
+5. Navigate to the Project64 3.0 directory on your computer (usually in the C drive in the Program Files x86 folder). Go to the Config directory and open _Project64.rdb_ in notepad or another text editor. Add the following code to the bottom of this file:
 
 ```
 [DONKEY KONG 64-C:45]
