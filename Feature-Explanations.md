@@ -58,7 +58,7 @@ The following puzzles have their solutions randomized in some manner if the **Ra
 - Mad Jack and Pufftoss skips phase 2 and 4
 - Dogadon 2 skips the Shockwave phase and his health has been lowered by 1/3 for the punch section
 - Army Dillo 2 has phase 2 removed
-- Kut Out only requires 2 gits per phase
+- Kut Out only requires 2 hits per phase
 - DK and Chunky Phase skip the 3rd phase of their respective fight
 - Diddy and Lanky phase only require 3 hits
 - Tiny Phase skips you being pulled out of the shoe after finishing toes 1 and 3
