@@ -35,7 +35,7 @@
 - **Shorter Bosses**: Ever feel like the boss fights are annoyingly long? With this option, you can shorten the boss fights to be roughly a minute shorter. Changes to the boss fights with this setting can be found on [the wiki](https://github.com/2dos/DK64-Randomizer/wiki/Feature-Explanations#shorter-bosses).
 
 ### Quality of Life Upgrades
-- **Troff 'n' Scoff Indicator**: An audio and visual indicator is added for when you reach the required colored banana count for Troff N' Scoff in a level
+- **Troff 'n' Scoff Indicator**: An audio indicator is added for when you reach the required colored banana count for Troff N' Scoff in a level
 - **Auto Key Turn Ins**: Keys are automatically turned in without having to return to K. Lumsy, opening lobbies instantly.
 - **Fast Warps**: The bananaport animation is sped up significantly.
 - **D-Pad Display**: Icons will appear on your HUD showing who you can tag to, what ammo you currently have toggled, or functionality to show your current blueprint & total colored banana count.
