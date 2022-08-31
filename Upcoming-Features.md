@@ -5,7 +5,7 @@
 - **New Website UI**: Revamped UI scales better on various screen sizes. The spoiler log has also had a revamp to be easier to interpret for everyone.
 - **Getting Started**: New Getting Started tab dedicated to applying presets and providing resources.
 - **Setting Strings**: Settings Strings for exporting and importing settings.
-- **ROM Caching**: Your ROM will be cached by the website after uploading it. No more choosing your ROM file every time you enter the site.
+- **Caching**: Your ROM will be cached by the website after uploading it. No more choosing your ROM file every time you enter the site. Additionally, the past 10 seeds generated will also be cached.
 - **Cosmetics**: You can now select your own cosmetics after applying a patch file.
 - **Code Alert**: If the randomizer code has been updated since you loaded the site, the website will produce an alert to let you know of this.
 - **Performance Updates**: Generally improved performance, load times, and responsiveness.
