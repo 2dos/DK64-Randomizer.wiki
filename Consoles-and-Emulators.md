@@ -39,8 +39,9 @@ The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up 
 2. **Uncheck** "Pause emulation when window is not active" and **uncheck** "Hide advanced settings."
 3. Click "Plugins." Ensure "GLideN64" is the selected video plugin.
 4. Close Project64.
-5. Navigate to the Project64 3.0 directory on your computer (usually in the C drive in the Program Files x86 folder). Go to the Config directory and open _Project64.rdb_ in notepad or another text editor. Add the following code to the bottom of this file:
+5. Navigate to the Project64 3.0 directory on your computer (usually in the C drive in the Program Files x86 folder). Go to the Config directory and open _Project64.rdb_ in the [RDB Editor Webpage](https://dev.dk64randomizer.com/rdb_editor). Save the output file as _Project64.rdb_, overwriting your old file.
 
+For transparency purposes, the editor adds the following text to the bottom of the file and saves it to the right format:
 ```
 [DONKEY KONG 64-C:45]
 Alt Identifier=69696969-69696969-C:45
