@@ -1,5 +1,5 @@
 # V1.5
-### Fresh Website
+## Fresh Website
 - **New Presets**: Season 1 Level Order Race Settings (aka Spike's settings) preset has been added, as well as a preset with just the quality of life changes offered by the randomizer.
 - **New Website UI**: Revamped UI scales better on various screen sizes. The spoiler log has also had a revamp to be easier to interpret for everyone.
 - **Getting Started**: New Getting Started tab dedicated to applying presets and providing resources.
@@ -9,7 +9,7 @@
 - **Code Alert**: If the randomizer code has been updated since you loaded the site, the website will produce an alert to let you know of this.
 - **Performance Updates**: Generally improved performance, load times, and responsiveness.
 
-### New Randomizers
+## New Randomizers
 - **Dirt Patch Location Shuffling**: This shuffles dirt patch locations across the seed while keeping the distribution between levels consistent.
 - **Shop Location Shuffling**: Candy's shop in Factory might be at Snide's instead. Shops are only shuffled within levels so you don't get multiple of one shop.
 - **Cross Kong Purchases**: Any Kong can buy any other Kong's moves. For example, you might have Chunky purchasing Rocketbarrel.
@@ -19,7 +19,7 @@
 - **Crown Randomizer**: Crown enemies have been decoupled from the enemy randomizer and have multiple difficulties to pick from.
 - **Randomize Pickups**: Pickups (ammo, crystal coconuts, oranges, etc.) are randomized. There is a weighting to it so not everything ends up as film.
 
-### New Options
+## New Options
 - **Activate Bananaports**: Either the Isles warps or all warps are activated from the start of the seed. The logic does take this into account.
 - **Shuffle Puzzle Solutions**: Various puzzles throughout the game have been randomized. See [the wiki](https://github.com/2dos/DK64-Randomizer/wiki/Feature-Explanations#puzzle-solution-randomizer) for a full list.
 - **Extreme Prices**: Prices so high you must start with shockwave!
@@ -33,7 +33,7 @@
 - **Hard Bosses**: Some bosses will get a little bit harder or require you to fight them with unusual Kongs.
 - **Shorter Bosses**: Ever feel like the boss fights are annoyingly long? With this option, you can shorten the boss fights to be roughly a minute shorter. Changes to the boss fights with this setting can be found on [the wiki](https://github.com/2dos/DK64-Randomizer/wiki/Feature-Explanations#shorter-bosses).
 
-### Quality of Life Upgrades
+## Quality of Life Upgrades
 - **Troff 'n' Scoff Indicator**: An audio indicator is added for when you reach the required colored banana count for Troff N' Scoff in a level
 - **Auto Key Turn Ins**: Keys are automatically turned in without having to return to K. Lumsy, opening lobbies instantly.
 - **Fast Warps**: The bananaport animation is sped up significantly.
@@ -43,11 +43,11 @@
 - **Strong Kong in Ice Maze**: This difficult banana is easier should you have Strong Kong. A strong kong barrel has been placed next to the entrance.
 - **Emulator Warning**: If you have an incorrectly set-up emulator, a warning will appear on the main menu informing you of this, suggesting you look up [the wiki guide](https://github.com/2dos/DK64-Randomizer/wiki/Consoles-and-Emulators).
 
-### Improved Cosmetics
+## Improved Cosmetics
 - **Kong Coloring**: Kongs, Rambi and Enguarde can now be any RGB color, whether random or user-selected.
 - **Beaver Bother Klaptrap**: The Klaptrap model you play as in Beaver Bother can be swapped with some other interesting models
 
-### Other Changes
+## Other Changes
 - **Boot Sequence**: Boot sequence has been shortened by about 60% with a nostalgic callback to your favorite 1990s operating system whilst you wait.
 - **Improved Hints**: The hints system has undergone a major rework and should now be significantly more useful. This includes a hint inside Hideout Helm which provides the kongs used to fight King K. Rool.
 - **Guards!**: K. Rool has sent out his police force. Watch out for Kops when enemies are randomized.
@@ -63,7 +63,7 @@
 - **In-Game Time**: The ingame timer that is displayed on the file progress screen has been restored to vanilla behavior.
 - **Ammo Swap Remap**: The ammo type swap funcitonality has been changed from "Hold L" to "Press D-Down to toggle".
 
-### Bug Fixes
+## Bug Fixes
 - **Vanilla Bug Fixes**:
 	- Vine sequences have been recalculated to prevent situations where a kong misses a vine.
 	- Tag Barrels now properly update all background variables
