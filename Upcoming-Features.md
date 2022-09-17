@@ -1,4 +1,10 @@
+# Feature list for existing versions:
+**1.5**: [Link](https://github.com/2dos/DK64-Randomizer/wiki/Feature-List#v15)
+**1.0**: [Link](https://github.com/2dos/DK64-Randomizer/wiki/Feature-List#v10)
+**0.1**: [Link](https://github.com/2dos/DK64-Randomizer/wiki/Feature-List#v01-beta)
+
 ## Version 1.5
+Version 1.5 is out now! The list of 1.5 changes will remain available on this page for the time being until a future version is available for testing.
 
 ### Fresh Website
 - **New Presets**: Season 1 Level Order Race Settings (aka Spike's settings) preset has been added, as well as a preset with just the quality of life changes offered by the randomizer.
