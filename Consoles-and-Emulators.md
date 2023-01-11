@@ -29,7 +29,7 @@ The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up 
 
 ## Bizhawk (DK64 Edition)
 
-[Bizhawk (DK64 Edition)](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-1.0) is a special build of Bizhawk specifically for DK64 randomizer. The game otherwise doesn't save on normal Bizhawk builds. This is the recommended emulator for playing DK64 Randomizer.
+[Bizhawk (DK64 Edition)](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-1.0) is a special build of Bizhawk specifically for DK64 randomizer. The game otherwise doesn't save on normal Bizhawk builds.
 
 In order to run BizHawk, you may need to install the [pre-requisites](https://github.com/TASEmulators/BizHawk-Prereqs/releases/tag/1.4).
 
@@ -41,7 +41,7 @@ In order to run BizHawk, you may need to install the [pre-requisites](https://gi
 2. **Uncheck** "Pause emulation when window is not active" and **uncheck** "Hide advanced settings."
 3. Click "Plugins." Ensure "GLideN64" is the selected video plugin.
 4. Close Project64.
-5. Navigate to the Project64 3.0 directory on your computer (usually in the C drive in the Program Files x86 folder). Go to the Config directory and open _Project64.rdb_ in the [RDB Editor Webpage](https://dev.dk64randomizer.com/rdb_editor). Save the output file as _Project64.rdb_, overwriting your old file.
+5. Navigate to the Project64 3.0 directory on your computer (usually in the C drive in the Program Files x86 folder). Go to the Config directory and open _Project64.rdb_ in the [RDB Editor Webpage](https://dev.dk64randomizer.com/rdb_editor). Save the output file as _Project64.rdb_. Once you downloaded the new version of the file, delete the old one in the PJ64 directory before placing the downloaded file here.
 
 For transparency purposes, the editor adds the following text to the bottom of the file and saves it to the right format:
 ```
