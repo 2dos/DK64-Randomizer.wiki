@@ -2,6 +2,7 @@ The advanced homebrew ROM Header allows DK64 Randomizer to work on some mupen-ba
 
 **DO NOT** use the header if you are going to run on one of the following platforms:
 * Everdrive 64 Version 2.5
+* Everdrive 64 Version 3.0 (Using 2.X OS)
 * Wii U Virtual Console
 * Any unofficial Everdrive (eg. Everdrive 64 Plus, Chinese Everdrive)
 
