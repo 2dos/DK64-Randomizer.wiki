@@ -9,3 +9,5 @@ The advanced homebrew ROM Header allows DK64 Randomizer to work on some mupen-ba
 * Rosalie's Mupen GUI
 * Simple 64
 * Mupen 64 FZ
+
+If, by accident, you apply the wrong setting, there is a way to correct this. The [Homebrew Header Swapper](https://theballaam96.github.io/homebrew_header_swapper.html) tool swaps whether your ROM has the homebrew header or not. It will tell you whether your input ROM had the homebrew header and provide you a ROM which has the opposite.
