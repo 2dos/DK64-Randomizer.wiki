@@ -2,7 +2,11 @@
 
 ## Jungle Japes
 <details>
+<summary>Colored Banana Locations</summary>
+
+<details>
 <summary>Jungle Japes</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Starting area against outside wall | 10 | 
@@ -134,6 +138,7 @@
 </details>
 <details>
 <summary>Japes Lanky Cave</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Each side of the painting | 10 | 
@@ -143,6 +148,7 @@
 </details>
 <details>
 <summary>Japes Mountain</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Bunch on Diddy's switch | 5 | 
@@ -163,6 +169,7 @@
 </details>
 <details>
 <summary>Japes Under Ground</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On path (15 custom, 5 Chunky) | 20 | 
@@ -173,6 +180,7 @@
 </details>
 <details>
 <summary>Japes Tiny Hive</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Paths to 1st & 2nd Switch | 10 | 
@@ -185,15 +193,21 @@
 </details>
 <details>
 <summary>Japes Baboon Blast</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Baboon blast singles between barrels | 10 | 
 | Japes Baboon Blast (Donkey) | 10 | 
 </details>
+</details>
 
 ## Angry Aztec
 <details>
+<summary>Colored Banana Locations</summary>
+
+<details>
 <summary>Angry Aztec</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | At DK Portal before W1 | 5 | 
@@ -287,6 +301,7 @@
 </details>
 <details>
 <summary>Aztec Donkey5DTemple</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | First dead end | 10 | 
@@ -297,6 +312,7 @@
 </details>
 <details>
 <summary>Aztec Diddy5DTemple</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Path to GB | 16 | 
@@ -307,6 +323,7 @@
 </details>
 <details>
 <summary>Aztec Lanky5DTemple</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Path to GB | 21 | 
@@ -317,6 +334,7 @@
 </details>
 <details>
 <summary>Aztec Tiny5DTemple</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Path to GB | 21 | 
@@ -326,6 +344,7 @@
 </details>
 <details>
 <summary>Aztec Chunky5DTemple</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Path to GB | 26 | 
@@ -335,6 +354,7 @@
 </details>
 <details>
 <summary>Aztec Llama Temple</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Entrance stairs (9 custom, 6 Lanky) | 15 | 
@@ -360,6 +380,7 @@
 </details>
 <details>
 <summary>Aztec Tiny Temple</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | In Vulture room (1 custom, 9 Lanky) | 10 | 
@@ -377,10 +398,15 @@
 | Tiny's room (Tiny) | Balloon |
 | Vulture room (Chunky) | Balloon |
 </details>
+</details>
 
 ## Frantic Factory
 <details>
+<summary>Colored Banana Locations</summary>
+
+<details>
 <summary>Frantic Factory</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Entrance on K. Rool mat | 5 | 
@@ -547,6 +573,7 @@
 </details>
 <details>
 <summary>Factory Power Hut</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On box-shaped vents | 10 | 
@@ -554,6 +581,7 @@
 </details>
 <details>
 <summary>Factory Crusher</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On conveyors (Donkey) | 15 | 
@@ -561,15 +589,21 @@
 </details>
 <details>
 <summary>Factory Baboon Blast</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Baboon Blast group 1 (Donkey) | 10 | 
 | Baboon Blast group 2 (Donkey) | 10 | 
 </details>
+</details>
 
 ## Gloomy Galleon
 <details>
+<summary>Colored Banana Locations</summary>
+
+<details>
 <summary>Gloomy Galleon</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Entrance (5 custom, 5 Lanky) | 10 | 
@@ -703,6 +737,7 @@
 </details>
 <details>
 <summary>Galleon Sick Bay</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Each side of cannon | 10 | 
@@ -712,6 +747,7 @@
 </details>
 <details>
 <summary>Galleon Lighthouse</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Ladder at the bottom | 5 | 
@@ -725,12 +761,14 @@
 </details>
 <details>
 <summary>Galleon Mechafish</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On planks | 10 | 
 </details>
 <details>
 <summary>Galleon Mermaid Room</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | In the alcove | 5 | 
@@ -738,6 +776,7 @@
 </details>
 <details>
 <summary>Galleon5DShip Diddy Lanky Chunky</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Entrance tunnel (1 custom, 4 Diddy) | 5 | 
@@ -755,6 +794,7 @@
 </details>
 <details>
 <summary>Galleon5DShip DKTiny</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On stack of boxes on the right | 5 | 
@@ -769,6 +809,7 @@
 </details>
 <details>
 <summary>Galleon2DShip</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On the right on Tiny's side | 10 | 
@@ -781,6 +822,7 @@
 </details>
 <details>
 <summary>Galleon Submarine</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Back of submarine | 5 | 
@@ -789,20 +831,27 @@
 </details>
 <details>
 <summary>Galleon Treasure Chest</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Along bottom on each side | 10 | 
 </details>
 <details>
 <summary>Galleon Baboon Blast</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Baboon blast bunches (Donkey) | 15 | 
 </details>
+</details>
 
 ## Fungi Forest
 <details>
+<summary>Colored Banana Locations</summary>
+
+<details>
 <summary>Fungi Forest</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Mushroom near DK portal | 5 | 
@@ -944,12 +993,14 @@
 </details>
 <details>
 <summary>Forest Anthill</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On outside islands | 10 | 
 </details>
 <details>
 <summary>Forest Baboon Blast</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Between some barrels | 10 | 
@@ -957,6 +1008,7 @@
 </details>
 <details>
 <summary>Forest Winch Room</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On boxes in winch room | 15 | 
@@ -964,6 +1016,7 @@
 </details>
 <details>
 <summary>Forest Rafters</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On plank near entrance | 5 | 
@@ -973,6 +1026,7 @@
 </details>
 <details>
 <summary>Forest Thornvine Barn</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On barrel and box near entrance | 10 | 
@@ -985,6 +1039,7 @@
 </details>
 <details>
 <summary>Forest Mill Front</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On flour bag by Mini Monkey | 5 | 
@@ -995,6 +1050,7 @@
 </details>
 <details>
 <summary>Forest Giant Mushroom</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | By entrance near gun switches | 10 | 
@@ -1025,6 +1081,7 @@
 </details>
 <details>
 <summary>Forest Mill Attic</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On boxes in Lanky attic | 10 | 
@@ -1033,6 +1090,7 @@
 </details>
 <details>
 <summary>Forest Lanky Mushrooms Room</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On green mushroom | 5 | 
@@ -1040,6 +1098,7 @@
 </details>
 <details>
 <summary>Forest Mill Back</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On boxes by Mini Monkey barrels | 10 | 
@@ -1051,6 +1110,7 @@
 </details>
 <details>
 <summary>Forest Spider</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Around center web | 10 | 
@@ -1058,21 +1118,28 @@
 </details>
 <details>
 <summary>Forest Lanky Zingers Room</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Over bouncy shrooms (Lanky) | 10 | 
 </details>
 <details>
 <summary>Forest Chunky Face Room</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On Chunky switch (Chunky) | 5 | 
 | Chunky's face puzzle room (Chunky) | Balloon |
 </details>
+</details>
 
 ## Crystal Caves
 <details>
+<summary>Colored Banana Locations</summary>
+
+<details>
 <summary>Crystal Caves</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Around DK portal | 10 | 
@@ -1221,6 +1288,7 @@
 </details>
 <details>
 <summary>Caves Baboon Blast</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Middle path first barrel | 5 | 
@@ -1231,6 +1299,7 @@
 </details>
 <details>
 <summary>Caves Frozen Castle</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Each side walls | 10 | 
@@ -1239,6 +1308,7 @@
 </details>
 <details>
 <summary>Caves Chunky Igloo</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Around the igloo | 10 | 
@@ -1246,6 +1316,7 @@
 </details>
 <details>
 <summary>Caves Diddy Igloo</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Numbers 1 5 6 | 15 | 
@@ -1254,6 +1325,7 @@
 </details>
 <details>
 <summary>Caves Donkey Igloo</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Center of igloo group with 7 singles | 10 | 
@@ -1263,6 +1335,7 @@
 </details>
 <details>
 <summary>Caves Lanky Igloo</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On crystal tower | 10 | 
@@ -1272,6 +1345,7 @@
 </details>
 <details>
 <summary>Caves Tiny Igloo</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Inside Tiny's igloo room | 10 | 
@@ -1280,6 +1354,7 @@
 </details>
 <details>
 <summary>Caves Lanky Cabin</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Stack of books in entrance corner | 5 | 
@@ -1289,6 +1364,7 @@
 </details>
 <details>
 <summary>Caves Chunky Cabin</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Stacks of books on shelves in Chunky's cabin | 10 | 
@@ -1297,6 +1373,7 @@
 </details>
 <details>
 <summary>Caves Diddy Upper Cabin</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Books on shelf near entrance in Diddy's upper cabin | 5 | 
@@ -1306,6 +1383,7 @@
 </details>
 <details>
 <summary>Caves Donkey Cabin</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On books on shelves in DK's cabin | 10 | 
@@ -1314,12 +1392,14 @@
 </details>
 <details>
 <summary>Caves Rotating Cabin</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On puzzle (Donkey) | 5 | 
 </details>
 <details>
 <summary>Caves Diddy Lower Cabin</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Around room (Diddy) | 5 | 
@@ -1328,15 +1408,21 @@
 </details>
 <details>
 <summary>Caves Tiny Cabin</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Bunches in cabin (Tiny) | 10 | 
 | In Tiny 5DC (Tiny) | Balloon |
 </details>
+</details>
 
 ## Creepy Castle
 <details>
+<summary>Colored Banana Locations</summary>
+
+<details>
 <summary>Creepy Castle</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Around DK portal platform | 5 | 
@@ -1436,6 +1522,7 @@
 </details>
 <details>
 <summary>Castle Ballroom</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Ballroom - Entrance path | 10 | 
@@ -1448,12 +1535,14 @@
 </details>
 <details>
 <summary>Castle Baboon Blast</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | In baboon blast course | 10 | 
 </details>
 <details>
 <summary>Castle Dungeon</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On buckets | 15 | 
@@ -1478,6 +1567,7 @@
 </details>
 <details>
 <summary>Castle Shed</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Shed - Around room | 15 | 
@@ -1486,6 +1576,7 @@
 </details>
 <details>
 <summary>Castle Lower Cave</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Path to Crypt | 10 | 
@@ -1502,6 +1593,7 @@
 </details>
 <details>
 <summary>Castle Crypt</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Entrance stairs | 5 | 
@@ -1523,6 +1615,7 @@
 </details>
 <details>
 <summary>Castle Mausoleum</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On torches on Tiny's path | 10 | 
@@ -1535,6 +1628,7 @@
 </details>
 <details>
 <summary>Castle Upper Cave</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Behind Tiny's bonus barrel | 10 | 
@@ -1547,6 +1641,7 @@
 </details>
 <details>
 <summary>Castle Greenhouse</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Near osprint barrel | 5 | 
@@ -1557,6 +1652,7 @@
 </details>
 <details>
 <summary>Castle Library</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On switch on books | 5 | 
@@ -1568,6 +1664,7 @@
 </details>
 <details>
 <summary>Castle Museum</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | On rock switch | 5 | 
@@ -1585,6 +1682,7 @@
 </details>
 <details>
 <summary>Castle Tower</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | By the entrance | 10 | 
@@ -1593,6 +1691,7 @@
 </details>
 <details>
 <summary>Castle Trash Can</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Around trash can | 10 | 
@@ -1600,6 +1699,7 @@
 </details>
 <details>
 <summary>Castle Tree</summary>
+
 | Name | Amount |
 | ---- | ------ |
 | Big Tree - Middle of first room | 5 | 
@@ -1610,4 +1710,5 @@
 | First room | Balloon |
 | Above hole (Donkey) | Balloon |
 | In Chunky's room (Chunky) | Balloon |
+</details>
 </details>
