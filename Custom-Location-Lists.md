@@ -1,6 +1,12 @@
 # Custom Location Lists
 The following links are links to a list of locations which certain item groups can be placed if you have location randomizers on.
 
+## Stable Branch
+
+- There are currently no lists for Stable Branch. This will be amended when 2.0 gets released
+
+## Dev Branch
+
 [Banana Fairy Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki-lists/FAIRIES.MD)
 
 [Battle Crown Pad Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki-lists/CROWNS.MD)
