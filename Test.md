@@ -348,11 +348,11 @@
 | Hideout Helm | Hideout Helm - Metal grate by Mini Monkey barrel | l.lanky | 
 | Hideout Helm | Hideout Helm - Mini Monkey room right side | l.lanky | 
 | Hideout Helm | Hideout Helm - Pineapple switch room in ammo alcove | l.lanky | 
-| Hideout Helm | Hideout Helm - First room left of Tag barrel | ( | 
+| Hideout Helm | Hideout Helm - First room left of Tag barrel | (l.settings.helm_setting == HelmSetting.skip_allor (Events.HelmDonkeyDone in l.Eventsand Events.HelmChunkyDone in l.Eventsand Events.HelmTinyDone in l.Eventsand Events.HelmLankyDone in l.Eventsand Events.HelmDiddyDone in l.Events)) | 
 | Hideout Helm | Hideout Helm - Top of Blast-o-Matic | l.jetpack | 
-| Hideout Helm | Hideout Helm - Blast-o-Matic platform left side | ( | 
-| Hideout Helm | Hideout Helm - Blast-o-Matic platform right side | ( | 
-| Hideout Helm | Hideout Helm - Under K. Rool door | ( | 
+| Hideout Helm | Hideout Helm - Blast-o-Matic platform left side | (l.settings.helm_setting == HelmSetting.skip_allor (Events.HelmDonkeyDone in l.Eventsand Events.HelmChunkyDone in l.Eventsand Events.HelmTinyDone in l.Eventsand Events.HelmLankyDone in l.Eventsand Events.HelmDiddyDone in l.Events)) | 
+| Hideout Helm | Hideout Helm - Blast-o-Matic platform right side | (l.settings.helm_setting == HelmSetting.skip_allor (Events.HelmDonkeyDone in l.Eventsand Events.HelmChunkyDone in l.Eventsand Events.HelmTinyDone in l.Eventsand Events.HelmLankyDone in l.Eventsand Events.HelmDiddyDone in l.Events)) | 
+| Hideout Helm | Hideout Helm - Under K. Rool door | (l.settings.helm_setting == HelmSetting.skip_allor (Events.HelmDonkeyDone in l.Eventsand Events.HelmChunkyDone in l.Eventsand Events.HelmTinyDone in l.Eventsand Events.HelmLankyDone in l.Eventsand Events.HelmDiddyDone in l.Events)) | 
 | Hideout Helm | Hideout Helm - Navigation room near terminals |  | 
 | Hideout Helm | Hideout Helm - Navigation room near left window |  | 
 | Hideout Helm | Hideout Helm - Navigation room near right window |  | 
