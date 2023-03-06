@@ -21,7 +21,7 @@ The following changes are implemented if **Misc Changes** are enabled:
 - **Bug Fixes**: Some bugs have been fixed such as the Rambi damage bug and [Fake Key](https://www.youtube.com/watch?v=U2UtaXj8-f8&t=2629s)
 - **Textboxes**: Textboxes will stay open in Lobbies and shops, where custom hints from the Randomizer are often provided, require B to close and won't auto-close upon reaching the end of the text.
 - **Giant Kosha**: The Giant Kosha in Crystal Caves is automatically killed by default.
-## Faster Checks
+## Fast Golden Bananas
 The following Golden Bananas are sped up in some manner if the **Fast GBs** setting is enabled:
 
 - **Chunky Toy Monster GB**: Goes straight to the final phase of the fight where you need to fight the charged up Toy Monster
