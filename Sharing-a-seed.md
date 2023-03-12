@@ -23,7 +23,6 @@ To import a settings string, paste the desired settings string into the textbox 
 - Settings string is just text, should your setup have restrictions on uploading files or if you have a lower quality internet connection.
 
 ## Drawbacks
-- Settings strings can be quite long which exceeds Discord's 2000 character limit for messages. As such, you may need to send your message in a `.txt` file.
 - Any settings changes, including the seed, will change the assortments in the randomizer. As such, accidental changes can result in an unfair playing field
 
 # BPS File
