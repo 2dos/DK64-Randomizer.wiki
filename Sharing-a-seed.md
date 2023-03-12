@@ -56,3 +56,4 @@ To patch from a DKP, you will need to use our [DKP patcher](https://dev.dk64rand
 ## Drawbacks
 - You will need to use a very specific patcher in order to make and patch `.dkp` files.
 - No cosmetic changes can be made to a seed from a DKP file
+- DKP Patches won't work on pre-2.0 seeds as they require a specific piece of information in ROM in order to generate properly
