@@ -11,70 +11,70 @@
 ### Jungle Japes
 - On the Hill near Painting Room
 
-## Angry Aztec
+### Angry Aztec
 - In the Oasis in the centre of the Tiny Temple side of the level
 - In Chunky's 5DT on the way to the Blueprint
 
-## Frantic Factory
+### Frantic Factory
 - In Dark Room
 
-## Gloomy Galleon
+### Gloomy Galleon
 - Inside the Lighthouse, at the back
 
-## Fungi Forest
+### Fungi Forest
 - Near the Beanstalk
 - Near the Tag Barrel near the exit of Chunky Minecart, hidden in the grass
 
-## Crystal Caves
+### Crystal Caves
 - In the Giant Kosha Area
 
-## Creepy Castle
+### Creepy Castle
 - At the top of the Castle behind Snide's
 
 # Fairies
-## DK Isles
+### DK Isles
 - Hunky Chunky Barrel Island
 - Frantic Factory Lobby ? Box
 - Top of Kroc Isle
 - Fungi Forest Lobby Gun Door
  
-## Jungle Japes
+### Jungle Japes
 - Pool past the Rambi Door
 - Painting Room after GB is collected
  
-## Angry Aztec
+### Angry Aztec
 - Inside Llama Temple near Tiny's Lava Room
 - Tiny's 5 Door Temple
  
-## Frantic Factory
+### Frantic Factory
 - In the Tunnel to Number's Game
 - Near Funky's Hut after getting Dartboard GB GB
  
-## Gloomy Galleon
+### Gloomy Galleon
 - In the Left-most Chest in the Chests section near Cranky's
 - In Tiny's 5 Door Ship
  
-## Fungi Forest
+### Fungi Forest
 - In a box in DK's Barn
 - In Diddy's Barn after GB is collected
  
-## Crystal Caves
+### Crystal Caves
 - In Diddy's Upper 5 Door Cabin after GB is collected
 - In Tiny's 5 Door Igloo after GB is collected
  
-## Creepy Castle
+### Creepy Castle
 - In the Museum behind the glass. Conventionally, you go in the Ballroom with Tiny and Monkeyport to it
 - In the Tree in the Sniper Scope Area
  
-## Hideout Helm
+### Hideout Helm
 - Two fairies inside Key 8 Room, Taking photo of the correct fairy counts as capturing both.
 
 # Battle Crown Pads
-## DK Isles
+### DK Isles
 - Inside the Snide's Room on Krem Isles, under a boulder
 - Inside Fungi Lobby. A gorilla gone pad to reveal the pad is accessible upon shooting the ceiling mushroom with all 5 kongs
 
-## Elsewhere
+### Elsewhere
 - Jungle Japes: Outside Funky's Armory
 - Angry Aztec: In the shooting vulture room in Tiny Temple. Accessible after acquiring the reward for shooting the vulture
 - Frantic Factory: Under a grate in R&D. Accessible after pulling the lever near the entrance to Tiny's car race
