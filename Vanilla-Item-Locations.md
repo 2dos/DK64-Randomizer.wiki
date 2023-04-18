@@ -32,7 +32,7 @@
 - At the top of the Castle behind Snide's
 
 # Fairies
-## DK ISLES
+## DK Isles
 - Hunky Chunky Barrel Island
 - Frantic Factory Lobby ? Box
 - Top of Kroc Isle
