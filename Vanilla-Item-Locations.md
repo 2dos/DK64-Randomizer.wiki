@@ -1,5 +1,5 @@
 # Dirt Patches
-## DK Isles
+### DK Isles
 - Where the Banana Hoard was
 - In the rear tunnel in Training Grounds
 - Under the hill of Caves Rock
@@ -8,7 +8,7 @@
 - Inside K. Lumsy's Building at the back
 - On the central structure in Castle Lobby
 
-## Jungle Japes
+### Jungle Japes
 - On the Hill near Painting Room
 
 ## Angry Aztec
