@@ -1,16 +1,15 @@
 ## Pack Formats
 
-While usage of cosmetic packs are still underway, we currently support music rando. 
 If you want to create your own cosmetic pack you need to adhere to the following format.
 
 Within a zip file, eg: Pack.zip
 ```
 bgm/
-    - file.bin
+    - file1.bin
 fanfares/
-    - file.bin
+    - file2.bin
 events/
-    - file.bin
+    - file3.bin
 ```
 
 You can name the files whatever you want they just need to have been converted with the n64 midi tool and saved as a .bin file.
