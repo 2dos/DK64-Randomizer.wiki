@@ -1,4 +1,6 @@
-# Dirt Patches
+<details>
+<summary>Dirt Patches</summary>
+
 ### DK Isles
 - Where the Banana Hoard was
 - In the rear tunnel in Training Grounds
@@ -30,8 +32,11 @@
 
 ### Creepy Castle
 - At the top of the Castle behind Snide's
+</details>
 
-# Fairies
+<details>
+<summary>Fairies</summary>
+
 ### DK Isles
 - Hunky Chunky Barrel Island
 - Frantic Factory Lobby ? Box
@@ -68,8 +73,11 @@
  
 ### Hideout Helm
 - Two fairies inside Key 8 Room, Taking photo of the correct fairy counts as capturing both.
+</details>
 
-# Battle Crown Pads
+<details>
+<summary>Battle Crown Pads</summary>
+
 ### DK Isles
 - Inside the Snide's Room on Krem Isles, under a boulder
 - Inside Fungi Lobby. A gorilla gone pad to reveal the pad is accessible upon shooting the ceiling mushroom with all 5 kongs
@@ -83,8 +91,11 @@
 - Crystal Caves: In the Rotating Room. Accessible by rotating the room counter-clockwise once.
 - Creepy Castle: In the center of the Greenhouse maze. Accessible by getting the reward for completing the maze
 - Hideout Helm: At the top of the Blast-o-Matic Machine
+</details>
 
-# Kasplats
+<details>
+<summary>Kasplats</summary>
+
 ### DK Isles
 - Inside Hideout Helm Lobby on a lone island
 - Inside Creepy Castle Lobby, behind the coconut gate
@@ -140,3 +151,4 @@
 - Half-way up the castle
 - On a ledge at the bottom of the castle, near the entrance to the lower cave
 - Inside the upper cave, near Candy's Music Shop
+</details>
