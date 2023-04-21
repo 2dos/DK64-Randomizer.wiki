@@ -29,127 +29,137 @@ Currently we just randomly select from the whole list of files and will eventual
 Music in DK64 is classed into 4 categories: BGM (Background Music), Fanfares, Events, Other.
 
 ### Background Music
-- Jungle Japes (Starting Area)
-- Cranky's Lab
-- Jungle Japes (Minecart)
-- Jungle Japes (Army Dillo)
-- Jungle Japes (Caves/Underground) (NOTE: Also plays in the seasick ship in Galleon)
-- Funky's Hut
-- Bonus Minigames
-- Angry Aztec
-- Mini Monkey
-- Hunky Chunky
-- Angry Aztec (Beetle Slide)
-- Angry Aztec (Temple)
-- Angry Aztec (Dogadon)
-- Angry Aztec (5-Door Temple/5DT)
-- Frantic Factory (Car Race)
-- Frantic Factory
-- Snide's HQ
-- Jungle Japes (Tunnels)
-- Candy's Music Shop
-- Pause Menu
-- Rambi
-- Angry Aztec (Tunnels)
-- Frantic Factory (Mad Jack)
-- Angry Aztec (Chunky Klaptraps)
-- Frantic Factory (Crusher Room)
-- Jungle Japes (Baboon Blast)
-- Frantic Factory (R&D)
-- Frantic Factory (Production Room)
-- Troff 'n' Scoff
-- Angry Aztec (Baboon Blast)
-- Gloomy Galleon (Outside)
-- Awaiting to enter boss
-- Gloomy Galleon (Pufftoss)
-- Gloomy Galleon (Seal Race)
-- Gloomy Galleon (Tunnels)
-- Gloomy Galleon (Lighthouse)
-- Battle Arena
-- Fungi Forest (Day)
-- Fungi Forest (Night)
-- Strong Kong
-- Rocketbarrel Boost
-- Orangstand Sprint
-- Fungi Forest (Minecart)
-- DK Rap
-- Gloomy Galleon (2DS)
-- Gloomy Galleon (5DS/Submarine)
-- Gloomy Galleon (Treasure Chest)
-- Gloomy Galleon (Mermaid Palace)
-- Fungi Forest (Dogadon)
-- Mad Maze Maul
-- Crystal Caves
-- Crystal Caves (Tantrum)
-- Bonus Barrel Introduction
-- Stealthy Snoop
-- Minecart Mayhem
-- Gloomy Galleon (Mechanical Fish)
-- Gloomy Galleon (Baboon Blast)
-- Fungi Forest (Anthill)
-- Fungi Forest (Barn)
-- Fungi Forest (Mill)
-- Fungi Forest (Spider)
-- Fungi Forest (Mushroom Top Rooms)
-- Fungi Forest (Giant Mushroom)
-- Boss Introduction
-- Crystal Caves (Beetle Race)
-- Crystal Caves (Igloos)
-- Mini Boss
-- Creepy Castle
-- Creepy Castle (Minecart)
-- Gorilla Gone
-- DK Isles
-- DK Isles (K. Rool's Ship)
-- DK Isles (Banana Fairy Island)
-- DK Isles (K. Lumsy's Prison)
-- Hideout Helm (Blast-o-Matic on)
-- Hideout Helm (Blast-o-Matic off)
-- Hideout Helm (Bonus Barrels)
-- Crystal Caves (Cabins)
-- Crystal Caves (Rotating Room)
-- Crystal Caves (Tile Flipping)
-- Crystal Caves (Tunnels)
-- Intro Story Medley
-- Training Grounds
-- Enguarde
-- Creepy Castle (Crypt)
-- Creepy Castle (Dungeon with Chains)
-- Angry Aztec (Lobby)
-- Jungle Japes (Lobby)
-- Frantic Factory (Lobby)
-- Gloomy Galleon (Lobby)
-- Main Menu
-- Creepy Castle (Inner Crypts)
-- Creepy Castle (Ballroom)
-- Creepy Castle (Greenhouse)
-- K. Rool's Theme
-- Fungi Forest (Winch Room)
-- Creepy Castle (Wind Tower)
-- Creepy Castle (Tree)
-- Creepy Castle (Museum)
-- Crystal Caves (Army Dillo)
-- Creepy Castle (Kut Out)
-- Creepy Castle (Dungeon Without Chains)
-- K. Rool's Battle
-- Fungi Forest (Lobby)
-- Crystal Caves (Lobby)
-- Creepy Castle (Lobby)
-- Hideout Helm (Lobby)
-- Creepy Castle (Trash Can)
-- End Sequence
-- K. Lumsy Ending
 - Jungle Japes
-- Jungle Japes (Cranky Area)
-- Crystal Caves (Baboon Blast)
-- Fungi Forest (Baboon Blast)
-- Creepy Castle (Baboon Blast)
-- DK Isles (Snide's Room)
-- K. Rool's Entrance
-- Monkey Smash
-- Fungi Forest (Rabbit Race)
-- Wrinkly Kong
-- Nintendo Logo
+	- Jungle Japes (Starting Area)
+	- Jungle Japes (Minecart)
+	- Jungle Japes (Army Dillo)
+	- Jungle Japes (Caves/Underground) (NOTE: Also plays in the seasick ship in Galleon)
+	- Jungle Japes (Lobby)
+	- Jungle Japes (Tunnels)
+	- Jungle Japes (Baboon Blast)
+	- Jungle Japes
+	- Jungle Japes (Cranky Area)
+- Angry Aztec
+	- Angry Aztec
+	- Angry Aztec (Beetle Slide)
+	- Angry Aztec (Temple)
+	- Angry Aztec (Dogadon)
+	- Angry Aztec (5-Door Temple/5DT)
+	- Angry Aztec (Lobby)
+	- Angry Aztec (Tunnels)
+	- Angry Aztec (Chunky Klaptraps)
+	- Angry Aztec (Baboon Blast)
+- Frantic Factory
+	- Frantic Factory (Car Race)
+	- Frantic Factory
+	- Frantic Factory (Lobby)
+	- Frantic Factory (Mad Jack)
+	- Frantic Factory (Crusher Room)
+	- Frantic Factory (R&D)
+	- Frantic Factory (Production Room)
+- Gloomy Galleon
+	- Gloomy Galleon (Pufftoss)
+	- Gloomy Galleon (Seal Race)
+	- Gloomy Galleon (Tunnels)
+	- Gloomy Galleon (Lighthouse)
+	- Gloomy Galleon (2DS)
+	- Gloomy Galleon (5DS/Submarine)
+	- Gloomy Galleon (Treasure Chest)
+	- Gloomy Galleon (Mermaid Palace)
+	- Gloomy Galleon (Mechanical Fish)
+	- Gloomy Galleon (Baboon Blast)
+	- Gloomy Galleon (Lobby)
+	- Gloomy Galleon (Outside)
+- Fungi Forest
+	- Fungi Forest (Anthill)
+	- Fungi Forest (Barn)
+	- Fungi Forest (Mill)
+	- Fungi Forest (Spider)
+	- Fungi Forest (Mushroom Top Rooms)
+	- Fungi Forest (Giant Mushroom)
+	- Fungi Forest (Day)
+	- Fungi Forest (Night)
+	- Fungi Forest (Minecart)
+	- Fungi Forest (Dogadon)
+	- Fungi Forest (Winch Room)
+	- Fungi Forest (Lobby)
+	- Fungi Forest (Baboon Blast)
+	- Fungi Forest (Rabbit Race)
+- Crystal Caves
+	- Crystal Caves (Army Dillo)
+	- Crystal Caves (Cabins)
+	- Crystal Caves (Rotating Room)
+	- Crystal Caves (Tile Flipping)
+	- Crystal Caves (Tunnels)
+	- Crystal Caves
+	- Crystal Caves (Tantrum)
+	- Crystal Caves (Beetle Race)
+	- Crystal Caves (Igloos)
+	- Crystal Caves (Lobby)
+	- Crystal Caves (Baboon Blast)
+- Creepy Castle
+	- Creepy Castle (Wind Tower)
+	- Creepy Castle (Tree)
+	- Creepy Castle (Museum)
+	- Creepy Castle (Kut Out)
+	- Creepy Castle (Dungeon Without Chains)
+	- Creepy Castle (Inner Crypts)
+	- Creepy Castle (Ballroom)
+	- Creepy Castle (Greenhouse)
+	- Creepy Castle
+	- Creepy Castle (Minecart)
+	- Creepy Castle (Crypt)
+	- Creepy Castle (Dungeon with Chains)
+	- Creepy Castle (Lobby)
+	- Creepy Castle (Trash Can)
+	- Creepy Castle (Baboon Blast)
+- Hideout Helm
+	- Hideout Helm (Blast-o-Matic on)
+	- Hideout Helm (Blast-o-Matic off)
+	- Hideout Helm (Bonus Barrels)
+	- Hideout Helm (Lobby)
+- DK Isles
+	- DK Isles
+	- DK Isles (K. Rool's Ship)
+	- DK Isles (Banana Fairy Island)
+	- DK Isles (K. Lumsy's Prison)
+	- Training Grounds
+	- DK Isles (Snide's Room)
+- Miscellaneous
+	- Cranky's Lab
+	- Funky's Hut
+	- Bonus Minigames
+	- Mini Monkey
+	- Hunky Chunky
+	- Snide's HQ
+	- Candy's Music Shop
+	- Pause Menu
+	- Rambi
+	- Troff 'n' Scoff
+	- Awaiting to enter boss
+	- Battle Arena
+	- Strong Kong
+	- Rocketbarrel Boost
+	- Orangstand Sprint
+	- DK Rap
+	- Mad Maze Maul
+	- Bonus Barrel Introduction
+	- Stealthy Snoop
+	- Minecart Mayhem
+	- Boss Introduction
+	- Mini Boss
+	- Gorilla Gone
+	- Intro Story Medley
+	- Enguarde
+	- Main Menu
+	- K. Rool's Theme
+	- K. Rool's Battle
+	- End Sequence
+	- K. Lumsy Ending
+	- K. Rool's Entrance
+	- Monkey Smash
+	- Wrinkly Kong
+	- Nintendo Logo
 
 ### Fanfares
 - Golden Banana (GB) / Key Get
