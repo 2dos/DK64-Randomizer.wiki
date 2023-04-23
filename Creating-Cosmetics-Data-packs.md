@@ -187,6 +187,7 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Fanfares, Ev
 - Normal Star
 - Bean Get
 - Banana Medal Get
+- Unused High-Pitched Japes
 
 ### Events
 - Triangle Trample
@@ -212,7 +213,6 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Fanfares, Ev
 - Water Droplets
 - DK Transition (Opening)
 - DK Transition (Closing)
-- Unused High-Pitched Japes
 - Generic Twinkly sounds
 - Fairy Nearby
 - Nintendo Logo (Old?)
