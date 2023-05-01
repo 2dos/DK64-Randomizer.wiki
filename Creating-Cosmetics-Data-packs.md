@@ -165,7 +165,7 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Pickups, Eve
 	- Nintendo Logo
 
 ### Pickups
-*The song will play whenever an item is spawned or collected and is expected that this may play several times within quick succession*
+*The song will play whenever an item is spawned or collected.*
 - Golden Banana (GB) / Key Get
 - Company Coin Get
 - Banana Coin Get
@@ -191,7 +191,7 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Pickups, Eve
 - Banana Medal Get
 
 ### Events
-*The song will play sometimes when triggering an event but isn't expected to be played many times within short succession. For example: Unlocking a boss or playing bongos*
+*The song will play sometimes when triggering an event.*
 - Triangle Trample
 - Guitar Gazump
 - Bongo Blast
