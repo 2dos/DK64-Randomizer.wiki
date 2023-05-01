@@ -6,7 +6,7 @@ Within a zip file, eg: Pack.zip
 ```
 bgm/
     - file1.bin
-fanfares/
+pickups/
     - file2.bin
 events/
     - file3.bin
@@ -125,6 +125,8 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Fanfares, Ev
 	- DK Isles (K. Lumsy's Prison)
 	- Training Grounds
 	- DK Isles (Snide's Room)
+	- K. Lumsy Celebration
+	- K. Rool Takeoff
 - Miscellaneous
 	- Cranky's Lab
 	- Funky's Hut
@@ -163,14 +165,12 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Fanfares, Ev
 
 ### Fanfares
 - Golden Banana (GB) / Key Get
-- Oh Banana
 - Company Coin Get
 - Banana Coin Get
 - Going Through Vulture Ring
 - Minecart Coin Get
 - Melon Slice Get
 - Crystal Coconut Get
-- Start (To Pause Game)
 - Fairy Tick
 - Melon Slice Drop
 - Drop Coins (Minecart)
@@ -187,7 +187,6 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Fanfares, Ev
 - Normal Star
 - Bean Get
 - Banana Medal Get
-- Unused High-Pitched Japes
 
 ### Events
 - Triangle Trample
@@ -203,8 +202,9 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Fanfares, Ev
 - Success (Races)
 - Failure (Races & Try Again)
 - Baboon Balloon
-- K. Lumsy Celebration
 - Game Over
+- Oh Banana
+- 100th CB Get
 
 ### Other
 *(There is no way to randomize these tracks by design. These are purely listed to prevent confusion)*
@@ -218,6 +218,6 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Fanfares, Ev
 - Nintendo Logo (Old?)
 - Generic Seaside Sounds
 - Tag Barrel
-- K. Rool Takeoff
-- 100th CB Get
 - K. Rool Defeat
+- Start (To Pause Game)
+- Unused High-Pitched Japes
