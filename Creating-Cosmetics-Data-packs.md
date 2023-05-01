@@ -26,9 +26,10 @@ Currently we just randomly select from the whole list of files and will eventual
 - From 2.0 onwards, DK64 Randomizer can support files as big as 32768 bytes instead of 16512. Additionally, compressed file sizes aren't a concern with regard to DK64 Randomizer.
 
 ## Custom Music Categorization
-Music in DK64 is classed into 4 categories: BGM (Background Music), Fanfares, Events, Other.
+Music in DK64 is classed into 4 categories: BGM (Background Music), Pickups, Events, Other.
 
 ### Background Music
+*Will play in the background in levels when walking around.*
 - Jungle Japes
 	- Jungle Japes (Starting Area)
 	- Jungle Japes (Minecart)
@@ -163,7 +164,8 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Fanfares, Ev
 	- Wrinkly Kong
 	- Nintendo Logo
 
-### Fanfares
+### Pickups
+*The song will play whenever an item is spawned or collected and is expected that this may play several times within quick succession*
 - Golden Banana (GB) / Key Get
 - Company Coin Get
 - Banana Coin Get
@@ -189,6 +191,7 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Fanfares, Ev
 - Banana Medal Get
 
 ### Events
+*The song will play sometimes when triggering an event but isn't expected to be played many times within short succession. For example: Unlocking a boss or playing bongos*
 - Triangle Trample
 - Guitar Gazump
 - Bongo Blast
