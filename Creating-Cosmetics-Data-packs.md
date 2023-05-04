@@ -6,10 +6,12 @@ Within a zip file, eg: Pack.zip
 ```
 bgm/
     - file1.bin
-pickups/
+majoritems/
     - file2.bin
-events/
+minoritems/
     - file3.bin
+events/
+    - file4.bin
 ```
 
 You can name the files whatever you want they just need to have been converted with the n64 midi tool and saved as a .bin file.
@@ -26,7 +28,7 @@ Currently we just randomly select from the whole list of files and will eventual
 - From 2.0 onwards, DK64 Randomizer can support files as big as 32768 bytes instead of 16512. Additionally, compressed file sizes aren't a concern with regard to DK64 Randomizer.
 
 ## Custom Music Categorization
-Music in DK64 is classed into 4 categories: BGM (Background Music), Pickups, Events, Other.
+Music in DK64 is classed into 5 categories: BGM (Background Music), Major Items, Minor Items, Events, Other.
 
 ### Background Music
 *Will play in the background in levels when walking around.*
@@ -146,7 +148,6 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Pickups, Eve
 	- Orangstand Sprint
 	- DK Rap
 	- Mad Maze Maul
-	- Bonus Barrel Introduction
 	- Stealthy Snoop
 	- Minecart Mayhem
 	- Boss Introduction
@@ -164,12 +165,24 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Pickups, Eve
 	- Wrinkly Kong
 	- Nintendo Logo
 
-### Pickups
-*The song will play whenever an item is spawned or collected.*
+### Major Items
+*The song will play whenever a major item is spawned or collected.*
 - Golden Banana (GB) / Key Get
 - Company Coin Get
+- Blueprint Get
+- Blueprint Drop
+- Move Get
+- Gun Get
+- Headphones Get
+- Pearl Get
+- Drop Rainbow Coin
+- Rainbow Coin Get
+- Bean Get
+- Banana Medal Get
+
+### Minor Items
+*The song will play whenever a minor item is spawned or collected.*
 - Banana Coin Get
-- Going Through Vulture Ring
 - Minecart Coin Get
 - Melon Slice Get
 - Crystal Coconut Get
@@ -177,18 +190,7 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Pickups, Eve
 - Melon Slice Drop
 - Drop Coins (Minecart)
 - Checkpoint
-- Blueprint Get
-- Blueprint Drop
-- Move Get
-- Gun Get
-- Headphones Get
-- Pearl Get
-- BBlast final star
-- Drop Rainbow Coin
-- Rainbow Coin Get
 - Normal Star
-- Bean Get
-- Banana Medal Get
 
 ### Events
 *The song will play sometimes when triggering an event.*
@@ -205,9 +207,10 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Pickups, Eve
 - Success (Races)
 - Failure (Races & Try Again)
 - Baboon Balloon
-- Game Over
 - Oh Banana
 - 100th CB Get
+- Going Through Vulture Ring
+- BBlast final star
 
 ### Other
 *(There is no way to randomize these tracks by design. These are purely listed to prevent confusion)*
@@ -224,3 +227,5 @@ Music in DK64 is classed into 4 categories: BGM (Background Music), Pickups, Eve
 - K. Rool Defeat
 - Start (To Pause Game)
 - Unused High-Pitched Japes
+- Bonus Barrel Introduction
+- Game Over
