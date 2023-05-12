@@ -26,6 +26,13 @@ Currently we just randomly select from the whole list of files and will eventual
 
 ### Common Problems
 <details>
+<summary>Important changes between vanilla DK64 and Randomizer</summary>
+
+- From 2.0 onwards, DK64 Randomizer can support files as big as 32768 bytes instead of 16512 for main BGM tracks. 
+- Compressed file sizes aren't a concern with regard to DK64 Randomizer.
+</details>
+
+<details>
 <summary>Acquiring the DK64 Soundfont</summary>
 
 1. Open `N64 SoundBank Tool` (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/tree/master)
@@ -44,11 +51,8 @@ Currently we just randomly select from the whole list of files and will eventual
 <details>
 <summary>An instrument is looping out of sync of other instruments when playing back my song in-game</summary>
 
-1) Before importing your MIDI into `N64 Midi Tool`, check **BOTH** `No Repeaters` and `Extend Short Tracks`
+Before importing your MIDI into `N64 Midi Tool`, check **BOTH** `No Repeaters` and `Extend Short Tracks`
 </details>
-
-### Additional notes specific to DK64 Randomizer
-- From 2.0 onwards, DK64 Randomizer can support files as big as 32768 bytes instead of 16512. Additionally, compressed file sizes aren't a concern with regard to DK64 Randomizer.
 
 ## Custom Music Categorization
 Music in DK64 is classed into 5 categories: BGM (Background Music), Major Items, Minor Items, Events, Other.
