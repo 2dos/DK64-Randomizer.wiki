@@ -24,6 +24,29 @@ Currently we just randomly select from the whole list of files and will eventual
 ### Video Tutorial
 [![Video Tutorial - Creating Custom Music](https://img.youtube.com/vi/gvPjUqf4ju4/0.jpg)](https://www.youtube.com/watch?v=gvPjUqf4ju4)
 
+### Common Problems
+<details>
+<summary>Acquiring the DK64 Soundfont</summary>
+
+1. Open `N64 SoundBank Tool` (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/tree/master)
+2. Select `Donkey Kong 64 (U)` in the dropdown and load your DK64 US ROM
+3. Select "Write all DLS Soundfont Banks", and select a folder. It should write a file called `ExtractedSoundbank_00.dls` in there
+4. Go to this page and [download the installation package for SynthFont1 (1.770)](http://www.synthfont.com/Downloads.html)
+5. Do all the installation setup. You will only need this program for the next 5-10 minutes.
+6. Load a midi file (Doesn't have to be one you want to convert, can just be *any* midi file)
+7. You should get a screen like this:
+![image](https://github.com/2dos/DK64-Randomizer/assets/18194547/4ae743de-ad1a-4574-b13e-34ba423796c0)
+8. `File > Set default soundfont file > Select the ExtractedSoundbank_00.dls file`
+9. `SF2-Tools > Save Soundfont as... > Save as a .sf2 file`
+10. The SF2 file you just saved should now be a DK64 soundfont you can work from. Feel free to uninstall SynthFont as you will no longer need it.
+</details>
+
+<details>
+<summary>An instrument is looping out of sync of other instruments when playing back my song in-game</summary>
+
+1) Before importing your MIDI into `N64 Midi Tool`, check **BOTH** `No Repeaters` and `Extend Short Tracks`
+</details>
+
 ### Additional notes specific to DK64 Randomizer
 - From 2.0 onwards, DK64 Randomizer can support files as big as 32768 bytes instead of 16512. Additionally, compressed file sizes aren't a concern with regard to DK64 Randomizer.
 
