@@ -36,24 +36,5 @@ To patch from a BPS, we would advise using [ROMPatcher.js](https://www.marcroble
 - Works regardless of when the patch was made or when the patch is used.
 
 ## Drawbacks
-- Unless you're using `flips.exe`, the BPS patch can exceed Discord's 8MB no-nitro file size limit, making it harder to share
 - Unless you're using our tailored BPS patcher, problems can arise if not everyone has the same ROM endianness
 - No cosmetic changes can be made to a seed from a BPS file
-
-# DKP File (2.0+)
-## About
-DKP Patches are our custom format that enables a patch file to be smaller than 8MB, which is the file size limit for Discord for users who do not have Nitro.
-
-## Creating and Patching
-After you have patched your ROM, create a DKP file that goes from the vanilla ROM to your patched Randomizer ROM using [this website](https://dev.dk64randomizer.com/dkp_maker.html).
-To patch from a DKP, you will need to use our [DKP patcher](https://dev.dk64randomizer.com/dkp_patcher).
-
-## Benefits
-- Smaller than Discord's no-nitro limit
-- Works regardless of when the patch was made or when the patch is used.
-- Everyone will have the exact same byte-patching ROM no matter what.
-
-## Drawbacks
-- You will need to use a very specific patcher in order to make and patch `.dkp` files.
-- No cosmetic changes can be made to a seed from a DKP file
-- DKP Patches won't work on pre-2.0 seeds as they require a specific piece of information in ROM in order to generate properly
