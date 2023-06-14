@@ -71,6 +71,7 @@
 	- The following extra hints have been added under the scenario of the player not having the move:
 		- **Monkeyport**: Accessible by touching the lower monkeyport pad in DK Isles upon obtaining enough Golden Bananas to enter all of the first 7 levels.
 		- **Gorilla Gone**: Accessible by touching the pad in Helm Lobby upon obtaining enough Golden Bananas to enter all levels.
+		- **Simian Slam Upgrades**: Accessible by entering Chunky Phase without any slam upgrades.
 		- **All Instruments**: Accessible by touching the pads in Hideout Helm, as long as the pad is spawned. These hints are only applied if the extra hint setting is set to "all"
 - **Complex Level Progression**: A level order randomizer mode which disables a lot of measures that simple level order randomization uses to generate fair seeds.
 - **Changes to existing settings**:
@@ -164,6 +165,7 @@
 - Tag Anywhere now buffers the input. In other words, if you pause, and hold either D-Pad left or right, upon unpausing, you will change kong instantly
 - Shockwave & Camera can now be decoupled to be separate moves.
 - The default value for the settings that can be set on the in-game main menu can be set on the randomizer website.
+- Logo has been updated.
 
 ## Bug Fixes and other dev-related minutiae
 - Fixed GetOut enemies in battle crowns occasionally crashing the game
