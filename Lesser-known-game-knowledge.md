@@ -9,6 +9,12 @@ There is a dirt patch that is hiding under a section of grass near the mill in F
 ## Homing Wind Tower
 The Wind Tower at the top of Creepy Castle has 3 switches which are intended to be shot using Sniper Scope. However, these can be shot using homing ammo instead.
 
+## Completing Diddy's Lower Cabin in Caves without Rocketbarrel
+Diddy's Lower Cabin in Caves (where you have to defeat an enemy gauntlet) is intended to require Rocketbarrel. That being said, the ledges of the platforms around the room are low enough that Diddy can backflip up and grab a ledge, completely skipping Rocketbarrel.
+
+# Underwater Kasplats
+With Kasplat Location Rando, some Kasplats may appear underwater. Whilst you cannot kill them with anything whilst swimming, you can shoot them from the surface or play your instrument to kill them, then swim down to obtain the reward once killed.
+
 # Kong-Specific Elements
 ## Speeds
 Kongs have varying speeds in various mediums. As such, you will find certain timed challenges easier by using certain kongs and certain movement options
@@ -48,6 +54,10 @@ Feathers: 1 dmg
 Pineapples: 3 dmg
 Limes (Krusha): 3 dmg
 ```
+
+## Moves
+### Orangstand Sprint
+Despite the name and the similarities to another move ("Orangstand"), usage of Orangstand Sprint does **NOT** require having regular Orangstand.
 
 # The Game Environment
 
