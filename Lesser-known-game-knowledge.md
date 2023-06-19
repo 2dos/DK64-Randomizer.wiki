@@ -33,6 +33,9 @@ Lanky and Tiny both have an item at the top of Production Room in Frantic Factor
 ## The Dogadon Rematch doesn't require primate punch
 The rematch against Dogadon which includes him sinking the platform does not require Primate Punch to beat, only Hunky Chunky.
 
+## Beat Jetpac easily
+The easiest way to beat Jetpac is by avoiding moving to future levels. Sticking to level 1 will provide you with easier enemies with enough point drops to get the required points quickly.
+
 # Kong-Specific Elements
 ## Speeds
 Kongs have varying speeds in various mediums. As such, you will find certain timed challenges easier by using certain kongs and certain movement options
@@ -96,6 +99,9 @@ The switches to change the time of day in Fungi Forest normally require guns to 
 
 ## Logical requirements for entering Aztec
 Taking damage to obtain something is never in logic. As such, being able to get past the first patch of harmful quicksand in Aztec requires either vine swinging or twirl to logically bypass. As a result, you will find one of those moves before being required to get anything in Aztec.
+
+## Vine gap inside Giant Mushroom
+There is a gap on the climb up the interior of Giant Mushroom with a singular vine in the middle. Whilst this implies that this vine is required, it is entirely possible to cross this gap without it
 
 # Limitations of some randomizer settings
 
