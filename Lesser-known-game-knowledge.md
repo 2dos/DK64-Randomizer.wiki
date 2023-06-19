@@ -112,8 +112,6 @@ Robo-Kremlings that normally reside in Frantic Factory can be defeated with a pr
 
 ## Kops (Guards)
 Specific to DK64 Randomizer, if a Kop is found outside of the "Stealthy Snoop" minigame, it has a series of distraction mechanics which will temporarily hinder it's ability to spot a player:
-```
-- A kop will be classed as distracted when it is Idle. The kop will have varying levels of distraction based on what it's doing:
-- When the kop is idle but not doing it's extended animation where it's walkie-talkie fails (and it proceeds to bash it to get it to work), it will only be able to see in front of it, and will have a reduced range of vision. This allows the player to sneak behind it and kill it using conventional attacks.
-- When the kop is idle and doing it's extended animation, the kop will not see you at all regardless of position relative to the kop.
-```
+> - A kop will be classed as distracted when it is Idle. The kop will have varying levels of distraction based on what it's doing:
+> - When the kop is idle but not doing it's extended animation where it's walkie-talkie fails (and it proceeds to bash it to get it to work), it will only be able to see in front of it, and will have a reduced range of vision. This allows the player to sneak behind it and kill it using conventional attacks.
+> - When the kop is idle and doing it's extended animation, the kop will not see you at all regardless of position relative to the kop.
