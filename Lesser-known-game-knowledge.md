@@ -1,4 +1,3 @@
-# Lesser known game knowledge
 This wiki article highlights elements of Donkey Kong 64 which aren't as well known which might help you with your seeds
 
 ## Secondary Fungi Dirt Patch
