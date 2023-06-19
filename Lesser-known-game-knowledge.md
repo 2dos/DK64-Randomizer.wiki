@@ -15,8 +15,20 @@ Diddy's Lower Cabin in Caves (where you have to defeat an enemy gauntlet) is int
 ## Completing Diddy's Japes Mountain slam without gun
 **Loading Zone Randomizer only**: There is a switch inside the mountain in Jungle Japes which spawns a bridge segment. However, the gap that is filled by this bridge is small enough that you can jump across it. This is only ever relevant in Loading Zone Randomizer given that you require Peanut to enter the mountain anyway.
 
-# Underwater Kasplats
+## Tiny's Barrel inside the Giant Mushroom
+Tiny Kong has a bonus barrel inside the giant mushroom which is accessible by slamming a switch at the bottom of the Giant Mushroom. It's a common myth that it also requires twirl to access this barrel. However, the gaps that you have to cross are well within reach of using Tiny's regular moves.
+
+## Underwater Kasplats
 With Kasplat Location Rando, some Kasplats may appear underwater. Whilst you cannot kill them with anything whilst swimming, you can shoot them from the surface or play your instrument to kill them, then swim down to obtain the reward once killed.
+
+## Non-mandatory uses of Orangstand Sprint
+There are a couple mazes in the game (Greenhouse maze in Creepy Castle, and a bonus minigame maze) which provide you with Orangstand sprint. However, the timers with these mazes are sufficiently long enough to where they can be beaten without using Orangstand Sprint and with any kong.
+
+## Tiny Llama Temple Lava Room without switches
+The switches in the lava room in Llama Temple are intended to get a Golden Banana for Tiny Kong. By slamming the switches, platforms are raised from the lava. However, this is easily skippable by using twirl or taking some damage in the lava to make it across.
+
+## Lanky/Tiny Items in Production Room
+Lanky and Tiny both have an item at the top of Production Room in Frantic Factory that they need to obtain (with Tiny's being locked behind a bonus barrel). However, unlike Chunky's and Diddy's items in Production Room, you don't need to slam Tiny or Lanky's switches at the bottom of the production room to get them to spawn. Slamming the switches *is* in logic though.
 
 # Kong-Specific Elements
 ## Speeds
@@ -75,3 +87,6 @@ There is a stone door which blocks a few checks in Japes with Rambi's face on it
 
 ### Getting to the lower platforms in the mushroom area in Fungi Forest
 The game normally expects you to use Diddy's Rocketbarrel, nighttime or the night door on the interior portion of the Giant Mushroom in Fungi to access the platforms below the top platform on the Giant Mushroom exterior. However, these are all accessible without glitches just by jumping off in the right locations.
+
+### Changing Fungi Forest time of day without guns
+The switches to change the time of day in Fungi Forest normally require guns to activate the switches. However, these switches can also be activated with oranges. However, this is not in logic due to it's obscurity.
