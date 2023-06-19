@@ -12,6 +12,9 @@ The Wind Tower at the top of Creepy Castle has 3 switches which are intended to 
 ## Completing Diddy's Lower Cabin in Caves without Rocketbarrel
 Diddy's Lower Cabin in Caves (where you have to defeat an enemy gauntlet) is intended to require Rocketbarrel. That being said, the ledges of the platforms around the room are low enough that Diddy can backflip up and grab a ledge, completely skipping Rocketbarrel.
 
+## Completing Diddy's Japes Mountain slam without gun
+**Loading Zone Randomizer only**: There is a switch inside the mountain in Jungle Japes which spawns a bridge segment. However, the gap that is filled by this bridge is small enough that you can jump across it. This is only ever relevant in Loading Zone Randomizer given that you require Peanut to enter the mountain anyway.
+
 # Underwater Kasplats
 With Kasplat Location Rando, some Kasplats may appear underwater. Whilst you cannot kill them with anything whilst swimming, you can shoot them from the surface or play your instrument to kill them, then swim down to obtain the reward once killed.
 
@@ -56,6 +59,9 @@ Limes (Krusha): 3 dmg
 ```
 
 ## Moves
+### Baboon Blast
+The Baboon Blast courses across the game require Baboon Blast to enter. However, it's worth noting that the cannon barrels in DK's Helm Target minigame and in DK Phase of K. Rool do **NOT** require Baboon Blast
+
 ### Orangstand Sprint
 Despite the name and the similarities to another move ("Orangstand"), usage of Orangstand Sprint does **NOT** require having regular Orangstand.
 
@@ -66,3 +72,6 @@ Tiny Phase is intended (and logically required) to be beaten with Feather Bow. H
 
 ### Breaking the Rambi door in Japes
 There is a stone door which blocks a few checks in Japes with Rambi's face on it. This normally requires Rambi's Z+B attack in order to destroy. There is a setting (Misc Changes > Vanilla fixes) which also allow's Rambi's B attack to work on this, however this is worthwhile knowledge for those who have this setting off.
+
+### Getting to the lower platforms in the mushroom area in Fungi Forest
+The game normally expects you to use Diddy's Rocketbarrel, nighttime or the night door on the interior portion of the Giant Mushroom in Fungi to access the platforms below the top platform on the Giant Mushroom exterior. However, these are all accessible without glitches just by jumping off in the right locations.
