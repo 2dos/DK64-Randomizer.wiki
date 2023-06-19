@@ -1,8 +1,42 @@
 This wiki article highlights elements of Donkey Kong 64 which aren't as well known which might help you with your seeds
 
+# Items
+
 ## Secondary Fungi Dirt Patch
 There is a dirt patch that is hiding under a section of grass near the mill in Fungi Forest that is very well hidden. This is raised with a quality of life option, however, this is optional so it might be in the lower position if you have this option disabled.
 ![image](https://github.com/2dos/DK64-Randomizer/assets/18194547/59512c75-b4e3-4eaa-a9c7-a29effaa5e14)
+
+## Homing Wind Tower
+The Wind Tower at the top of Creepy Castle has 3 switches which are intended to be shot using Sniper Scope. However, these can be shot using homing ammo instead.
+
+# Kong-Specific Elements
+## Speeds
+Kongs have varying speeds in various mediums. As such, you will find certain timed challenges easier by using certain kongs and certain movement options
+### On Ground
+Ordered from fastest to slowest
+```
+DK: Rolling
+Krusha: Skating *
+Diddy: Cartwheel Jumping
+Lanky: Long Jumping **
+Chunky: Long Jumping
+Tiny: Long Jumping
+```
+> (*) Krusha being second fastest is a rando change for balancing. If you are playing vanilla, he's roughly the same speed as Tiny/Chunky
+> 
+> (**) Lanky has a [faster movement style](https://www.youtube.com/watch?v=A7WqYKk9pMs) with repeatedly entering Orangstand and jumping as soon as possible. This isn't very friendly for newcomers or on hands in general, so I wouldn't recommend doing it
+
+### Underwater
+Ordered from fastest to slowest. All kongs use the "hold A" swimming as their fastest, so this is purely a list of who is the fastest kong underwater.
+```
+Diddy
+Lanky (Difference to Diddy is 0.0005%, so don't focus too much on Lanky being second)
+Chunky
+DK
+Tiny
+Krusha *
+```
+> (*) Krusha's speed underwater varies with the kong he replaces. In general though, he's pretty bad.
 
 ## Pellet Damage
 The projectiles that kongs shoot from their guns has differing damage values:
@@ -15,5 +49,3 @@ Pineapples: 3 dmg
 Limes (Krusha): 3 dmg
 ```
 
-## Homing Wind Tower
-The Wind Tower at the top of Creepy Castle has 3 switches which are intended to be shot using Sniper Scope. However, these can be shot using homing ammo instead.
