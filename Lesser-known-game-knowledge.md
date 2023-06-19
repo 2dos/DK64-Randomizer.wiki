@@ -30,6 +30,9 @@ The switches in the lava room in Llama Temple are intended to get a Golden Banan
 ## Lanky/Tiny Items in Production Room
 Lanky and Tiny both have an item at the top of Production Room in Frantic Factory that they need to obtain (with Tiny's being locked behind a bonus barrel). However, unlike Chunky's and Diddy's items in Production Room, you don't need to slam Tiny or Lanky's switches at the bottom of the production room to get them to spawn. Slamming the switches *is* in logic though.
 
+## The Dogadon Rematch doesn't require primate punch
+The rematch against Dogadon which includes him sinking the platform does not require Primate Punch to beat, only Hunky Chunky.
+
 # Kong-Specific Elements
 ## Speeds
 Kongs have varying speeds in various mediums. As such, you will find certain timed challenges easier by using certain kongs and certain movement options
@@ -79,14 +82,38 @@ Despite the name and the similarities to another move ("Orangstand"), usage of O
 
 # The Game Environment
 
-### Alternate way to beat Tiny Phase
+## Alternate way to beat Tiny Phase
 Tiny Phase is intended (and logically required) to be beaten with Feather Bow. However, firing oranges at K. Rool's toes also works as opposed to feathers
 
-### Breaking the Rambi door in Japes
+## Breaking the Rambi door in Japes
 There is a stone door which blocks a few checks in Japes with Rambi's face on it. This normally requires Rambi's Z+B attack in order to destroy. There is a setting (Misc Changes > Vanilla fixes) which also allow's Rambi's B attack to work on this, however this is worthwhile knowledge for those who have this setting off.
 
-### Getting to the lower platforms in the mushroom area in Fungi Forest
+## Getting to the lower platforms in the mushroom area in Fungi Forest
 The game normally expects you to use Diddy's Rocketbarrel, nighttime or the night door on the interior portion of the Giant Mushroom in Fungi to access the platforms below the top platform on the Giant Mushroom exterior. However, these are all accessible without glitches just by jumping off in the right locations.
 
-### Changing Fungi Forest time of day without guns
+## Changing Fungi Forest time of day without guns
 The switches to change the time of day in Fungi Forest normally require guns to activate the switches. However, these switches can also be activated with oranges. However, this is not in logic due to it's obscurity.
+
+## Logical requirements for entering Aztec
+Taking damage to obtain something is never in logic. As such, being able to get past the first patch of harmful quicksand in Aztec requires either vine swinging or twirl to logically bypass. As a result, you will find one of those moves before being required to get anything in Aztec.
+
+# Limitations of some randomizer settings
+
+## Progressive Switch Strength
+Due to how the moving K. Rool ship in Galleon is constructed, the switch on the top of this ship is not affected by Progressive Switch Strength.
+
+# Enemies
+
+## Red Klaptraps
+Red Klaptraps are unused enemies in the vanilla game aside from being present in one cutscene in the game. Red Klaptraps, unlike their purple cousins, are weak to ammo.
+
+## Robo-Kremlings (Robots)
+Robo-Kremlings that normally reside in Frantic Factory can be defeated with a primate punch or an orange throw
+
+## Kops (Guards)
+Specific to DK64 Randomizer, if a Kop is found outside of the "Stealthy Snoop" minigame, it has a series of distraction mechanics which will temporarily hinder it's ability to spot a player:
+```
+- A kop will be classed as distracted when it is Idle. The kop will have varying levels of distraction based on what it's doing:
+- When the kop is idle but not doing it's extended animation where it's walkie-talkie fails (and it proceeds to bash it to get it to work), it will only be able to see in front of it, and will have a reduced range of vision. This allows the player to sneak behind it and kill it using conventional attacks.
+- When the kop is idle and doing it's extended animation, the kop will not see you at all regardless of position relative to the kop.
+```
