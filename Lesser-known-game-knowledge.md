@@ -49,3 +49,10 @@ Pineapples: 3 dmg
 Limes (Krusha): 3 dmg
 ```
 
+# The Game Environment
+
+### Alternate way to beat Tiny Phase
+Tiny Phase is intended (and logically required) to be beaten with Feather Bow. However, firing oranges at K. Rool's toes also works as opposed to feathers
+
+### Breaking the Rambi door in Japes
+There is a stone door which blocks a few checks in Japes with Rambi's face on it. This normally requires Rambi's Z+B attack in order to destroy. There is a setting (Misc Changes > Vanilla fixes) which also allow's Rambi's B attack to work on this, however this is worthwhile knowledge for those who have this setting off.
