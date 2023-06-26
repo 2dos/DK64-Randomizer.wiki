@@ -1,4 +1,3 @@
-# All About Hints
 This page is designed to explain the ins and outs of the hint system in DK64 Randomizer. This is a complex system that is of very high importance to quickly beat seeds, particularly when item randomizer is enabled. Each type of hint works a little differently so each will be covered separately and some common features will be listed at the end.  
 
 ### A quick note on hint systems
