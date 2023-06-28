@@ -35,12 +35,13 @@ This can include level 4's lobby in some circumstances.
 
 ---
 
-## Bonus Barrels
+## Bonus Barrels and Bosses
 - **(S2)** The Lanky Sprint Helm minigame can be completed comfortably by any Kong and does not logically require Sprint.
 - **(S2)** The Chunky Helm shooting minigame logically requires Homing, Sniper, or the hard shooting setting to deal with potentially troublesome mushrooms that hide behind boxes.
 - **(S2)** Some Mad Maze Mauls have logical requirements due to the enemies contained within.
   - The 120 second Mad Maze Maul logically requires the barrel's Kong's gun and either Shockwave or Oranges.
   - The 125 second Mad Maze Maul logically requires the barrel's Kong's gun.
+- **(S2)** Dogadon 2 does NOT require Primate Punch. Standard B punches also damage him while you are Hunky Chunky.
 
 ---  
 
@@ -58,6 +59,8 @@ This can include level 4's lobby in some circumstances.
 - **(S2)** The dirt patch on the hill to the painting room logically requires one of Lanky + Orangstand OR Tiny + Twirl.
 - **(S2)** Entering the Japes minecart logically requires Chimpy Charge to slow down the conveyors and open the gate (despite the potential to jump around it).
 - **(S2)** The Tiny Shellhive logically requires one of Saxophone or Oranges due to the strong, very large enemies that can prevent you from slamming the switches.
+- **(S2)** Vines is not logically required to reach the Troff 'N' Scoff alcove above the right tunnel. You are expected to be able to jump into the alcove from the upper levels of the hillside.
+- In Japes Diddy Mountain, hitting the Peanut Switch is not logically required to reach the slam switch. Diddy can jump across the gap or backflip up. This is generally only relevant in LZR, where you might not already have the gun.
 
 ---  
 
@@ -83,6 +86,7 @@ This can include level 4's lobby in some circumstances.
 
 ## Fungi Forest
 - **(S2)** The Day/Night switches logically require guns to activate. You can also use Oranges, but because this is uncommon knowledge it is not part of the logic.
+- **(S2)** Climbing the interior of the giant mushroom does NOT logically require Vines. The single-vine gaps can be jumped. Note that the night-locked door does logically require Vines to reach.
 - **(S2)** There are no logical requirements to drop down from the exterior top floor of the giant mushroom to the upper platform with the Kasplat or the platform with the Battle Arena, regardless of time of day.
 - In LZR, every entrance in the Forest Mills is fair game to be shuffled. This includes every Mini Monkey entrance, including the normally-useless connector between the front of the mill and the back of the mill.
 - **(S2)** The Lanky Shooting Attic logically requires Homing or the hard shooting setting.
