@@ -48,3 +48,5 @@ Pricing Info: Free
 # Avoid
 ## LMMS
 - Doesn't properly export to MIDI. Topics have been open on their forum about this since 2020, so it doesn't seem like they're in a rush to fix this. Mostly just serves as a "change the instrument with the SoundFont to see what sounds good"
+## OpenMPT
+- Basically the same pros and cons as LMMS. The lack of properly saving to MIDI, like LMMS, makes this a hard avoid.
