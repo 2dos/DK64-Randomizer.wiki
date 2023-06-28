@@ -16,13 +16,13 @@ In **S2**, level order is important.
 ---  
 
 ## Global
-- **(S2)** If level order is important, the fill places items in such a way to guarantee a certain number of Kongs by each level. It works in a simple increment as follows:
-  - 2 Kongs by level 2
-  - 3 Kongs by level 3
-  - 4 Kongs by level 4
-  - 5 Kongs by level 5  
+- **(S2)** If level order is important, the fill places items in such a way to guarantee a certain number of Kongs by each level. The fill expects:
+  - Owning 2 Kongs through level 2
+  - Owning 3 Kongs through level 3
+  - Owning 4 Kongs through level 4
+  - Owning 5 Kongs through level 5  
   
-  For example, you cannot find any item that would lock your 4th Kong in level 5 or beyond.
+  For example, you cannot find any item that would lock your 4th Kong in level 5 or beyond. Level 4 and earlier are fair game.
 - **(S2)** If level order is important, the fill places Barrels, Vines, and Diving (not Oranges!) expecting you to have them BEFORE entering level 4.  
 This can include level 4's lobby in some circumstances.
 - **(S2)** The fill expects you to have 1.2 times the number of fairies required, rounded down, to reach the Rareware GB location. Basically, you have a small buffer on fairies that you may choose acquire.
