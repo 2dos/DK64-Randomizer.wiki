@@ -36,6 +36,7 @@ This can include level 4's lobby in some circumstances.
 ---
 
 ## Bonus Barrels and Bosses
+- **(S2)** The Donkey Blast Helm minigame does not logically require any items, despite using a Baboon Blast barrel.
 - **(S2)** The Lanky Sprint Helm minigame can be completed comfortably by any Kong and does not logically require Sprint.
 - **(S2)** The Chunky Helm shooting minigame logically requires Homing, Sniper, or the hard shooting setting to deal with potentially troublesome mushrooms that hide behind boxes.
 - **(S2)** Some Mad Maze Mauls have logical requirements due to the enemies contained within.
