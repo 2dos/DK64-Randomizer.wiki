@@ -116,4 +116,4 @@ This can include level 4's lobby in some circumstances.
 - **(S2)** The Helm Battle Arena (no matter where it is) always logically requires the Blast-O-Matic to be deactivated.
 - **(S2)** The fill always fills Helm with valid items. This is to aid the fill in more location-starved settings.
 - **(S2)** Donkey's K. Rool phase logically requires no items, despite using Baboon Blast barrels.
-- **(S2)** Tiny's K. Rool phase logically requires Feather and Twirl. You can also damage K. Rool's toes with Oranges. but this is not in logic. You do not need Twirl to jump over the shockwaves.
+- **(S2)** Tiny's K. Rool phase logically requires Feather and Mini Monkey. You can also damage K. Rool's toes with Oranges. but this is not in logic. You do not need Twirl to jump over the shockwaves.
