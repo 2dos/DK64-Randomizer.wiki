@@ -72,4 +72,3 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Diving underwater without the dive move is **banned**. (Exception: entering Galleon lobby through a loading zone that isn't underwater is **allowed**.)
 * Accessing the Helm Lobby loading zone without using the Monkeyport pad to get there is **banned**.
 * Clearing the Hideout Helm B Locker without using Chunky, Gorilla Gone and Vines is **banned**.
-* Using Tiny's gun in the K Rool fight without actually having Feather Bow is **banned**. (To clarify, Tiny takes out her gun in the toes section of the fight no matter if you have Feather Bow or not. As an alternative, you can still use oranges if you never found Feather Bow to damage the toes.)
