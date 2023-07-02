@@ -35,7 +35,7 @@ Anything not listed is turned off/left vanilla by default. For the entire detail
   * Galleon's K Rool Ship in the lighthouse area is pre-spawned.
   * Galleon's instrument pads and switches open the sunken ship doors permanently (instead of closing on a timer).
     * Multiple doors can be opened at the same time.
-  * Caves' 5 Door igloo instrument pads are pre-spaned.
+  * Caves' 5 Door igloo instrument pads are pre-spawned.
 * [Faster GB Checks](https://github.com/2dos/DK64-Randomizer/wiki/Feature-Explanations#fast-golden-bananas) enabled.
 * Smaller Shops enabled. Shops are capped at offering 3 moves maximum for purchase.
 * Logic: Glitchless Logic.
