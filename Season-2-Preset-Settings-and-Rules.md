@@ -37,7 +37,7 @@ Anything not listed is turned off/left vanilla by default. For the entire detail
     * Multiple doors can be opened at the same time.
   * Caves' 5 Door igloo instrument pads are pre-spawned.
 * [Faster GB Checks](https://github.com/2dos/DK64-Randomizer/wiki/Feature-Explanations#fast-golden-bananas) enabled.
-* Smaller Shops enabled. Shops are capped at offering 3 moves maximum for purchase.
+* Smaller Shops enabled. Shops are capped at offering 3 items maximum for purchase.
 * Logic: Glitchless Logic.
 * Win Condition: Beat K. Rool.
 * Free Trade Agreement: Major Collectables. Blueprints, Keys, Crowns, Golden Bananas, potions and rainbow coins are able to be picked up by any Kong if they are able to.
