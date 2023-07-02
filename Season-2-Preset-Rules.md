@@ -33,7 +33,7 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 
 ### Banned:
 
-* Entering a lobby without opening it in K Lumsy
+* Entering a lobby without opening it ~~in K Lumsy~~ (**Keys get auto turned-in upon grabbing them under Season 2 settings.**)
 * Entering a level without removing the B. Locker
 * Going Out of Bounds/Through Walls
 * Low Gravity Abuse Tricks (Moon Kicks, Moon Lanks)
