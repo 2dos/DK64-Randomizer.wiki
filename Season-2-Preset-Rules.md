@@ -62,7 +62,7 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Klaptrap Kontrol Glitch (Kong control in mini games where you otherwise cant control or have limited control of your kong. Restart the mini game if this happens.)
 * Collecting a GB spawned from a race without completing the race
 * ~~Entering the Mini Monkey pipe in Hideout Helm as a regular-sized kong~~ (**This section is skipped in Season 2 settings.**)
-* Taking fairy pictures through an object/wall/door/etc (VC only)
+* Taking fairy pictures through an object/wall/door/etc (VC/emulator only)
 
 **Caveat to banned glitches: We know DK64 is incredibly buggy. Accidental glitches that save no or very minimal time will not invalidate a run.**
 
