@@ -40,7 +40,7 @@ Anything not listed is turned off/left vanilla by default. For the entire detail
 * Smaller Shops enabled. Shops are capped at offering 3 moves maximum for purchase.
 * Logic: Glitchless Logic.
 * Win Condition: Beat K. Rool.
-* Free Trade Agreement: Major Collectables. Blueprints, Keys, Crowns and Golden Bananas are able to be picked up by any Kong if they are able to.
+* Free Trade Agreement: Major Collectables. Blueprints, Keys, Crowns, Golden Bananas, potions and rainbow coins are able to be picked up by any Kong if they are able to.
 * Activate Bananaports: Isles only. Isles bananaport pads are pre-activated.
 * Crown enemies: Easy.
 * B Lockers: random amounts, capped at 60 GBs for the Hideout Helm B Locker.
