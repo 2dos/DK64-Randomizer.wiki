@@ -52,7 +52,7 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Duplication in any form
 * Remote blueprint collection
 * Spawn Snags
-* Collecting objects not belonging to that specific kong (**Randomizer change clarification**: any kong can collect any collectable dropped by a Kasplat)
+* Collecting objects not belonging to that specific kong (**Randomizer change clarification**: any kong can collect any collectable dropped by a Kasplat under Season 2 settings)
 * No Clip
 * Feather Corruption
 * Skew Walking
