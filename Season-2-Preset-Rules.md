@@ -20,7 +20,7 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Resetting the console
 * Pause exiting a level
 * Orange/Move Dives (exception: gun dives, diving without having the diving move)
-* ~~GB Dance Skips~~ (**Dance skips are removed from Season 2 settings.**)
+* ~~GB Dance Skips~~ (**GB dance cutscenes have been removed from Season 2 settings.**)
 * Jumping out of bonus/training/helm barrels after completing them
 * Bridge Grab in Diddy's Mountain in Japes
 * Chimpy Charging the "KONG" switches in Tiny's area in Aztec before raising the platforms
