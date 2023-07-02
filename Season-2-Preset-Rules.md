@@ -16,11 +16,11 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Slope Resets
 * Power Slides/Z-Slides
 * Crouch Fall
-* Cutscene Skips (Cancelling a cutscene with another one, playing your instrument to override them) (exception: cannon shots cannot be interrupted)
+* Cutscene Skips (Cancelling a cutscene with another one, playing your instrument to override them) (exception: cannons that shoots the kongs themselves cannot be interrupted)
 * Resetting the console
 * Pause exiting a level
 * Orange/Move Dives (exception: gun dives, diving without having the diving move)
-* ~~GB Dance Skips~~ (**Dance skips were removed from Randomizer.**)
+* ~~GB Dance Skips~~ (**Dance skips are removed from Season 2 settings.**)
 * Jumping out of bonus/training/helm barrels after completing them
 * Bridge Grab in Diddy's Mountain in Japes
 * Chimpy Charging the "KONG" switches in Tiny's area in Aztec before raising the platforms
@@ -29,7 +29,7 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Putting the gun in the light in Diddy's phase in K Rool, or peanut ammo clipping through the light, to shoot the switch from the opposite side (very easy to accidentally do)
 * Mechanical Fish Desync (which allows you to shoot targets through the fan blades)
 * Taking fairy pictures of the Aztec fairy in Tiny's 5 door temple or the Castle fairy in the museum in the Mini Monkey walkways
-* ~~Filling up the top 5 scores in the DK Arcade beforehand so you don't high score mid-run~~ (**Not an issue in Randomizer.**)
+* ~~Filling up the top 5 scores in the DK Arcade beforehand so you don't high score mid-run~~ (**Not an issue in Season 2 settings.**)
 
 ### Banned:
 
@@ -61,7 +61,7 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Gun Dive
 * Klaptrap Kontrol Glitch (Kong control in mini games where you otherwise cant control or have limited control of your kong. Restart the mini game if this happens.)
 * Collecting a GB spawned from a race without completing the race
-* ~~Entering the Mini Monkey pipe in Hideout Helm as a regular-sized kong~~ (**This section is skipped in Randomizer.**)
+* ~~Entering the Mini Monkey pipe in Hideout Helm as a regular-sized kong~~ (**This section is skipped in Season 2 settings.**)
 * Taking fairy pictures through an object/wall/door/etc (VC only)
 
 **Caveat to banned glitches: We know DK64 is incredibly buggy. Accidental glitches that save no or very minimal time will not invalidate a run.**
