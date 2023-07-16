@@ -35,10 +35,6 @@ In order to run BizHawk, you may need to install the [pre-requisites](https://gi
 
 **NOTE**: BizHawk tries to emulate the lag of the N64 and is more PC intensive. If this doesn't sound like something you'd be happy with using, use a different platform.
 
-### BizHawk (DK64 Edition) Troubleshooting
-#### The game is too laggy in `insert area here`
-- BizHawk tries to emulate the lag of the Nintendo 64 due to being primarily intended as an emulator to make [Tool Assisted Speedruns](https://www.youtube.com/watch?v=Ietk1-Wb7oY). As such, in-game lag is expected. Additionally, for similar reasons, the emulator is more intensive on your computer than other emulators which don't strive for similar goals. If this is something you do not want, use another platform instead (except N64)
-
 ## Project 64 3.0
 
 [Project 64 3.0](https://www.pj64-emu.com/public-releases) introduced several changes that fixed several problems with DK64 emulation that older versions had. By default, Project 64 should detect that Donkey Kong 64 is the game being played when a DK64 Randomizer ROM is loaded. However, there are still adjustments that need to be made to make it fully playable with DK64 Randomizer. 
@@ -66,12 +62,6 @@ Save Type=16kbit Eeprom
 Linking=Off
 ```
 
-### Project 64 Troubleshooting
-#### Jittery Camera
-- Make sure `Emulate frame buffer` is on in `Options > Graphics Settings > Frame buffer`
-#### Getting a fatal error or some form of other error upon booting ROM
-- This is most likely a symptom of `Project64.rdb` being incorrectly set up. I would advise re-performing those steps, ensuring that you are overwriting the existing `Project64.rdb` file located in the config folder, and that your file is named **EXACTLY** `Project64.rdb`
-
 # Do not use
 
 ## Project 64 versions 0, 1 or 2
@@ -91,3 +81,15 @@ Use the specific DK64 build of Bizhawk instead; you will not be able to save the
 # Anything Else Not Listed
 
 Anything listed under **Do Not Use** or anything else that isn't listed on this page will not be officially supported by DK64 Randomizer.
+
+# Troubleshooting
+
+## BizHawk (DK64 Edition)
+### The game is too laggy in `insert area here`
+- BizHawk tries to emulate the lag of the Nintendo 64 due to being primarily intended as an emulator to make [Tool Assisted Speedruns](https://www.youtube.com/watch?v=Ietk1-Wb7oY). As such, in-game lag is expected. Additionally, for similar reasons, the emulator is more intensive on your computer than other emulators which don't strive for similar goals. If this is something you do not want, use another platform instead (except N64)
+
+## Project64 3.0
+### Jittery Camera
+- Make sure `Emulate frame buffer` is on in `Options > Graphics Settings > Frame buffer`
+## Getting a fatal error or some form of other error upon booting ROM
+- This is most likely a symptom of `Project64.rdb` being incorrectly set up. I would advise re-performing those steps, ensuring that you are overwriting the existing `Project64.rdb` file located in the config folder, and that your file is named **EXACTLY** `Project64.rdb`
