@@ -87,6 +87,10 @@ Anything listed under **Do Not Use** or anything else that isn't listed on this 
 ## BizHawk (DK64 Edition)
 ### The game is too laggy in `insert area here`
 - BizHawk tries to emulate the lag of the Nintendo 64 due to being primarily intended as an emulator to make [Tool Assisted Speedruns](https://www.youtube.com/watch?v=Ietk1-Wb7oY). As such, in-game lag is expected. Additionally, for similar reasons, the emulator is more intensive on your computer than other emulators which don't strive for similar goals. If this is something you do not want, use another platform instead (except N64)
+### I'm getting an expansion pak message on boot/emulator setup message on the main menu
+- You've almost certainly downloaded regular BizHawk. Please download the DK64 Edition instead
+### I'm getting errors regarding Microsoft C++ Redistributable 2015 before even getting to the emulator
+- You've most likely not fully installed the pre-requisites for BizHawk. Please run the [pre-requisites](https://github.com/TASEmulators/BizHawk-Prereqs/releases/tag/1.4) program. If you are still getting the error, Microsoft should have a download somewhere. Google is your friend.
 
 ## Project64 3.0
 ### Jittery Camera
