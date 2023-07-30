@@ -1,6 +1,6 @@
 ## Dirt Patches
 <details>
-<summary>Dirt Patches</summary>
+<summary>Click to expand</summary>
 
 ### DK Isles
 - Where the Banana Hoard was
@@ -37,7 +37,7 @@
 
 ## Fairies
 <details>
-<summary>Fairies</summary>
+<summary>Click to expand</summary>
 
 ### DK Isles
 - Hunky Chunky Barrel Island
@@ -79,7 +79,7 @@
 
 ## Battle Crown Pads
 <details>
-<summary>Battle Crown Pads</summary>
+<summary>Click to expand</summary>
 
 ### DK Isles
 - Inside the Snide's Room on Krem Isles, under a boulder
@@ -96,10 +96,10 @@
 - Hideout Helm: At the top of the Blast-o-Matic Machine
 </details>
 
-<details>
-
 ## Kasplats
-<summary>Kasplats</summary>
+
+<details>
+<summary>Click to expand</summary>
 
 ### DK Isles
 - Inside Hideout Helm Lobby on a lone island
