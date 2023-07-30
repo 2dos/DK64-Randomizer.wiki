@@ -3,7 +3,19 @@ The following links are links to a list of locations which certain item groups c
 
 ## Stable Branch
 
-- There are currently no lists for Stable Branch. This will be amended when 2.0 gets released
+[Banana Fairy Locations](https://github.com/2dos/DK64-Randomizer/blob/master/wiki-lists/FAIRIES.MD)
+
+[Battle Crown Pad Locations](https://github.com/2dos/DK64-Randomizer/blob/master/wiki-lists/CROWNS.MD)
+
+[Colored Banana Locations](https://github.com/2dos/DK64-Randomizer/blob/master/wiki-lists/COLORED_BANANAS.MD)
+
+[Coin Locations](https://github.com/2dos/DK64-Randomizer/blob/master/wiki-lists/COINS.MD)
+
+[Dirt Patch Locations](https://github.com/2dos/DK64-Randomizer/blob/master/wiki-lists/PATCHES.MD)
+
+[Kasplat Locations](https://github.com/2dos/DK64-Randomizer/blob/master/wiki-lists/KASPLATS.MD)
+
+[Wrinkly & Troff 'n' Scoff Locations](https://github.com/2dos/DK64-Randomizer/blob/master/wiki-lists/DOORS.MD)
 
 ## Dev Branch
 
