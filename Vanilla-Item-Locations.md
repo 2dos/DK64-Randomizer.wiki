@@ -1,3 +1,4 @@
+## Dirt Patches
 <details>
 <summary>Dirt Patches</summary>
 
@@ -34,6 +35,7 @@
 - At the top of the Castle behind Snide's
 </details>
 
+## Fairies
 <details>
 <summary>Fairies</summary>
 
@@ -75,6 +77,7 @@
 - Two fairies inside Key 8 Room, Taking photo of the correct fairy counts as capturing both.
 </details>
 
+## Battle Crown Pads
 <details>
 <summary>Battle Crown Pads</summary>
 
@@ -94,6 +97,8 @@
 </details>
 
 <details>
+
+## Kasplats
 <summary>Kasplats</summary>
 
 ### DK Isles
