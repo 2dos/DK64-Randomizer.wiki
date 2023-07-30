@@ -157,3 +157,33 @@
 - On a ledge at the bottom of the castle, near the entrance to the lower cave
 - Inside the upper cave, near Candy's Music Shop
 </details>
+
+## Melon Crates
+<details>
+<summary>Click to expand</summary>
+
+### Jungle Japes
+- Behind the Mountain near Snide's HQ
+- Behind the Rambi Door near the stormy area
+
+### Angry Aztec
+- Inside the Llama Temple in between the two warp pads
+- Near the rising Gong Tower
+- **On top** of Llama Temple, only accessible with a rocketbarrel
+
+### Frantic Factory
+- Near Candy's and Cranky's shops
+- Near Funky's Armory
+
+### Gloomy Galleon
+- Near the cactus-like structure near Funky's Armory
+
+### Fungi Forest
+- Near the Dark Attic in the Mill area
+- Near the Rocketbarrel in the Owl Tree area
+- To the side of the Thornvine Barn
+- **Inside** Thornvine Barn
+
+### Creepy Castle
+- Behind entrance to Mausoleum
+</details>
