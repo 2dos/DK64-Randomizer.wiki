@@ -1,42 +1,33 @@
 <img src="https://github.com/2dos/DK64-Randomizer/blob/master/static/img/logo.png?raw=true" width="100%"/>
 
 ## New? Start Here
-<details>
-<summary>Setting up DK64 Randomizer</summary>
 
-- [Consoles and Emulators](https://github.com/2dos/DK64-Randomizer/wiki/Consoles-and-Emulators)
-- [Advanced Homebrew Header](https://github.com/2dos/DK64-Randomizer/wiki/Advanced-Homebrew-ROM-Header)
-- [Running the Website](https://github.com/2dos/DK64-Randomizer/wiki/Using-the-Program-and-Patching-Information)
-
-</details>
-
-<details>
-<summary>Logic, Hints and Game Information</summary>
-
-- [Logic Tips & Tricks](https://github.com/2dos/DK64-Randomizer/wiki/Logic-Tips-and-Tricks)
-- [All about Hints](https://github.com/2dos/DK64-Randomizer/wiki/All-About-Hints)
-- [Lesser Known Game Knowledge](https://github.com/2dos/DK64-Randomizer/wiki/Lesser-known-game-knowledge)
-- [General Strategies](https://github.com/2dos/DK64-Randomizer/wiki/General-Strategies)
-- [Vanilla Coin Locations](https://github.com/2dos/DK64-Randomizer/wiki/Banana-Coin-Locations)
-- [Vanilla Item Locations](https://github.com/2dos/DK64-Randomizer/wiki/Vanilla-Item-Locations)
-- [Custom Locations](https://github.com/2dos/DK64-Randomizer/wiki/Custom-Location-Lists)
-
-
-</details>
-
-<details>
-<summary>Racing and Sharing Seeds</summary>
-
-- [Season 2 Settings & Rules](https://github.com/2dos/DK64-Randomizer/wiki/Season-2-Preset-Settings-and-Rules)
-- [Async Races](https://github.com/2dos/DK64-Randomizer/wiki/Async-Races)
-- [Sharing a Seed](https://github.com/2dos/DK64-Randomizer/wiki/Sharing-a-seed)
-
-</details>
-
-<details>
-<summary>Custom Music</summary>
-
-- [Creating Cosmetic Packs](https://github.com/2dos/DK64-Randomizer/wiki/Creating-Cosmetics-Data-packs)
-- [Recommended Music Editors](https://github.com/2dos/DK64-Randomizer/wiki/Recommendations-on-Music-Editors)
-
-</details>
+<ul>
+<li>Setting up DK64 Randomizer</li>
+<ul>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Consoles-and-Emulators">Consoles and Emulators</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Advanced-Homebrew-ROM-Header">Advanced Homebrew Header</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Using-the-Program-and-Patching-Information">Running the Website</a></li>
+</ul>
+<li>Logic, Hints and Game Information</li>
+<ul>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Logic-Tips-and-Tricks">Logic Tips & Tricks</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/All-About-Hints">All about Hints</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Lesser-known-game-knowledge">Lesser Known Game Knowledge</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/General-Strategies">General Strategies</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Banana-Coin-Locations">Vanilla Coin Locations</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Vanilla-Item-Locations">Vanilla Item Locations</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Custom-Location-Lists">Custom Locations</a></li>
+</ul>
+<li>Racing and Sharing Seeds</li>
+<ul>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Season-2-Preset-Settings-and-Rules">Season 2 Settings & Rules</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Async-Races">Async Races</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Sharing-a-seed">Sharing a Seed</a></li>
+</ul>
+<li>Custom Music</li>
+<ul>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Creating-Cosmetics-Data-packs">Creating Cosmetic Packs</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Recommendations-on-Music-Editors">Recommended Music Editors</a></li>
+</ul>
+</ul>
