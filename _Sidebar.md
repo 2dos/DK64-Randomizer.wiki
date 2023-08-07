@@ -14,6 +14,7 @@
 - [Logic Tips & Tricks](https://github.com/2dos/DK64-Randomizer/wiki/Logic-Tips-and-Tricks)
 - [All about Hints](https://github.com/2dos/DK64-Randomizer/wiki/All-About-Hints)
 - [Lesser Known Game Knowledge](https://github.com/2dos/DK64-Randomizer/wiki/Lesser-known-game-knowledge)
+- [General Strategies](https://github.com/2dos/DK64-Randomizer/wiki/General-Strategies)
 - [Vanilla Coin Locations](https://github.com/2dos/DK64-Randomizer/wiki/Banana-Coin-Locations)
 - [Vanilla Item Locations](https://github.com/2dos/DK64-Randomizer/wiki/Vanilla-Item-Locations)
 - [Custom Locations](https://github.com/2dos/DK64-Randomizer/wiki/Custom-Location-Lists)
