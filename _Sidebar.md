@@ -1,4 +1,4 @@
-<img src="https://github.com/2dos/DK64-Randomizer/blob/master/static/img/logo.png?raw=true" width="20%"/>
+<img src="https://github.com/2dos/DK64-Randomizer/blob/master/static/img/logo.png?raw=true" width="100%"/>
 
 ## New? Start Here
 <details>
