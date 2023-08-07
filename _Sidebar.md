@@ -1,3 +1,5 @@
+<img src="https://github.com/2dos/DK64-Randomizer/blob/master/static/img/logo.png?raw=true" width="20%"/>
+
 ## New? Start Here
 <details>
 <summary>Setting up DK64 Randomizer</summary>
