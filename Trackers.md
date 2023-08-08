@@ -20,4 +20,4 @@ Instructions: [Link](https://github.com/2dos/bananatracker)
 ## Excel Based Trackers
 
 ### Kremling Kapture Tracker
-*(Made by Ballaam)*
+*(Made by Ballaam)*: [Link](https://docs.google.com/spreadsheets/d/1nTZYi36dFaTB1XCgB7dJJffMsaKz-wOFmP5nDo8l3Uo/edit#gid=0)
