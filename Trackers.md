@@ -7,6 +7,7 @@ The following wiki article serves as a list of all trackers which have been made
 
 Instructions: [Link](https://github.com/2dos/bananatracker)
 
+Basic Tracker which allows you to track what items you have obtained
 
 ### Map Tracker
 *(Made by ElectricFortune)*: [Link](https://github.com/Electric-Fortune/bananatracker)
@@ -16,6 +17,8 @@ Instructions: [Link](https://github.com/2dos/bananatracker)
 
 ### Spoiler Hints Tracker (Track-o-matic)
 *(Made by OnlySpaghettiCode)*: [Link](https://github.com/Brian0255/Track-O-Matic/releases)
+
+**2.1 Dev only**
 
 ## Excel Based Trackers
 
