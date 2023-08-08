@@ -4,6 +4,7 @@ The following wiki article serves as a list of all trackers which have been made
 
 ### Emotracker
 *(Made by JXJacob and 2dos)*: [Link](https://github.com/2dos/bananatracker/archive/refs/heads/master.zip)
+
 Instructions: [Link](https://github.com/2dos/bananatracker)
 
 
