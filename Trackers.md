@@ -3,19 +3,18 @@ The following wiki article serves as a list of all trackers which have been made
 ## Primary Trackers
 
 ### Emotracker
-*(Made by JXJacob and 2dos)*
+*(Made by JXJacob and 2dos)*: [Link](https://github.com/2dos/bananatracker/archive/refs/heads/master.zip)
+Instructions: [Link](https://github.com/2dos/bananatracker)
+
 
 ### Map Tracker
-*(Made by ElectricFortune)*
+*(Made by ElectricFortune)*: [Link](https://github.com/Electric-Fortune/bananatracker)
 
-### Gossip Stone Tracker
-*(Made by JXJacob)*
-
-### Autotracker
-*(Made by JXJacob)*
+### Wrinky Hint Tracker + Autotracker
+*(Made by JXJacob)*: [Link](https://github.com/jxjacob/GSTHD/releases/latest)
 
 ### Spoiler Hints Tracker (Track-o-matic)
-*(Made by OnlySpaghettiCode)*
+*(Made by OnlySpaghettiCode)*: [Link](https://github.com/Brian0255/Track-O-Matic/releases)
 
 ## Excel Based Trackers
 
