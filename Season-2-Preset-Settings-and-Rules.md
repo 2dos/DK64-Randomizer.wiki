@@ -7,6 +7,7 @@
   * Lanky Phase: The start of the cutscene where K Rool slips on the final (3rd) banana peel. (Note that the Trombone playing cutscene is NOT part of this since since K Rool can miss the banana and the game won't be complete.)
   * Tiny Phase: Immediately after damaging the final (4th) toe with the final (4th) hit.
   * Chunky Phase: The start of the cutscene where K Rool gets punched after the final (3rd) hit. (This is as the cutscene begins, not when Chunky connects the punch during the cutscene.)
+  * [Click here for a video example of the exact spots for stopping the timer.](https://www.youtube.com/watch?v=ShpwgLA4-rI)
 * Using the in-game cheats menu is banned
 
 ## Settings
