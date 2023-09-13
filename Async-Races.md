@@ -1,5 +1,5 @@
 ## What are Async Races
-Async (Short for 'asyncronous') races are races that allow for competitors to perform their runs at different times, which is beneficial as everyone has differing schedules or may be in another timezone.
+Async (Short for 'asynchronous') races are races that allow for competitors to perform their runs at different times, which is beneficial as everyone has differing schedules or may be in another timezone.
 
 ## Rules
 For those wishing to compete in async races we would request that those who wish to compete adhere to the following rules:
