@@ -120,6 +120,7 @@ A region is "foolish" if you need no items inside that region.
 - Foolish hints are specific to major item locations. They only care about the locations contained in the specific region, not any events. If the Lighthouse is foolish, that does not kill every location that needs the water raised, nor does it mean that all entrances in the region are foolish in LZR.
 - You may find a hint that says "It would be foolish to collect colored bananas in {level}." This means that your medal rewards AND the boss in that level contain nothing useful.
 - These hints do take into account items locking other items. For example if you find a crown in a foolish region, you know that neither Helm door requires crowns.
+- The only vials that can be in foolish regions are Ammo Belts and Instrument Upgrades. No vials that have logic implications can be found in foolish regions.
 
 ---  
 ## Entrance Hints
