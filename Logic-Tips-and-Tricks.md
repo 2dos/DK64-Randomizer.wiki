@@ -43,6 +43,11 @@ This can include level 4's lobby in some circumstances.
   - The 120 second Mad Maze Maul logically requires the barrel's Kong's gun and either Shockwave or Oranges.
   - The 125 second Mad Maze Maul logically requires the barrel's Kong's gun.
 - **(S2)** Dogadon 2 does NOT require Primate Punch. Standard B punches also damage him while you are Hunky Chunky.
+- **(S2)** If level order is important, bosses are placed in such a way as to guarantee they are beatable in logic with moves in or before their level. This means you can use boss placement to read the placement of specific items:
+  - Hunky Chunky is always placed in or before the level that Dogadon 2 appears.
+  - Twirl is always placed in or before the level that Mad Jack appears (in non-hard bosses).
+  - Barrels is always placed in or before the level of the first barrels-required boss.
+  - If the Aztec T&S is suspiciously cheap, it is likely that Guitar is placed after Aztec and locking the majority of CBs. This one is a little trickier to read as it's not a guarantee unless it's blatant.
 
 ---  
 
