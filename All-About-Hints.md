@@ -85,7 +85,7 @@ A "strictly required" item means that every sequence of events that can logicall
 The most notable example of this is with Progressive Slams. Often you need one slam upgrade for Chunky phase. In many of those worlds, you could logically acquire either slam upgrade to beat the seed. This means that neither is "strictly required" because there exists a world where you did not go to one of the slams' locations and still beat the seed. If one slam locks the other slam, then all worlds will route through the first slam's location, making that location Way of the Hoard.
 ### Interaction with Path Hints
 While Way of the Hoard hints are *always* unique from each other, there can be some overlap with path hints. Two of your hints may be:  
-`"An item in the Giant Mushroom Exterior is on the path to Key 5."`  
+`"An item in the Giant Mushroom Insides is on the path to Key 5."`  
 `"Forest Tiny Mushroom Barrel is on the Way of the Hoard"`  
 It is possible for these to both be referring to the same location, but you cannot be certain until you have full cleared the region. It could be that Key 5 is on Forest Donkey Mushroom Cannons while Gorilla Gone is in that bonus barrel.
 ## Duplication Aversion
