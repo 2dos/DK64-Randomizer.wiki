@@ -117,6 +117,7 @@ This can include level 4's lobby in some circumstances.
 - **(S2)** You are logically required to Monkeyport into the Museum to take the photo of the fairy there. It is possible (but not in logic) to take a photo of that fairy through the glass on Chunky's side of the Museum.
 - **(S2)** Logic may require you to do the Lanky Tower with either Sniper or Homing. To hit the grape switches with Homing, you have to stand closer to the targeted switch's wall and let the homing shot carry the grape above your reticle.
 - **(S2)** Despite the Sprint barrel inside, Lanky's Greenhouse does not logically require Sprint.
+- **(S2)** Chunky's Shed can be completed by killing all the invisible enemies with either Triangle OR (Gorilla Gone + Pineapple). Both of these cases still logically require Primate Punch to open the box.
 - **(S2)** The fairy inside the tree logically requires Diving. This is because it could be possible to softlock a seed by completing Donkey Tree Sniping, raising the water, and leaving (for whatever reason). You would then need Diving to get back to the fairy.  
   The exit from that room also requires Diving for a similar reason - when the water is raised you need Diving to access it.
 
