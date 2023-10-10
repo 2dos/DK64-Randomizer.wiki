@@ -131,3 +131,4 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Accessing the Helm Lobby loading zone without using the Monkeyport pad to get there is **banned**.
 * Clearing the Hideout Helm B Locker without using Chunky, Gorilla Gone and Vines is **banned**.
 * Getting an item to go through a wall so you can collect it without the kong clipping through walls is **banned**
+* Using Chunky to grab the ledge which houses Lanky's wrinkly door in Factory Lobby to gain access to the upper floor of Factory lobby is **allowed**.
