@@ -42,6 +42,7 @@ Currently we just randomly select from the whole list of files and will eventual
 - Compressed file sizes aren't a concern with regard to DK64 Randomizer.
 </details>
 
+<details>
 <summary>An instrument is looping out of sync of other instruments when playing back my song in-game</summary>
 
 - Before importing your MIDI into `N64 Midi Tool`, check **BOTH** `No Repeaters` and `Extend Short Tracks`
