@@ -6,8 +6,8 @@ All seeds were generated on 2.1 for speed purposes. Whilst S2 on 2.1 is the same
 
 ## Links
 Jump to:
-[Item Way of the Hoard Distribution]()
-[Check Way of the Hoard Distribution]()
+- [Item Way of the Hoard Distribution](#item-way-of-the-hoard-distribution)
+- [Check Way of the Hoard Distribution](#check-way-of-the-hoard-distribution)
 
 ## Item Way of the Hoard Distribution
 Pastebin Mirror: [https://pastebin.com/acZRzL4W](https://pastebin.com/acZRzL4W)
