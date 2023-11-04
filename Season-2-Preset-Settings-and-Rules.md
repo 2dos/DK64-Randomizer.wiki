@@ -24,7 +24,7 @@ Anything not listed is turned off/left vanilla by default. For the entire detail
     * Both Beetle Races (Aztec Tiny, Caves Lanky)
     * Forest and Caves Baboon Blast Courses
     * All 4 Critter Obstacle Courses (Aztec Diddy Vulture, Galleon DK Seal, Forest Lanky Rabbit, Forest Diddy Owl)
-    * Arcade Round 1 (note - this check has been moved to the Baboon Blast course. Arcade then starts at Round 2, which is not enabled)
+    * Arcade Round 1 (note - this check has been moved to the Baboon Blast course. Arcade then starts at Round 2, which is not enabled as a randomized check)
     * Rareware Golden Banana (note - requires only 5 fairies instead of 20)
   * Battle Crowns
   * Blueprints
