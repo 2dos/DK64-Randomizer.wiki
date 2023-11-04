@@ -20,6 +20,12 @@ Anything not listed is turned off/left vanilla by default. For the entire detail
   * Shops
   * Golden Bananas
   * Tough Golden Bananas
+    * All 3 Minecart Rides (Japes Diddy, Forest Chunky, Castle DK)
+    * Both Beetle Races (Aztec Tiny, Caves Lanky)
+    * Forest and Caves Baboon Blast Courses
+    * All 4 Critter Obstacle Courses (Aztec Diddy Vulture, Galleon DK Seal, Forest Lanky Rabbit, Forest Diddy Owl)
+    * Arcade Round 1 (note - this check has been moved to the Baboon Blast course. Arcade then starts at Round 2, which is not enabled)
+    * Rareware Golden Banana (note - requires only 5 fairies instead of 20)
   * Battle Crowns
   * Blueprints
   * Keys
@@ -33,7 +39,7 @@ Anything not listed is turned off/left vanilla by default. For the entire detail
 * No shuffled custom locations.
 * Entrance randomizer: Level Order. Only the lobby entrance loading zones are shuffled. Hideout Helm is always level 8.
   * Switches inside each level will always match the level slot the levels gets randomized to: levels 1-4 will only require Simian Slam, 5-6 requires Super Simian Slam, 7 requires Super Duper Simian Slam
-* Miscellaneous randomized items: enemies (including the Kop from Stealthy Snoop), bonus barrel games (exceptions: no Minecart Mayhem, Beaver Bother or Teetering Turtle Trouble), enemy speed, boss locations, puzzle solutions, K rool phase order, Helm room order, kong required for boss fights, shop prices (1-8 coins with a 4.5 coin average cost).
+* Miscellaneous randomized items: enemies (including the Kop from Stealthy Snoop), bonus barrel games (exceptions: no Minecart Mayhem, Beaver Bother or Teetering Turtle Trouble), enemy speed, boss locations, puzzle solutions, K Rool phase order, Helm room order, kong required for boss fights, shop prices (1-8 coins with a 4.5 coin average cost).
 * Various GBs with high requirements have been adjusted.
   * Aztec 5 Door Temple switches are pre-spawned.
   * Factory's Production Room is turned on automatically.
