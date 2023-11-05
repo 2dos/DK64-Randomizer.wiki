@@ -34,8 +34,7 @@ Currently we just randomly select from the whole list of files and will eventual
 7. Click `Download`.
 8. Happy Donkin'
 
-<details>
-<summary>Acquire other soundfonts</summary>
+#### Acquire other soundfonts
 
 1) Open N64 SoundBank Tool (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/tree/master)
 2) Select the game of your choice in the dropdown and load the relevant ROM
@@ -46,8 +45,6 @@ Currently we just randomly select from the whole list of files and will eventual
 7) In the prompt that has popped up: `Select all in all Soundfonts > Ok`
 8) `File > Save as > Save as a .sf2 file`
 9) The SF2 file you just saved should now be the relevant soundfont you can work from. Feel free to uninstall Viena64 as you will no longer need it.
-
-</details>
 
 ### Common Problems
 <details>
