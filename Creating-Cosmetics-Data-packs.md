@@ -1,7 +1,5 @@
 Quick Navigation
-```
-- [Pack Formats](#pack-formats)
-```
+> - [Pack Formats](#pack-formats)
 
 ## Pack Formats
 
