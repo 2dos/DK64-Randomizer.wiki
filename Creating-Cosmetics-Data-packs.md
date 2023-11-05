@@ -1,3 +1,8 @@
+Quick Navigation
+```
+- [Pack Formats](#pack-formats)
+```
+
 ## Pack Formats
 
 If you want to create your own cosmetic pack you need to adhere to the following format.
