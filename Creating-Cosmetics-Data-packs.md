@@ -1,5 +1,16 @@
 Quick Navigation
 > - [Pack Formats](#pack-formats)
+> - [Creating Custom Music](#creating-custom-music)
+> - - [Video Tutorial](#video-tutorial)
+> - - [Acquiring the DK64 Soundfont](#acquiring-the-dk64-soundfont)
+> - - - [Acquire other Soundfonts](#acquire-other-soundfonts)
+> - - [Other Problems](#common-problems)
+> - [Custom Music Categorization](#custom-music-categorization)
+> - - [Background Music](#background-music)
+> - - [Major Items](#major-items)
+> - - [Minor Items](#minor-items)
+> - - [Events](#events)
+> - - [Other](#other)
 
 ## Pack Formats
 
