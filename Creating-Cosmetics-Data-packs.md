@@ -34,6 +34,21 @@ Currently we just randomly select from the whole list of files and will eventual
 7. Click `Download`.
 8. Happy Donkin'
 
+<details>
+<summary>Acquire other soundfonts</summary>
+
+1) Open N64 SoundBank Tool (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/tree/master)
+2) Select the game of your choice in the dropdown and load the relevant ROM
+3) Select `"Write all DLS Soundfont Banks"`, and select a folder. It should write a file called `ExtractedSoundbank_00.dls` in there
+4) Go to this page and [download the installation package for Viena64](http://www.synthfont.com/Downloads.html)
+5) Do all the installation setup. You will only need this program for the next 5-10 minutes.
+6) `File > Import Soundfonts > Click "Ok" > Files > Select the ExtractedSoundbank_00.dls file > Open`
+7) In the prompt that has popped up: `Select all in all Soundfonts > Ok`
+8) `File > Save as > Save as a .sf2 file`
+9) The SF2 file you just saved should now be the relevant soundfont you can work from. Feel free to uninstall Viena64 as you will no longer need it.
+
+</details>
+
 ### Common Problems
 <details>
 <summary>Important changes between vanilla DK64 and Randomizer</summary>
