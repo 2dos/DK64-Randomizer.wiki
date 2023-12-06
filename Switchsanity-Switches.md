@@ -1,0 +1,18 @@
+- Isles monkeyport pad 
+- Helm lobby gone pad 
+- Aztec lobby feather switch 
+- Forest lobby feather switch 
+- Isles main trombone pad 
+- Japes Hive area switches 
+- Japes Switch to Rambi 
+- Japes Switch to painting 
+- Japes Diddy Cave switches 
+- Aztec Blueprint door switches 
+- Aztec llama switches 
+- Aztec quicksand tunnel switch 
+- Aztec Guitar pad 
+- Galleon lighthouse switch 
+- Galleon shipwreck switch 
+- Galleon cannon game switches 
+- Forest Yellow tunnel switch (owl tree) 
+- Forest Green tunnel switches (beanstalk area)
