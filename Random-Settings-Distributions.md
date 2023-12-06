@@ -9,6 +9,7 @@ Jump to:
 - [Difficult (With QoL Shuffle)](#difficult-with-qol-shuffle)
 
 ## Easy
+Back to top: [Click](#links)
 ### Always On
 * Item Randomizer
 * Move Randomizer: Cross-Kong Purchases
@@ -127,6 +128,7 @@ Jump to:
 * Junk items: 50%
 
 ## Standard
+Back to top: [Click](#links)
 ### Always On
 * Item Randomizer
 * Shuffle Kongs
@@ -249,6 +251,7 @@ Jump to:
 * Melon Crates: 50%
 
 ## Difficult
+Back to top: [Click](#links)
 ### Always On
 * Item Randomizer
 * Shuffle Kongs
@@ -418,6 +421,7 @@ Jump to:
 * Rainbow Coins: gain 5-30 seconds, usually close to 15
 
 ## Difficult (With QoL Shuffle)
+Back to top: [Click](#links)
 ### Always On
 * Item Randomizer
 * Shuffle Kongs
