@@ -176,4 +176,48 @@ It is possible to deduce the relative lengths of paths for each key depending on
 ### Fixed Number of K. Rool Hints
 There exists a niche corner case for K. Rool path hints in the Fixed setting:  
 `"Very little is on the path to K. Rool."`  
-This means that there are fewer than 5 hintable things on the path to K. Rool. This usually manifests through some combination of Donkey phase being required, a number of K. Rool moves in your starting move set, and/or other moves being lightly locked.  
+This means that there are fewer than 5 hintable things on the path to K. Rool. This usually manifests through some combination of Donkey phase being required, a number of K. Rool moves in your starting move set, and/or other moves being lightly locked.
+
+---
+## Dev Hints (coming in 2.1)
+### Multipath
+Multipath hints are a natural extension of path generation. Instead of one move hinted to one path, it is **one move** hinted to **every path** it is on.
+- These share the same hint regions, endpoints, and assumptions as the old single-path hints.
+- Hints can point to key and win condition paths at the same time. e.g. `Something in the Lighthouse Area is on the path to Key 8 and K. Rool vs. Lanky`
+- Every endpoint in your seed is guaranteed to be on at least one multipath hint unless hinting it would be useless. This might look like: `Your training with Mini Monkey is on the path to K. Rool vs Tiny` (and nothing else!)
+- Keys 1 and 2 in simple level order are no longer given direct item hints, and are instead given paths and folded into the multipath hints. You may see things on the path to Key 2 now.
+- Same hint availability rules apply: if you're missing a Key 2 hint, it should be available without Key 2.
+- All multipath hints will always point to different items. Identically worded multipath hints still point to different items (as path hints do).
+- You can get a LOT of paths hinted for a single item. Fear not! This is usually a very important item with broad uses and your path hints that point to single paths usually help home in on your goals.
+- The number of multipath hints you get is tied to the overall length of your paths by a similar formula as before. It calculates how many hints you would get in the old version (see Path Endpoints section above) and then gives you about that many Multipath hints. To simplify, you should be getting a comparable amount of multipath hints as you got path hints. Given that they generally give more info, this is a buff!
+#### Negative Information from Multipath
+Because ALL paths are hinted for the chosen item, you can use that information to deduce what an item is NOT on the path to. This may assist you as you track down your last items - remember what they cannot be behind!
+- e.g. `Something in the Main Isle is on the path to Key 4 and K. Rool vs Diddy` (and NOT on the path to any other Keys or K. Rool phases!)   
+
+### Foreseen Pathless
+An item is "foreseen pathless" if it is not on the path to anything. This essentially means the item is not "strictly required" and is not Way of the Hoard.
+- The hint will look something like: `I have foreseen that there are no paths to the Hoard which contain Baboon Blast.`
+- You may need a pathless item to satisfy an either/or, but it will still not be on any paths. e.g. Japes Painting Hill Dirt can be acquired with either Orangstand or Pony Tail Twirl. If both are available, then an item in that dirt patch would not prevent either from being hinted pathless.
+- Only moves can be hinted pathless. You're welcome beanlievers.
+- Progressive Slams cannot be hinted pathless.
+- Certain moves are obviously more important than others, and the hints are biased to hint those moves pathless more than others. The moves are: every gun, every instrument, Vines, Diving, Barrels, Camera, Shockwave, Rocketbarrel, Mini Monkey, and Primate Punch.
+
+### Region Potion Counts
+These hints tell you how many potions are contained in a hint region.
+- The hint will look something like: `Scouring the Forest Mills will yield you 2 potions.`
+- The hints have nothing to do with the quality of the potion. Instrument Upgrades and Ammo Belts are included in the count!
+- Eligible hint regions are regions that *are not shops* and contain at least one potion.
+- There is no bias to what eligible regions it will select.
+- *This only counts potions!* You may find Kongs or Keys in that region that do not contribute to the count.
+
+### Other Hint Changes
+- You can only receive a maximum of 1 a Helm Order hint and 1 K. Rool Order hint. I will not apologize for Rocketbarrel locked Helm orders.
+- B. Locker and Troff 'N' Scoff value hints have been disabled for item rando. These hints are so bad they aren't even mentioned anywhere in this document.
+- The Fixed hint preset has changed to account for the new hint types. It is now the following:
+  - Helm Order: 1
+  - Kong Location: 3 (one for each locked kong)
+  - Multipath: 14
+  - Way of the Hoard: 9
+  - Foolish Region: 4
+  - Forseen Pathless: 2
+  - Region Potion Count: 2
