@@ -1,8 +1,8 @@
 This article contains a list of all switches affected by Switchsanity. Unless stated otherwise, all switches can only be randomized with switches in their same group (Eg. Feather switches can only be changed into other gun switches, Bongo Pad can only be changed into other instrument pads)
 
 ## DK Isles
-- Isles Monkeyport pad: Monkeyport, Baboon Balloon, Baboon Blast
-- Helm lobby Gone pad: Gorilla Gone, Chimpy Charge, Gorilla Grab, Any Instrument
+- Isles Monkeyport pad: Monkeyport Pad, Baboon Balloon Pad, Baboon Blast Pad
+- Helm lobby Gone pad: Gorilla Gone Pad, Gong, Lever, Any Instrument Pad
 - Aztec Lobby Feather switch 
 - Forest Lobby Feather switch 
 - Isles Main Trombone pad
