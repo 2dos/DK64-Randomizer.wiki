@@ -20,6 +20,7 @@
 <li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Vanilla-Item-Locations">Vanilla Item Locations</a></li>
 <li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Custom-Location-Lists">Custom Locations</a></li>
 <li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Distributions">Distributions</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Random-Settings-Distributions">Random Settings Distributions</a></li>
 </ul>
 <li>Racing and Sharing Seeds</li>
 <ul>
