@@ -1,11 +1,5 @@
-## About "No Style, All Keys"
-The preferred generator for "No Style, All Keys" (Will be frequently referred to as "NSAK") Racing is the 2.1 generator, currently on the [dev site](https://dev.dk64randomizer.com)
-
-
-    
-
-
 ## General Rules
+- The preferred generator for "No Style, All Keys" (Will be frequently referred to as "NSAK") Racing is the 2.1 generator, currently on the [dev site](https://dev.dk64randomizer.com)
 - Timer starts immediately upon pressing "A" on the screen where it displays your file's items.
 - Timing ends with the collection of the last Key (typically 8 locked in helm)
 - All races will be hosted on racetime.gg. You need to link your Twitch 
