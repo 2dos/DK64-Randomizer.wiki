@@ -4,9 +4,9 @@ This is a summary of distributions with the random settings button, currently av
 ## Links
 Jump to:
 - [Easy](#easy)
-- Standard
-- Difficult
-- Difficult (With QoL Shuffle)
+- [Standard](#standard)
+- [Difficult](#difficult)
+- [Difficult (With QoL Shuffle)](#difficult-with-qol-shuffle)
 
 ## Easy
 ### Always On
