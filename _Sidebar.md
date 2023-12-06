@@ -25,6 +25,8 @@
 <li>Racing and Sharing Seeds</li>
 <ul>
 <li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Season-2-Preset-Settings-and-Rules">Season 2 Settings & Rules</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/NSAK-Racing-Rules">NSAK Racing Rules</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Glitchless-Ruleset">Glitchless Ruleset</a></li>
 <li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Async-Races">Async Races</a></li>
 <li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Sharing-a-seed">Sharing a Seed</a></li>
 </ul>
