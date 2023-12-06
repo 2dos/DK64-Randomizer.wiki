@@ -3,7 +3,7 @@ This is a summary of distributions with the random settings button, currently av
 
 ## Links
 Jump to:
-- Easy
+- [Easy](#easy)
 - Standard
 - Difficult
 - Difficult (With QoL Shuffle)
