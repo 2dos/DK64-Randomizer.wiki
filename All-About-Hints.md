@@ -221,3 +221,35 @@ These hints tell you how many potions are contained in a hint region.
   - Foolish Region: 4
   - Forseen Pathless: 2
   - Region Potion Count: 2
+
+---
+## Item Hinting Hints (Dev)
+This is an entirely separate hint system designed to be a streamlined experience. It is intended to be more approachable than learning paths while still maintaining complexity and depth in analysis. It is entirely separate from the standard hint system, as none of the above hint types will appear.
+
+### Hint Structure
+The hints have a 50/50 chance to be either:
+- A: `Looking for {item}? Try looking in the {hint region}.`
+  - Hint regions are the same ones used in path hints.
+- B: `Looking for {item}? Try looking in {level} with {kong}.`
+  - This style follows the same general hint structure as the microhints (see above), meaning it could also be: `Looking for {item}? Seek {location type} in {level} for this.`
+    - Location types include Kasplats, dirt patches, fairies, and battle arenas.
+
+### What things get a hint?
+- The items that can be hinted are Kongs, Keys, and non-junk moves.
+- The priority of what gets hinted is the following:
+  - Kongs
+  - Keys
+  - Moves that are on the Way of the Hoard
+  - Moves that are not on the Way of the Hoard
+- This priority means that if a move is hinted, it is more likely to be required.
+- If a move is not hinted, it is NOT required unless your seed has so many required items that not everything could get a hint (this is rare unless you're actively trying to make a seed awful).
+
+### Hint Placement
+- Every hint door available will be taken by these item hinting hints.
+- Hints to _required_ things will try very hard to not lock themselves. 
+  - e.g. A Rocketbarrel hint will not be on the Rocketbarrel-locked door in Caves lobby unless it is not Way of the Hoard.
+  - e.g. A Key 2 hint will not be in lobby 3 or lobby 4.
+- There are a few hints that will be placed before item hinting hints:
+  - A Helm Order hint will be placed if Helm is random and required.
+  - A K. Rool Order hint will be placed if K. Rool is random and required.
+  - A hint will be placed for each random Helm door.
