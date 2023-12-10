@@ -27,6 +27,8 @@ The 64drive has not been tested, but likely works.
 
 The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up a Wii U VC inject can be found [on Ballaam's DK64 Practice ROM website](https://dk64practicerom.com/install?guide=wii_inject).
 
+**THE WII U OS VERSION MUST BE AT LEAST 5.5.6**
+
 ## Bizhawk (DK64 Edition)
 
 **NOTE**: BizHawk tries to emulate the lag of the N64 and is more PC intensive. If this doesn't sound like something you'd be happy with using, use a different platform.
