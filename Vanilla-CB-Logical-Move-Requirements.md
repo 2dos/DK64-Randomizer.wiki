@@ -164,7 +164,7 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 
 ### Chunky
 > 40 CB Requirements:
-> - Moveless
+> - Nothing
 - Moveless: 45
 - Punch: 15
 - Pineapple: 20
@@ -172,6 +172,75 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Punch, Triangle, Pineapple: 10
 
 ## Gloomy Galleon
+### DK
+> 40 CB Requirements:
+> - Coconut, Diving, Bongos
+> - Coconut, Diving, Blast
+> - Coconut, Diving, Enguarde
+> - Coconut, Diving, Slam
+- Coconut, Diving: 10
+- Coconut, Diving, Blast: 15
+- Coconut, Diving, Enguarde: 10
+- Coconut: 10
+- Diving: 15
+- Diving, Bongos: 10
+- Coconut, Diving, Slam: 30
+
+### Diddy
+> 40 CB Requirements:
+> - Diving
+- Moveless: 10
+- Coconut, Diving, Rocket: 10
+- Coconut, Diving, Rocket, Peanut: 10
+- Diving: 36
+- Diving, Guitar: 14
+- Diving, Peanut, Enguarde: 10
+- Peanut: 10
+
+### Lanky
+> 40 CB Requirements:
+> - Punch, Grape
+> - Coconut, Diving
+> - Diving, Grape, Trombone
+> - Diving, Slam, Trombone
+- Moveless: 10
+- Coconut, Diving: 26
+- Diving: 5
+- Diving, Slam: 10
+- Grape: 10
+- Diving, Trombone:  15
+- Coconut, Diving, Balloon: 4
+- Punch, Grape: 20
+
+### Tiny
+> 40 CB Requirements:
+> - Diving, Sax, Feather, Coconut
+> - Diving, Slam, Vines, Feather, Coconut
+> - Diving, Coconut, Feather, Enguarde
+> - Diving, Sax, Enguarde, Feather
+> - Diving, Slam, Vines, Enguarde, Feather
+> - Diving, Coconut, Pineapple, Feather
+- Moveless: 9
+- Slam, Diving: 10
+- Vines: 8
+- Coconut, Diving: 5
+- Coconut, Feather: 20
+- Coconut, Diving, Pineapple: 15
+- Sax, Diving: 18
+- Diving, Enguarde: 5
+- Diving, Enguarde, Feather: 10
+
+### Chunky
+> 40 CB Requirements:
+> - Diving, Coconut
+> - Diving, Pineapple
+- Moveless: 12
+- Vines: 3
+- Coconut, Diving: 35
+- Coconut, Diving, Punch: 5
+- Coconut, Diving, Pineapple: 10
+- Pineapple: 20
+- Diving: 15
 
 ## Fungi Forest
 
