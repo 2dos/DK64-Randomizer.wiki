@@ -9,9 +9,11 @@ Below each kong/level combo, it will list the requirements to reach 40 CBs (the 
 > - Diving
 > - Coconut Gun
 > - Vines
+
 Dictates that you need Diving, Coconut Gun OR Vines. Alternatively:
 > - Diving, Coconut Gun
 > - Vines
+
 Dictates that you need either Coconut Gun AND Diving, or just Vines
 
 ## Jungle Japes
