@@ -23,7 +23,7 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Moveless: 40
 - Coconut Gun: 40
 - Vines: 10
-- Vines AND Blast: 10
+- Vines, Blast: 10
 
 ### Diddy
 > 40 CB Requirements:
@@ -33,7 +33,7 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Moveless: 35
 - Diving: 10
 - Peanuts: 30
-- Peanuts AND Slam: 20
+- Peanuts, Slam: 20
 - Coconut Gun: 5
 
 ### Lanky
@@ -46,9 +46,9 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Coconut Gun: 10
 - Orangstand: 8
 - Diving: 5
-- Orangstand AND Peanuts: 20
-- Orangstand, Peanuts AND Grape: 10
-- Peanut AND Grape: 5
+- Orangstand, Peanuts: 20
+- Orangstand, Peanuts, Grape: 10
+- Peanut, Grape: 5
 
 ### Tiny
 > 40 CB Requirements:
@@ -56,10 +56,10 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 > - Feather, Coconut
 - Moveless: 10
 - Coconut Gun: 12
-- Coconut Gun AND Feather: 10
+- Coconut Gun, Feather: 10
 - Feather: 15
-- Feather AND Mini: 48
-- Peanuts AND Feather: 5
+- Feather, Mini: 48
+- Peanuts, Feather: 5
 
 ### Chunky
 > 40 CB Requirements:
@@ -67,14 +67,109 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 > - Feathers, Hunky Chunky
 > - Coconut Gun, Pineapple
 - Moveless: 30
-- Coconut Gun AND Pineapple: 30
-- Coconut Gun AND Barrel Throwing: 5
-- Feathers AND Hunky Chunky: 20
+- Coconut Gun, Pineapple: 30
+- Coconut Gun, Barrel Throwing: 5
+- Feathers, Hunky Chunky: 20
 - Barrel Throwing: 15
 
 ## Angry Aztec
+### DK
+> 40 CB Requirements:
+> - Guitar, Vines, Coconut Gun
+> - Guitar, Vines, Strong Kong, Slam
+> - Guitar, Vines, Strong Kong, one of (Coconut Gun, Grape, Feathers)
+- Moveless: 18
+- Guitar, Vines AND Coconut Gun: 30
+- Guitar, Vines, Slam, Strong Kong, one of (Coconut Gun, Grape, Feathers): 20
+- Guitar, Vines, one of (Coconut Gun, Grape, Feathers): 15
+- Guitar AND Vines: 7
+- Strong Kong: 10
+
+
+### Diddy
+> 40 CB Requirements:
+> - Guitar, Vines, Rocket
+> - Guitar, Vines, Peanut
+> - Peanuts, Slam, Diving
+
+- Moveless: 5
+- Peanuts: 10
+- Peanuts, Slam: 18
+- Peanuts, Diving: 7
+- Guitar, Vines: 30
+- Guitar, Vine, Rocket: 10
+- Guitar, Vines, Peanut: 10
+- Guitar, Vines, Coconut Gun, Slam, Strong Kong, Peanuts: 10
+
+### Lanky
+> 40 CB Requirements:
+> - Guitar, Vines
+- Moveless: 5
+- Guitar, Vines: 35
+- Guitar, Vines, Grape: 35
+- Grape, Diving: 14
+- Guitar, Vines, one of (Coconut Gun, Grape, Feathers): 11
+
+### Tiny
+> 40 CB Requirements:
+> - Guitar, Vines
+- Guitar AND Vines: 50
+- Feather, Mini, Diving: 5
+- Feather, Diving: 20
+- Guitar, Vines, one of (Coconut Gun, Grape, Feather): 3
+- Guitar, Vines, Mini, one of (Coconut Gun, Grape, Feather): 3
+- Guitar, Vines, Mini, one of (Coconut Gun, Grape, Feather), one of (Slam, Twirl): 10
+- Guitar, Vines, Feather: 10
+
+### Chunky
+> 40 CB Requirements:
+> - Pineapple
+- Moveless: 5
+- Pineapple: 59
+- Guitar, Vines: 16
+- Guitar, Vines, Pineapple: 20
 
 ## Frantic Factory
+### DK
+> 40 CB Requirements:
+> - Blast
+> - Coconut Gun
+- Moveless: 20
+- Blast: 20
+- Strong Kong: 15
+- Coconut Gun: 45
+
+### Diddy
+> 40 CB Requirements:
+> - Nothing
+- Moveless: 50
+- Spring: 20
+- Guitar, Peanuts: 30
+
+### Lanky
+> 40 CB Requirements:
+> - Nothing
+- Moveless: 47
+- Orangstand: 23
+- Grape: 20
+- Trombone, Grape: 10
+
+### Tiny
+> 40 CB Requirements:
+> - Nothing
+- Moveless: 60
+- Twirl: 5
+- Mini: 5
+- Feather: 30
+
+### Chunky
+> 40 CB Requirements:
+> - Moveless
+- Moveless: 45
+- Punch: 15
+- Pineapple: 20
+- Punch, Triangle: 10
+- Punch, Triangle, Pineapple: 10
 
 ## Gloomy Galleon
 
