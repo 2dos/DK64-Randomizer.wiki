@@ -7,6 +7,15 @@ Note: Slam requirements vary based on seed and level order. For lack of confusin
 ## Medal Requirement Calculator
 You can calculate the moves required for a specific kong/level combo for whatever your medal requirement is by using [this calculator](https://theballaam96.github.io/cb_calculator)
 
+## Jump to:
+- [Jungle Japes](#jungle-japes)
+- [Angry Aztec](#angry-aztec)
+- [Frantic Factory](#frantic-factory)
+- [Gloomy Galleon](#gloomy-galleon)
+- [Fungi Forest](#fungi-forest)
+- [Crystal Caves](#crystal-caves)
+- [Creepy Castle](#creepy-castle)
+
 ## Jungle Japes
 ### DK
 - Moveless: 40
