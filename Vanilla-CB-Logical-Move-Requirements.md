@@ -117,7 +117,7 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Feather, Mini, Diving: 5
 - Feather, Diving: 20
 - Guitar, Vines, one of (Coconut Gun, Grape, Feather): 3
-- Guitar, Vines, Mini, one of (Coconut Gun, Grape, Feather): 3
+- Guitar, Vines, Mini, one of (Coconut Gun, Grape, Feather): 2
 - Guitar, Vines, Mini, one of (Coconut Gun, Grape, Feather), one of (Slam, Twirl): 10
 - Guitar, Vines, Feather: 10
 
