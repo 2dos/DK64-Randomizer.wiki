@@ -262,9 +262,8 @@ Back to top: [Click](#jump-to)
 - Rocket: 20
 - Balloon: 20
 - Grape: 10
-- Trombone, One of (Rocket, Balloon): 5
 - Trombone: 1
-- Trombone, Balloon: 4
+- Trombone, Balloon: 9
 - Trombone, Grape: 10
 
 ### Tiny
