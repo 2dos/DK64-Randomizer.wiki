@@ -17,6 +17,8 @@ You can calculate the moves required for a specific kong/level combo for whateve
 - [Creepy Castle](#creepy-castle)
 
 ## Jungle Japes
+Back to top: [Click](#jump-to)
+
 ### DK
 - Moveless: 40
 - Coconut Gun: 40
@@ -56,6 +58,8 @@ You can calculate the moves required for a specific kong/level combo for whateve
 - Barrel Throwing: 15
 
 ## Angry Aztec
+Back to top: [Click](#jump-to)
+
 ### DK
 - Moveless: 18
 - Guitar, Vines AND Coconut Gun: 30
@@ -98,6 +102,8 @@ You can calculate the moves required for a specific kong/level combo for whateve
 - Guitar, Vines, Pineapple: 20
 
 ## Frantic Factory
+Back to top: [Click](#jump-to)
+
 ### DK
 - Moveless: 20
 - Blast: 20
@@ -129,6 +135,8 @@ You can calculate the moves required for a specific kong/level combo for whateve
 - Punch, Triangle, Pineapple: 10
 
 ## Gloomy Galleon
+Back to top: [Click](#jump-to)
+
 ### DK
 
 - Coconut, Diving: 10
@@ -179,6 +187,8 @@ You can calculate the moves required for a specific kong/level combo for whateve
 - Diving: 15
 
 ## Fungi Forest
+Back to top: [Click](#jump-to)
+
 ### DK
 - Moveless: 40
 - Coconut, Slam: 10
@@ -224,6 +234,8 @@ You can calculate the moves required for a specific kong/level combo for whateve
 - Pineapple, one of (Vine, Rocket): 10
 
 ## Crystal Caves
+Back to top: [Click](#jump-to)
+
 ### DK
 - Moveless: 25
 - Punch: 3
@@ -277,6 +289,8 @@ You can calculate the moves required for a specific kong/level combo for whateve
 - MIni, Pineapple, W3 Bonus: 10
 
 ## Creepy Castle
+Back to top: [Click](#jump-to)
+
 ### DK
 - Moveless: 50
 - Slam: 10
