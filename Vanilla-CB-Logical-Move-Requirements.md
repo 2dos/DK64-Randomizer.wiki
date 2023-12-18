@@ -253,7 +253,7 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Night: 5
 - Night, Strong Kong: 10
 - Blast: 10
-- Coconut, Peanut, Grape, Feather, Pineapple, Slam: 15
+- Coconut, Peanut, Grape, Feather, Pineapple: 15
 - Coconut: 10
 
 ### Diddy
