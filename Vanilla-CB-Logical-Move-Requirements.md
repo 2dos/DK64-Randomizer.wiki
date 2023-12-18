@@ -260,9 +260,8 @@ Back to top: [Click](#jump-to)
 - Slam, Grape: 10
 - Slam, Balloon: 5
 - Rocket: 20
-- Balloon: 15
+- Balloon: 20
 - Grape: 10
-- One of (Rocket, Balloon): 5
 - Trombone, One of (Rocket, Balloon): 5
 - Trombone: 1
 - Trombone, Balloon: 4
