@@ -65,8 +65,8 @@ Back to top: [Click](#jump-to)
 - Guitar, Vines AND Coconut Gun: 30
 - Guitar, Vines, Slam, Strong Kong, one of (Coconut Gun, Grape, Feathers): 20
 - Guitar, Vines, one of (Coconut Gun, Grape, Feathers): 15
-- Guitar AND Vines: 7
-- Strong Kong: 10
+- Guitar, Vines: 7
+- Strong Kong, Coconut: 10
 
 
 ### Diddy
