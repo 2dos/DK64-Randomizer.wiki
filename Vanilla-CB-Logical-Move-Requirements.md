@@ -379,7 +379,7 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 ### DK
 - Moveless: 50
 - Slam: 10
-- Slam, Strong Kong, one of (Coconut Gun, Bongos): 10
+- Slam, Strong Kong: 10
 - Blast, Coconut Gun: 15
 - Coconut Gun: 15
 
