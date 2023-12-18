@@ -272,7 +272,7 @@ Back to top: [Click](#jump-to)
 - Sax, Feather: 20
 - Feather: 10
 - Feather, Mini: 10
-- Mini, Monkeyport: 5
+- Mini, Monkeyport, Twirl: 5
 - Mini: 5
 - Barrel Throwing, Punch, Hunky Chunky, Monkeyport: 20
 
