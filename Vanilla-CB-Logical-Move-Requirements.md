@@ -4,6 +4,9 @@ This article covers the requirements to obtain various CB requirements. This ass
 ### Note about Slams
 Note: Slam requirements vary based on seed and level order. For lack of confusing the situation, any requirements which might require slam upgrades will just be listed as "Slam".
 
+## Medal Requirement Calculator
+You can calculate the moves required for a specific kong/level combo for whatever your medal requirement is by using [this calculator](https://theballaam96.github.io/cb_calculator)
+
 ## Jungle Japes
 ### DK
 - Moveless: 40
