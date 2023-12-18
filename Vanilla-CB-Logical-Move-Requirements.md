@@ -4,32 +4,14 @@ This article covers the requirements to obtain various CB requirements. This ass
 ### Note about Slams
 Note: Slam requirements vary based on seed and level order. For lack of confusing the situation, any requirements which might require slam upgrades will just be listed as "Slam".
 
-### 40 CB Requirement Notation
-Below each kong/level combo, it will list the requirements to reach 40 CBs (the medal threshold for S2). Each line will highlight a permutation. For example:
-> - Diving
-> - Coconut Gun
-> - Vines
-
-Dictates that you need Diving, Coconut Gun OR Vines. Alternatively:
-> - Diving, Coconut Gun
-> - Vines
-
-Dictates that you need either Coconut Gun AND Diving, or just Vines
-
 ## Jungle Japes
 ### DK
-> 40 CB Requirements:
-> - Nothing
 - Moveless: 40
 - Coconut Gun: 40
 - Vines: 10
 - Vines, Blast: 10
 
 ### Diddy
-> 40 CB Requirements:
-> - Diving
-> - Peanuts
-> - Coconut Gun
 - Moveless: 35
 - Diving: 10
 - Peanuts: 30
@@ -37,10 +19,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Coconut Gun: 5
 
 ### Lanky
-> 40 CB Requirements:
-> - Grape
-> - Orangstand, Peanuts
-> - Coconut Gun, Orangstand, Diving
 - Moveless: 22
 - Grape: 20
 - Coconut Gun: 10
@@ -51,9 +29,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Peanut, Grape: 5
 
 ### Tiny
-> 40 CB Requirements:
-> - Feather, Mini
-> - Feather, Coconut
 - Moveless: 10
 - Coconut Gun: 12
 - Coconut Gun, Feather: 10
@@ -62,10 +37,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Peanuts, Feather: 5
 
 ### Chunky
-> 40 CB Requirements:
-> - Barrel Throwing
-> - Feathers, Hunky Chunky
-> - Coconut Gun, Pineapple
 - Moveless: 30
 - Coconut Gun, Pineapple: 30
 - Coconut Gun, Barrel Throwing: 5
@@ -74,10 +45,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 
 ## Angry Aztec
 ### DK
-> 40 CB Requirements:
-> - Guitar, Vines, Coconut Gun
-> - Guitar, Vines, Strong Kong, Slam
-> - Guitar, Vines, Strong Kong, one of (Coconut Gun, Grape, Feathers)
 - Moveless: 18
 - Guitar, Vines AND Coconut Gun: 30
 - Guitar, Vines, Slam, Strong Kong, one of (Coconut Gun, Grape, Feathers): 20
@@ -87,11 +54,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 
 
 ### Diddy
-> 40 CB Requirements:
-> - Guitar, Vines, Rocket
-> - Guitar, Vines, Peanut
-> - Peanuts, Slam, Diving
-
 - Moveless: 5
 - Peanuts: 10
 - Peanuts, Slam: 18
@@ -102,8 +64,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Guitar, Vines, Coconut Gun, Slam, Strong Kong, Peanuts: 10
 
 ### Lanky
-> 40 CB Requirements:
-> - Guitar, Vines
 - Moveless: 5
 - Guitar, Vines: 35
 - Guitar, Vines, Grape: 35
@@ -111,8 +71,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Guitar, Vines, one of (Coconut Gun, Grape, Feathers): 11
 
 ### Tiny
-> 40 CB Requirements:
-> - Guitar, Vines
 - Guitar AND Vines: 50
 - Feather, Mini, Diving: 5
 - Feather, Diving: 20
@@ -122,8 +80,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Guitar, Vines, Feather: 10
 
 ### Chunky
-> 40 CB Requirements:
-> - Pineapple
 - Moveless: 5
 - Pineapple: 59
 - Guitar, Vines: 16
@@ -131,40 +87,29 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 
 ## Frantic Factory
 ### DK
-> 40 CB Requirements:
-> - Blast
-> - Coconut Gun
 - Moveless: 20
 - Blast: 20
 - Strong Kong: 15
 - Coconut Gun: 45
 
 ### Diddy
-> 40 CB Requirements:
-> - Nothing
 - Moveless: 50
 - Spring: 20
 - Guitar, Peanuts: 30
 
 ### Lanky
-> 40 CB Requirements:
-> - Nothing
 - Moveless: 47
 - Orangstand: 23
 - Grape: 20
 - Trombone, Grape: 10
 
 ### Tiny
-> 40 CB Requirements:
-> - Nothing
 - Moveless: 60
 - Twirl: 5
 - Mini: 5
 - Feather: 30
 
 ### Chunky
-> 40 CB Requirements:
-> - Nothing
 - Moveless: 45
 - Punch: 15
 - Pineapple: 20
@@ -173,11 +118,7 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 
 ## Gloomy Galleon
 ### DK
-> 40 CB Requirements:
-> - Coconut, Diving, Bongos
-> - Coconut, Diving, Blast
-> - Coconut, Diving, Enguarde
-> - Coconut, Diving, Slam
+
 - Coconut, Diving: 10
 - Coconut, Diving, Blast: 15
 - Coconut, Diving, Enguarde: 10
@@ -187,8 +128,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Coconut, Diving, Slam: 30
 
 ### Diddy
-> 40 CB Requirements:
-> - Diving
 - Moveless: 10
 - Coconut, Diving, Rocket: 10
 - Coconut, Diving, Rocket, Peanut: 10
@@ -198,11 +137,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Peanut: 10
 
 ### Lanky
-> 40 CB Requirements:
-> - Punch, Grape
-> - Coconut, Diving
-> - Diving, Grape, Trombone
-> - Diving, Slam, Trombone
 - Moveless: 10
 - Coconut, Diving: 26
 - Diving: 5
@@ -213,13 +147,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Punch, Grape: 20
 
 ### Tiny
-> 40 CB Requirements:
-> - Diving, Sax, Feather, Coconut
-> - Diving, Slam, Vines, Feather, Coconut
-> - Diving, Coconut, Feather, Enguarde
-> - Diving, Sax, Enguarde, Feather
-> - Diving, Slam, Vines, Enguarde, Feather
-> - Diving, Coconut, Pineapple, Feather
 - Moveless: 9
 - Slam, Diving: 10
 - Vines: 8
@@ -231,9 +158,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Diving, Enguarde, Feather: 10
 
 ### Chunky
-> 40 CB Requirements:
-> - Diving, Coconut
-> - Diving, Pineapple
 - Moveless: 12
 - Vines: 3
 - Coconut, Diving: 35
@@ -244,10 +168,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 
 ## Fungi Forest
 ### DK
-> 40 CB Requirements:
-> - Night
-> - Blast
-> - Coconut
 - Moveless: 40
 - Coconut, Slam: 10
 - Night: 5
@@ -257,8 +177,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Coconut: 10
 
 ### Diddy
-> 40 CB Requirements:
-> - Nothing
 - Moveless: 45
 - Grape: 15
 - Grape, Rocket: 5
@@ -268,26 +186,12 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Night, Spring, Guitar: 10
 
 ### Lanky
-> 40 CB Requirements:
-> - Night
-> - Grape
-> - Slam, one of (Rocket, Orangstand)
 - Moveless: 32
 - Grape: 38
 - Slam, one of (Rocket, Orangstand): 20
 - Night: 10
 
 ### Tiny
-> 40 CB Requirements:
-> - Feather, Pineapple
-> - Feather, Mini
-> - Feather, Grape
-> - Feather, Diving
-> - Diving, Mini, Night
-> - Diving, Mini, Punch
-> - Diving, Grape, Punch
-> - Diving, Grape, Mini, Sax
-> - Mini, Night, Punch, Grape, Sax
 - Moveless: 10
 - Punch: 5
 - Mini: 10
@@ -299,8 +203,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Grape, Mini, Sax: 5
 
 ### Chunky
-> 40 CB Requirements:
-> - Nothing
 - Moveless: 51
 - Punch: 5
 - Feather, Pineapple: 14
@@ -311,10 +213,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 
 ## Crystal Caves
 ### DK
-> 40 CB Requirements:
-> - Punch, Coconut
-> - Blast
-> - Bongos
 - Moveless: 25
 - Punch: 3
 - Punch, Coconut: 20
@@ -324,11 +222,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Bongos, Strong Kong: 7
 
 ### Diddy
-> 40 CB Requirements:
-> - Rocket, Mini
-> - Rocket, Peanut
-> - Rocket, Guitar
-> - Mini, Peanut, Guitar
 - Moveless: 5
 - Mini: 10
 - Rocket: 30
@@ -339,10 +232,6 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 - Guitar, Rocket: 5
 
 ### Lanky
-> 40 CB Requirements:
-> - Rocket, Balloon
-> - Rocket, Grape
-> - Grape, Balloon
 - Moveless: 15
 - Slam, Grape: 10
 - Slam, Balloon: 5
