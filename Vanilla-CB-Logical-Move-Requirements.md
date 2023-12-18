@@ -62,7 +62,7 @@ Back to top: [Click](#jump-to)
 
 ### DK
 - Moveless: 18
-- Guitar, Vines AND Coconut Gun: 30
+- Guitar, Vines, Coconut Gun: 30
 - Guitar, Vines, Slam, Strong Kong, one of (Coconut Gun, Grape, Feathers): 20
 - Guitar, Vines, one of (Coconut Gun, Grape, Feathers): 15
 - Guitar, Vines: 7
@@ -87,7 +87,7 @@ Back to top: [Click](#jump-to)
 - Guitar, Vines, one of (Coconut Gun, Grape, Feathers): 11
 
 ### Tiny
-- Guitar AND Vines: 50
+- Guitar, Vines: 50
 - Feather, Mini, Diving: 5
 - Feather, Diving: 20
 - Guitar, Vines, one of (Coconut Gun, Grape, Feather): 3
