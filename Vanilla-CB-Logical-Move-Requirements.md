@@ -248,7 +248,7 @@ Dictates that you need either Coconut Gun AND Diving, or just Vines
 > - Night
 > - Blast
 > - Coconut
-- Moveless: 39
+- Moveless: 40
 - Coconut, Slam: 10
 - Night: 5
 - Night, Strong Kong: 10
