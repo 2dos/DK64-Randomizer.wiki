@@ -33,10 +33,10 @@ Back to top: [Click](#jump-to)
 - Coconut Gun: 5
 
 ### Lanky
-- Moveless: 22
+- Moveless: 19
 - Grape: 20
 - Coconut Gun: 10
-- Orangstand: 8
+- Orangstand: 11
 - Diving: 5
 - Orangstand, Peanuts: 20
 - Orangstand, Peanuts, Grape: 10
@@ -210,7 +210,7 @@ Back to top: [Click](#jump-to)
 ### Lanky
 - Moveless: 32
 - Grape: 38
-- Slam, one of (Rocket, Orangstand): 20
+- Slam, Orangstand: 20
 - Night: 10
 
 ### Tiny
@@ -247,7 +247,7 @@ Back to top: [Click](#jump-to)
 
 ### Diddy
 - Moveless: 5
-- Mini: 10
+- Mini, Twirl, Rocket: 10
 - Rocket: 30
 - Peanut: 20
 - Guitar, Peanut: 10
@@ -279,7 +279,8 @@ Back to top: [Click](#jump-to)
 ### Chunky
 - Moveless: 18
 - Barrel Throwing: 5
-- Punch: 17
+- Punch: 11
+- Punch, Barrel Throwing: 6
 - Punch, Pineapple: 10
 - Punch, Barrel Throwing, Hunky: 10
 - Triangle, Gone: 20
