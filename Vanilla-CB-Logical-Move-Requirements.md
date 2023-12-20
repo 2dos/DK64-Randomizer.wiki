@@ -215,7 +215,7 @@ Back to top: [Click](#jump-to)
 
 ### Tiny
 - Moveless: 10
-- Punch: 5
+- Mini, Punch: 5
 - Mini: 10
 - Mini, Night: 5
 - Diving: 17
