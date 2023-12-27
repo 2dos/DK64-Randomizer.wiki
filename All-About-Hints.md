@@ -112,6 +112,7 @@ In some rare scenarios, you may see `"{kong name} can find {him/her}self in {lev
 ## Direct Item Hints
 You may find these if you have early randomized keys to find. These constitute Keys 1 and 2 in simple level order. This is relevant to S2 specifically for Key 2.  
 These hints are identically formatted to the Kong location hints when Kongs are out of cages: `"Key 2 can be found by {kong} in {level}."`
+- The boss location is hinted for the Kong the boss is for!
 
 ---  
 ## Foolish Hints
