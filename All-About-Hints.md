@@ -238,10 +238,11 @@ The hints have a 50/50 chance to be either:
 ### What things get a hint?
 - The items that can be hinted are Kongs, Keys, and non-junk moves.
 - The priority of what gets hinted is the following:
-  - Kongs
   - Keys
+  - Kongs that are on the Way of the Hoard
   - Moves that are on the Way of the Hoard
-  - Moves that are not on the Way of the Hoard
+  - A slam if you have not received a slam hint from the above priority and you don't start with Slam 2
+  - Moves/Kongs that are not on the Way of the Hoard
 - This priority means that if a move is hinted, it is more likely to be required.
 - If a move is not hinted, it is NOT required unless your seed has so many required items that not everything could get a hint (this is rare unless you're actively trying to make a seed awful).
 
