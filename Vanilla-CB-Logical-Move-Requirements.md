@@ -231,7 +231,7 @@ Back to top: [Click](#jump-to)
 - Vines: 5
 - Slam: 5
 - Slam, Pineapple: 10
-- Pineapple, one of (Vine, Rocket): 10
+- Pineapple: 10
 
 ## Crystal Caves
 Back to top: [Click](#jump-to)
