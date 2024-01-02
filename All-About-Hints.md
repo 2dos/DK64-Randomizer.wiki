@@ -255,3 +255,13 @@ The hints have a 50/50 chance to be either:
   - A Helm Order hint will be placed if Helm is random and required.
   - A K. Rool Order hint will be placed if K. Rool is random and required.
   - A hint will be placed for each random Helm door.
+
+### Advanced Item Hinting
+All the same rules apply to Advanced Item Hinting except that the item to-be-hinted is instead hinted as a category of that item.
+- For example, a kong would be hinted as `Looking for kongs? Try looking...` (the rest of the hint is the same as described above)
+- Kong moves can be hinted as either `Looking for {kong} moves?` or `Looking for {move type}?`.
+  - The move types are: `Guns`, `Instruments`, `active kong moves` (Punch, Grab, etc.), `kong barrel moves` (Mini, Rocketbarrel, etc.), `kong pad moves` (Blast, Balloon, etc.)
+  - Even though you can now hint items in two different ways, ***there will only ever be one hint per item! All hints point to unique items!*** You can use this fact to crunch the numbers on whether or not an item is hinted or if an ambiguous hint points to a desired item.
+- Camera and Shockwave are hinted as `Looking for fairy moves?`.
+- A hint to the Bean will be unchanged.
+- The category is plural for grammatical purposes - *each hint always refers to a single item.*
