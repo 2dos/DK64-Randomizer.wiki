@@ -264,6 +264,6 @@ All the same rules apply to Advanced Item Hinting except that the item to-be-hin
   - Even though you can now hint items in two different ways, ***there will only ever be one hint per item! All hints point to unique items!*** You can use this fact to crunch the numbers on whether or not an item is hinted or if an ambiguous hint points to a desired item.
 - Barrels, Diving, Oranges, and Vines are always hinted as `Looking for training moves?`
 - Other shared moves (slams, sniper. homing) are always hinted as `Looking for shared moves?`
-- Camera and Shockwave are hinted as `Looking for fairy moves?`.
+- Camera and Shockwave are hinted as `Looking for fairy moves?`
 - A hint to the Bean will be unchanged.
 - The category is plural for grammatical purposes - *each hint always refers to a single item.*
