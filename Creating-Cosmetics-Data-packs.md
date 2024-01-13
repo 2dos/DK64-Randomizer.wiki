@@ -37,7 +37,7 @@ Currently we just randomly select from the whole list of files and will eventual
 
 ### Video Tutorial
 
-It's worth noting that a lot of restrictions that this tutorial mentions, including (but not limited to):
+It's worth noting that some information that this tutorial talks about is out of date, including (but not limited to):
 - File Size Restrictions
 - Using the desktop N64 Midi Tool (which is now outdated and bugged)
 
