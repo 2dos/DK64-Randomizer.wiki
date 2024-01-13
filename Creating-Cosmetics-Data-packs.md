@@ -36,6 +36,13 @@ Currently we just randomly select from the whole list of files and will eventual
 ## Creating Custom music
 
 ### Video Tutorial
+
+It's worth noting that a lot of restrictions that this tutorial mentions, including (but not limited to):
+- File Size Restrictions
+- Using the desktop N64 Midi Tool (which is now outdated and bugged)
+
+It's recommended that you visit [the discord](https://discord.dk64randomizer.com) for any information until a more up-to-date tutorial is available.
+
 [![Video Tutorial - Creating Custom Music](https://img.youtube.com/vi/gvPjUqf4ju4/0.jpg)](https://www.youtube.com/watch?v=gvPjUqf4ju4)
 
 ### Acquiring the DK64 Soundfont
