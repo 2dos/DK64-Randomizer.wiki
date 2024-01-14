@@ -3,14 +3,14 @@ This article serves as documentation for a list of browser extensions which eith
 
 ## Active Extension Issues
 ### Ruffle
-> Status: Active, Seed Gen Blocked
+- Status: Active, Seed Gen Blocked
 
 This causes seed generation to be blocked
 
 ### McAfee WebAdvisor
-> Status: Active, Site loading blocked
+- Status: Active, Site loading blocked
 
 ## Prior Extension Issues
 ### Dashlane
-> Status: Potentially fixed, Seed Gen Blocked
+- Status: Potentially fixed, Seed Gen Blocked
 
