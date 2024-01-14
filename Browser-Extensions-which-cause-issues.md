@@ -3,12 +3,12 @@ This article serves as documentation for a list of browser extensions which eith
 
 ## Active Extension Issues
 - **Ruffle**
-> Status: Active, Seed Gen Blocked
+> Effect: Seed Gen Blocked
 
 - **McAfee WebAdvisor**
-> Status: Active, Site loading blocked
+> Effect: Site loading blocked
 
 ## Prior Extension Issues
 - **Dashlane - Password Manager**
-> Status: Potentially fixed, Seed Gen Blocked
+> Effect: Seed Gen Blocked
 
