@@ -10,5 +10,5 @@ This article serves as documentation for a list of browser extensions which eith
 
 ## Prior Extension Issues
 - **Dashlane - Password Manager**
-- Status: Potentially fixed, Seed Gen Blocked
+> Status: Potentially fixed, Seed Gen Blocked
 
