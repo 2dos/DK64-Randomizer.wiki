@@ -9,6 +9,7 @@
 <li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Advanced-Homebrew-ROM-Header">Advanced Homebrew Header</a></li>
 <li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Using-the-Program-and-Patching-Information">Running the Website</a></li>
 <li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Trackers">Trackers</a></li>
+<li><a href="https://github.com/2dos/DK64-Randomizer/wiki/Browser-Extensions-which-cause-issues">Bad Browser Extensions</a></li>
 </ul>
 <li>Logic, Hints and Game Information</li>
 <ul>
