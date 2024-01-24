@@ -32,6 +32,7 @@ This can include level 4's lobby in some circumstances.
 - In LZR (mostly), you may be expected to use the Exit Level option on the pause menu. This will take you to the exit that you would normally reach by exiting the level portal. Some maps (notably most races) will only exit you to the entrance you came from.
 - In LZR (mostly), you may be expected to die to return to the start of the level. Not all maps allow this (notably Japes Underground) but it is often crucial in 5-Door Temple rooms or the Factory Crusher room.
 - **(S2)** **Tag Anywhere is NEVER in logic for anything.** If you tag Kongs somewhere without tag barrel access to compensate for not owning the guns or instruments you otherwise need, you are bypassing logical requirements.
+- Some settings (most notably Kasplat location shuffle) can place Kasplats in water shallow enough their heads peek above the surface. These Kasplats are in logic with no additional items if you can reach them, as jumping on their heads kills them.
 
 ---
 
