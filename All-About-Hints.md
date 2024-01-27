@@ -219,9 +219,8 @@ These hints tell you how many potions are contained in a hint region.
   - Kong Location: 3 (one for each locked kong)
   - Multipath: 14
   - Way of the Hoard: 9
-  - Foolish Region: 4
-  - Forseen Pathless: 2
-  - Region Potion Count: 2
+  - Foolish Region: 5
+  - Region Potion Count: 3
 
 ---
 ## Item Hinting Hints (Dev)
