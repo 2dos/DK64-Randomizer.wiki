@@ -76,28 +76,32 @@ Retroarch cannot save DK64 save files and therefore is not recommended for use w
 - The Mupen core has the usual ugly graphical spiking bugs that exist in basically every other Mupen-based emulator.
 - The ParaLLEI core does not have the graphical spiking bugs, but instead has various graphics that don't properly load when you are far away (objects are just black shapes) or simply dont load at all.
 
-## Bizhawk, or any other unmentioned Mupen-based emulator, including most mobile emulators
+## BizHawk
 
 Use the specific DK64 build of Bizhawk instead; you will not be able to save the game otherwise and will likely experience game-affecting graphical glitches.
 
-# Anything Else Not Listed
+## Anything Else Not Listed
 
 Anything listed under **Do Not Use** or anything else that isn't listed on this page will not be officially supported by DK64 Randomizer.
 
 # Troubleshooting
 
 ## BizHawk (DK64 Edition)
-### The game is too laggy in `insert area here`
-- BizHawk tries to emulate the lag of the Nintendo 64 due to being primarily intended as an emulator to make [Tool Assisted Speedruns](https://www.youtube.com/watch?v=Ietk1-Wb7oY). As such, in-game lag is expected. Additionally, for similar reasons, the emulator is more intensive on your computer than other emulators which don't strive for similar goals. If this is something you do not want, use another platform instead (except N64)
-### I'm getting an expansion pak message on boot/emulator setup message on the main menu
-- You've almost certainly downloaded regular BizHawk. Please download the DK64 Edition instead
-### I'm getting errors regarding Microsoft C++ Redistributable 2015 before even getting to the emulator
-- You've most likely not fully installed the pre-requisites for BizHawk. Please run the [pre-requisites](https://github.com/TASEmulators/BizHawk-Prereqs/releases/tag/1.4) program. If you are still getting the error, Microsoft should have a download somewhere. Google is your friend.
+**The game is too laggy**
+> BizHawk tries to emulate the lag of the Nintendo 64 due to being primarily intended as an emulator to make [Tool Assisted Speedruns](https://www.youtube.com/watch?v=Ietk1-Wb7oY). As such, in-game lag is expected. Additionally, for similar reasons, the emulator is more intensive on your computer than other emulators which don't strive for similar goals. If this is something you do not want, use another platform instead (except N64)
+
+**I'm getting an expansion pak message on boot/emulator setup message on the main menu**
+> You've almost certainly downloaded regular BizHawk. Please download the DK64 Edition instead
+
+**I'm getting errors regarding Microsoft C++ Redistributable 2015 before even getting to the emulator**
+> You've most likely not fully installed the pre-requisites for BizHawk. Please run the [pre-requisites](https://github.com/TASEmulators/BizHawk-Prereqs/releases/tag/1.4) program. If you are still getting the error, Microsoft should have a download somewhere. Google is your friend.
 
 ## Project64 3.0
-### Jittery Camera
-- Make sure `Emulate frame buffer` is on in `Options > Graphics Settings > Frame buffer`
-### Getting a fatal error or some form of other error upon booting ROM
-- This is most likely a symptom of `Project64.rdb` being incorrectly set up. I would advise re-performing those steps, ensuring that you are overwriting the existing `Project64.rdb` file located in the config folder, and that your file is named **EXACTLY** `Project64.rdb`
-### I'm getting an emulator setup error on the main menu
-- This is a symptom of an incorrectly set up emulator, generally `Project64.rdb` not being created correctly. See ["Getting a fatal error or some form of other error upon booting ROM"](https://github.com/2dos/DK64-Randomizer/wiki/Consoles-and-Emulators#getting-a-fatal-error-or-some-form-of-other-error-upon-booting-rom)
+**Jittery Camera**
+> Make sure `Emulate frame buffer` is on in `Options > Graphics Settings > Frame buffer`
+
+**Getting a fatal error or some form of other error upon booting ROM**
+> This is most likely a symptom of `Project64.rdb` being incorrectly set up. I would advise re-performing those steps, ensuring that you are overwriting the existing `Project64.rdb` file located in the config folder, and that your file is named **EXACTLY** `Project64.rdb`
+
+**I'm getting an emulator setup error on the main menu**
+> This is a symptom of an incorrectly set up emulator, generally `Project64.rdb` not being created correctly. See "Getting a fatal error or some form of other error upon booting ROM" above.
