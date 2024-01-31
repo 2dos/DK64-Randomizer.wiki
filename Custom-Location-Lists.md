@@ -2,7 +2,7 @@ The following links are links to a list of locations which certain item groups c
 
 # Current Branch
 
-- <a>[Banana Fairy Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/CustomLocationsFairies.MD)</a>
+- <delme>[Banana Fairy Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/CustomLocationsFairies.MD)</delme>
 - [Miscellaneous Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/CustomLocationsMiscellaneous.MD)
 - [Colored Banana Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/CustomLocationsColoredBananas.MD)
 - [Banana Coin Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/CustomLocationsCoins.MD)
