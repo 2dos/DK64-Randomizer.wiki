@@ -2,7 +2,8 @@ The following links are links to a list of locations which certain item groups c
 
 # Current Branch
 
-<flex><imgbtn img="https://i.imgur.com/DM9053u.png" href="./CustomLocationsFairies.html" text="Fairies">[Banana Fairy Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/CustomLocationsFairies.MD)</imgbtn>
+<flex-me>
+<imgbtn img="https://i.imgur.com/DM9053u.png" href="./CustomLocationsFairies.html" text="Fairies">[Banana Fairy Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/CustomLocationsFairies.MD)</imgbtn>
 
 <imgbtn img="https://i.imgur.com/OlKdU8i.png" href="./CustomLocationsMiscellaneous.html" text="Miscellaneous">[Miscellaneous Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/CustomLocationsMiscellaneous.MD)</imgbtn>
 
@@ -13,4 +14,4 @@ The following links are links to a list of locations which certain item groups c
 <imgbtn img="https://i.imgur.com/W06LHRM.png" href="./CustomLocationsKasplats.html" text="Kasplats">[Kasplat Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/CustomLocationsKasplats.MD)</imgbtn>
 
 <imgbtn img="https://i.imgur.com/lGVDRZW.png" href="./CustomLocationsDoors.html" text="Wrinkly/T&S">[Wrinkly & Troff 'n' Scoff Locations](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/CustomLocationsDoors.MD)</imgbtn>
-</flex>
+</flex-me>
