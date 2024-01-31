@@ -1,1 +1,1 @@
-<ytvideo yt-id="RFZzMbI-mSo"></ytvideo>
+<ytvideo yt-id="RFZzMbI-mSo">Text</ytvideo>
