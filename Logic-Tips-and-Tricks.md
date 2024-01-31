@@ -1,6 +1,6 @@
 This page is intended to clarify some knowledge about how the fill places items and notable logic useful for many playthroughs. Tips are provided in no particular order, but are grouped by level. Information relevant (but not necessarily exclusive) to Season 2 will is tagged.  
 
-### Terminology
+# Terminology
 Some terminology is commonly used in randomizer discussion. Some definitions and examples should help clarify intent in the language used in the tips and tricks below.
 - **"The fill"** - This refers to the algorithm that places items in locations randomly. When the fill "expects" something, it means that it is anticipating you have access to that something before further items can be placed. For example, if the fill is "expecting" you to have Coconut Gun, then anything depending on that expectation cannot be placed without you also having access to Coconut Gun.  
 Fill expectations are only expectations, NOT requirements. You don't HAVE to get Coconut Gun before anything that "expects" you to have it. Fill expectations have no impact on items required to beat seeds.  
@@ -13,9 +13,7 @@ In **S2**, level order is important.
 - **"LZR"** - Stands for Loading Zone Randomizer. It also includes both Coupled and Decoupled settings unless specified.
 - **"FTA"** - Stands for Free Trade Agreement. This is the setting that enables Kongs to pick up other Kongs' major collectibles. Logic does account for this setting being enabled!
 
----  
-
-## Global
+# Global
 - **(S2)** If level order is important, the fill places items in such a way to guarantee a certain number of Kongs by each level. The fill expects:
   - 2 Kongs before entering level 3
   - 3 Kongs before entering level 4
@@ -34,9 +32,7 @@ This can include level 4's lobby in some circumstances.
 - **(S2)** **Tag Anywhere is NEVER in logic for anything.** If you tag Kongs somewhere without tag barrel access to compensate for not owning the guns or instruments you otherwise need, you are bypassing logical requirements.
 - Some settings (most notably Kasplat location shuffle) can place Kasplats in water shallow enough their heads peek above the surface. These Kasplats are in logic with no additional items if you can reach them, as jumping on their heads kills them.
 
----
-
-## Bonus Barrels and Bosses
+# Bonus Barrels and Bosses
 - **(S2)** The Donkey Blast Helm minigame does not logically require any items, despite using a Baboon Blast barrel.
 - **(S2)** The Lanky Sprint Helm minigame can be completed comfortably by any Kong and does not logically require Sprint.
 - **(S2)** The Chunky Helm shooting minigame logically requires Homing, Sniper, or the hard shooting setting to deal with potentially troublesome mushrooms that hide behind boxes.
@@ -50,15 +46,11 @@ This can include level 4's lobby in some circumstances.
   - Barrels is always placed in or before the level of the first barrels-required boss.
   - If the Aztec T&S is suspiciously cheap, it is likely that Guitar is placed after Aztec and locking the majority of CBs. This one is a little trickier to read as it's not a guarantee unless it's blatant.
 
----  
-
-## DK Isles
+# DK Isles
 - **(S2)** Diddy's Peanut Cage above the waterfall logically requires the Rocketbarrel barrel to be spawned and used. This makes the location logically require significantly more things than you might expect at first glance. At a minimum, Barrels, Trombone, Rocketbarrel, and Peanut are all required.
 - One of Donkey, Chunky, or Tiny + Twirl is logically required to reach the ear of DK Isle to enter lobby 6. This is sometimes relevant in Complex Level Order seeds and LZR.
 
----  
-
-## Jungle Japes
+# Jungle Japes
 - **(S2)** In Kong Rando, the fill assigns a Kong to be the Diddy-freeing-Kong for the purposes of assigning a Kong to those locations. This changes what the location's Kong is for the purposes of hints. A "Diddy finds Chunky in Jungle Japes" hint could have Chunky on the item in front of the Kong cage if Diddy is the Diddy-freeing-Kong.
 - **(S2)** The back of Japes only opens when you acquire the reward inside the Kong cage atop the hillside. The logic knows what requirements are necessary for this. This includes:
   - Whether or not there is even a Kong in the cage to be freed. This means that the cage is already open and the item can be freely run into.
@@ -69,29 +61,21 @@ This can include level 4's lobby in some circumstances.
 - **(S2)** Vines is not logically required to reach the Troff 'N' Scoff alcove above the right tunnel. You are expected to be able to jump into the alcove from the upper levels of the hillside.
 - In Japes Diddy Mountain, hitting the Peanut Switch is not logically required to reach the slam switch. Diddy can jump across the gap or backflip up. This is generally only relevant in LZR, where you might not already have the gun.
 
----  
-
-## Angry Aztec
+# Angry Aztec
 - **(S2)** Similar to the Diddy-freeing-Kong scenario (see Jungle Japes), the Tiny and Lanky cages work the same way.
 - **(S2)** The Kasplat past the Coconut gate on the sandy bridge logically requires one of Donkey + Strong Kong OR Tiny + Twirl.
 - **(S2)** The Guitar pad to open the back of Aztec logically requires either Rocketbarrel or Vines to reach it. Unlike the abilities needed to enter the level at all, this requirement is NOT assumed by the hints! See the All About Hints page for details on hint assumptions.
 
----  
-
-## Frantic Factory
+# Frantic Factory
 - **(S2)** Similar to the Diddy-freeing-Kong scenario (see Jungle Japes), the Chunky cage works the same way.
 - **(S2)** Only half of the switches at the bottom of the production room actually do anything. The Diddy and Chunky switches actually spawn their item while the Lanky item and Tiny bonus barrel are always spawned. *Regardless of this,* the ability to slam switches in Factory is logically required for all four.
 
----  
-
-## Gloomy Galleon
+# Gloomy Galleon
 - In LZR, you may exit from an entrance that starts you swimming underwater. This means you then have logical access to everything underwater in that area. "Diving" according to the logic is the ability to press Z to go from surface swimming to underwater swimming. By exiting from an underwater entrance, you can bypass that requirement.
 - **(S2)** Troff 'N' Scoff portals in this level are in inconvenient locations. You logically need one of Vines or Diving to reach any.
 - **(S2)** For technical reasons the ship always has a green switch on it, regardless of the switch strength of the rest of the level.
 
----  
-
-## Fungi Forest
+# Fungi Forest
 - **(S2)** The Day/Night switches logically require guns to activate. You can also use Oranges, but because this is uncommon knowledge it is not part of the logic.
 - **(S2)** Climbing the interior of the giant mushroom does NOT logically require Vines. The single-vine gaps can be jumped. Note that the night-locked door does logically require Vines to reach.
 - **(S2)** There are no logical requirements to drop down from the exterior top floor of the giant mushroom to the upper platform with the Kasplat or the platform with the Battle Arena, regardless of time of day.
@@ -101,9 +85,7 @@ This can include level 4's lobby in some circumstances.
 - **(S2)** Chunky Keg Crushing logically requires you to activate the conveyor belt with Donkey. This makes it require a substantial amount of moves that might not be apparent. At a minimum you need enough slam upgrades, Gorilla Grab, Primate Punch, Triangle, and Barrels.  
   Chunky Keg Crushing only requires the crushing of 2 kegs to account for LZR seeds not being able to simply walk the third keg over.
 
----  
-
-## Crystal Caves
+# Crystal Caves
 - **(S2)** There is a Strong Kong barrel added to the Donkey igloo. Because of that barrel, this location now logically requires Strong Kong.
 - **(S2)** The Donkey Shooting Cabin logically requires Homing or the hard shooting setting.
 - **(S2)** The Diddy Lower Cabin does NOT logically require Rocketbarrel. It is easy to backflip up to a side platform instead.
@@ -112,9 +94,7 @@ This can include level 4's lobby in some circumstances.
 - The Diddy Upper Cabin logically requires Guitar or Oranges. In non-LZR this is trivial, as the room requires Guitar to enter.
 - The Battle Arena in Donkey's Cabin requires Donkey because only he can slam the switches to rotate the room. This is only relevant in LZR.
 
----  
-
-## Creepy Castle
+# Creepy Castle
 - **(S2)** You are logically required to Monkeyport into the Museum to take the photo of the fairy there. It is possible (but not in logic) to take a photo of that fairy through the glass on Chunky's side of the Museum.
 - **(S2)** Logic may require you to do the Lanky Tower with either Sniper or Homing. To hit the grape switches with Homing, you have to stand closer to the targeted switch's wall and let the homing shot carry the grape above your reticle.
 - **(S2)** Despite the Sprint barrel inside, Lanky's Greenhouse does not logically require Sprint.
@@ -122,9 +102,7 @@ This can include level 4's lobby in some circumstances.
 - **(S2)** The fairy inside the tree logically requires Diving. This is because it could be possible to softlock a seed by completing Donkey Tree Sniping, raising the water, and leaving (for whatever reason). You would then need Diving to get back to the fairy.  
   The exit from that room also requires Diving for a similar reason - when the water is raised you need Diving to access it.
 
----  
-
-## Hideout Helm and K. Rool
+# Hideout Helm and K. Rool
 - **(S2)** The Helm Battle Arena (no matter where it is) always logically requires the Blast-O-Matic to be deactivated.
 - **(S2)** The fill always fills Helm with valid items. This is to aid the fill in more location-starved settings.
 - **(S2)** Donkey's K. Rool phase logically requires no items, despite using Baboon Blast barrels.
