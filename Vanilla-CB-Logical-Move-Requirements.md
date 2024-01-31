@@ -1,38 +1,27 @@
-## About
-This article covers the requirements to obtain various CB requirements. This assumes [Season 2 Settings](https://github.com/2dos/DK64-Randomizer/wiki/Season-2-Preset-Settings-and-Rules)
+This article covers the requirements to obtain various CB requirements. This assumes [Season 2 Settings](./Season2Preset)
 
-### Note about Slams
+# Note about Slams
 Note: Slam requirements vary based on seed and level order. For lack of confusing the situation, any requirements which might require slam upgrades will just be listed as "Slam".
 
-## Medal Requirement Calculator
+# Medal Requirement Calculator
 You can calculate the moves required for a specific kong/level combo for whatever your medal requirement is by using [this calculator](https://theballaam96.github.io/cb_calculator)
 
-## Jump to:
-- [Jungle Japes](#jungle-japes)
-- [Angry Aztec](#angry-aztec)
-- [Frantic Factory](#frantic-factory)
-- [Gloomy Galleon](#gloomy-galleon)
-- [Fungi Forest](#fungi-forest)
-- [Crystal Caves](#crystal-caves)
-- [Creepy Castle](#creepy-castle)
+# Jungle Japes
 
-## Jungle Japes
-Back to top: [Click](#jump-to)
-
-### DK
+## DK
 - Moveless: 40
 - Coconut Gun: 40
 - Vines: 10
 - Vines, Blast: 10
 
-### Diddy
+## Diddy
 - Moveless: 35
 - Diving: 10
 - Peanuts: 30
 - Peanuts, Slam: 20
 - Coconut Gun: 5
 
-### Lanky
+## Lanky
 - Moveless: 19
 - Grape: 20
 - Coconut Gun: 10
@@ -42,7 +31,7 @@ Back to top: [Click](#jump-to)
 - Orangstand, Peanuts, Grape: 10
 - Peanut, Grape: 5
 
-### Tiny
+## Tiny
 - Moveless: 10
 - Coconut Gun: 12
 - Coconut Gun, Feather: 10
@@ -50,17 +39,16 @@ Back to top: [Click](#jump-to)
 - Feather, Mini: 48
 - Peanuts, Feather: 5
 
-### Chunky
+## Chunky
 - Moveless: 30
 - Coconut Gun, Pineapple: 30
 - Coconut Gun, Barrel Throwing: 5
 - Feathers, Hunky Chunky: 20
 - Barrel Throwing: 15
 
-## Angry Aztec
-Back to top: [Click](#jump-to)
+# Angry Aztec
 
-### DK
+## DK
 - Moveless: 18
 - Guitar, Vines, Coconut Gun: 30
 - Guitar, Vines, Slam, Strong Kong, one of (Coconut Gun, Grape, Feathers): 20
@@ -69,7 +57,7 @@ Back to top: [Click](#jump-to)
 - Strong Kong, Coconut: 10
 
 
-### Diddy
+## Diddy
 - Moveless: 5
 - Peanuts: 10
 - Peanuts, Slam: 18
@@ -79,14 +67,14 @@ Back to top: [Click](#jump-to)
 - Guitar, Vines, Peanut: 10
 - Guitar, Vines, Coconut Gun, Slam, Strong Kong, Peanuts: 10
 
-### Lanky
+## Lanky
 - Moveless: 5
 - Guitar, Vines: 35
 - Guitar, Vines, Grape: 35
 - Grape, Diving: 14
 - Guitar, Vines, one of (Coconut Gun, Grape, Feathers): 11
 
-### Tiny
+## Tiny
 - Guitar, Vines: 50
 - Feather, Mini, Diving: 5
 - Feather, Diving: 20
@@ -95,49 +83,47 @@ Back to top: [Click](#jump-to)
 - Guitar, Vines, Mini, one of (Coconut Gun, Grape, Feather), one of (Slam, Twirl): 10
 - Guitar, Vines, Feather: 10
 
-### Chunky
+## Chunky
 - Moveless: 5
 - Pineapple: 59
 - Guitar, Vines: 16
 - Guitar, Vines, Pineapple: 20
 
-## Frantic Factory
-Back to top: [Click](#jump-to)
+# Frantic Factory
 
-### DK
+## DK
 - Moveless: 20
 - Blast: 20
 - Strong Kong: 15
 - Coconut Gun: 45
 
-### Diddy
+## Diddy
 - Moveless: 50
 - Spring: 20
 - Guitar, Peanuts: 30
 
-### Lanky
+## Lanky
 - Moveless: 47
 - Orangstand: 23
 - Grape: 20
 - Trombone, Grape: 10
 
-### Tiny
+## Tiny
 - Moveless: 60
 - Twirl: 5
 - Mini: 5
 - Feather: 30
 
-### Chunky
+## Chunky
 - Moveless: 45
 - Punch: 15
 - Pineapple: 20
 - Punch, Triangle: 10
 - Punch, Triangle, Pineapple: 10
 
-## Gloomy Galleon
-Back to top: [Click](#jump-to)
+# Gloomy Galleon
 
-### DK
+## DK
 
 - Coconut, Diving: 10
 - Coconut, Diving, Blast: 15
@@ -147,7 +133,7 @@ Back to top: [Click](#jump-to)
 - Diving, Bongos: 10
 - Coconut, Diving, Slam: 30
 
-### Diddy
+## Diddy
 - Moveless: 10
 - Coconut, Diving, Rocket: 10
 - Coconut, Diving, Rocket, Peanut: 10
@@ -156,7 +142,7 @@ Back to top: [Click](#jump-to)
 - Diving, Peanut, Enguarde: 10
 - Peanut: 10
 
-### Lanky
+## Lanky
 - Moveless: 10
 - Coconut, Diving: 26
 - Diving: 5
@@ -166,7 +152,7 @@ Back to top: [Click](#jump-to)
 - Coconut, Diving, Balloon: 4
 - Punch, Grape: 20
 
-### Tiny
+## Tiny
 - Moveless: 9
 - Slam, Diving: 10
 - Vines: 8
@@ -177,7 +163,7 @@ Back to top: [Click](#jump-to)
 - Diving, Enguarde: 5
 - Diving, Enguarde, Feather: 10
 
-### Chunky
+## Chunky
 - Moveless: 12
 - Vines: 3
 - Coconut, Diving: 35
@@ -186,10 +172,9 @@ Back to top: [Click](#jump-to)
 - Pineapple: 20
 - Diving: 15
 
-## Fungi Forest
-Back to top: [Click](#jump-to)
+# Fungi Forest
 
-### DK
+## DK
 - Moveless: 40
 - Coconut, Slam: 10
 - Night: 5
@@ -198,7 +183,7 @@ Back to top: [Click](#jump-to)
 - Coconut, Peanut, Grape, Feather, Pineapple: 15
 - Coconut: 10
 
-### Diddy
+## Diddy
 - Moveless: 45
 - Grape: 15
 - Grape, Rocket: 5
@@ -207,13 +192,13 @@ Back to top: [Click](#jump-to)
 - Spring: 5
 - Night, Spring, Guitar: 10
 
-### Lanky
+## Lanky
 - Moveless: 32
 - Grape: 38
 - Slam, Orangstand: 20
 - Night: 10
 
-### Tiny
+## Tiny
 - Moveless: 10
 - Mini, Punch: 5
 - Mini: 10
@@ -224,7 +209,7 @@ Back to top: [Click](#jump-to)
 - Grape: 8
 - Grape, Mini, Sax: 5
 
-### Chunky
+## Chunky
 - Moveless: 51
 - Punch: 5
 - Feather, Pineapple: 14
@@ -233,10 +218,9 @@ Back to top: [Click](#jump-to)
 - Slam, Pineapple: 10
 - Pineapple: 10
 
-## Crystal Caves
-Back to top: [Click](#jump-to)
+# Crystal Caves
 
-### DK
+## DK
 - Moveless: 25
 - Punch: 3
 - Punch, Coconut: 20
@@ -245,7 +229,7 @@ Back to top: [Click](#jump-to)
 - Bongos, Coconut: 10
 - Bongos, Strong Kong: 7
 
-### Diddy
+## Diddy
 - Moveless: 5
 - Mini, Twirl, Rocket: 10
 - Rocket: 30
@@ -255,7 +239,7 @@ Back to top: [Click](#jump-to)
 - Guitar: 5
 - Guitar, Rocket: 5
 
-### Lanky
+## Lanky
 - Moveless: 15
 - Slam, Grape: 10
 - Slam, Balloon: 5
@@ -266,7 +250,7 @@ Back to top: [Click](#jump-to)
 - Trombone, Balloon: 9
 - Trombone, Grape: 10
 
-### Tiny
+## Tiny
 - Moveless: 15
 - Sax: 15
 - Sax, Feather: 20
@@ -276,7 +260,7 @@ Back to top: [Click](#jump-to)
 - Mini: 5
 - Barrel Throwing, Punch, Hunky Chunky, Monkeyport: 20
 
-### Chunky
+## Chunky
 - Moveless: 18
 - Barrel Throwing: 5
 - Punch: 11
@@ -287,17 +271,16 @@ Back to top: [Click](#jump-to)
 - Triangle, Pineapple: 10
 - MIni, Pineapple, W3 Bonus: 10
 
-## Creepy Castle
-Back to top: [Click](#jump-to)
+# Creepy Castle
 
-### DK
+## DK
 - Moveless: 50
 - Slam: 10
 - Slam, Strong Kong: 10
 - Blast, Coconut Gun: 15
 - Coconut Gun: 15
 
-### Diddy
+## Diddy
 - Peanut: 25
 - Rocket: 10
 - Slam, Rocket: 15
@@ -305,14 +288,14 @@ Back to top: [Click](#jump-to)
 - Punch: 20
 - Charge, Peanut: 10
 
-### Lanky
+## Lanky
 - Moveless: 30
 - Slam: 30
 - Slam, Grape: 20
 - Slam, Grape, Trombone, Balloon: 10
 - Grape, Sprint: 10
 
-### Tiny
+## Tiny
 - Moveless: 50
 - Mini: 5
 - Diddy, Slam: 5
@@ -320,7 +303,7 @@ Back to top: [Click](#jump-to)
 - Diddy, Slam, Monkeyport, Feather: 10
 - Feather: 15
 
-### Chunky
+## Chunky
 - Moveless: 30
 - Punch, Pineapple: 40
 - Slam, Barrel Throwing, Punch: 5
