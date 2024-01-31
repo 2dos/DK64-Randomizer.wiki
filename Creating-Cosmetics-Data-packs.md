@@ -1,18 +1,4 @@
-Quick Navigation
-> - [Pack Formats](#pack-formats)
-> - [Creating Custom Music](#creating-custom-music)
-> - - [Video Tutorial](#video-tutorial)
-> - - [Acquiring the DK64 Soundfont](#acquiring-the-dk64-soundfont)
-> - - - [Acquire other Soundfonts](#acquire-other-soundfonts)
-> - - [Other Problems](#common-problems)
-> - [Custom Music Categorization](#custom-music-categorization)
-> - - [Background Music](#background-music)
-> - - [Major Items](#major-items)
-> - - [Minor Items](#minor-items)
-> - - [Events](#events)
-> - - [Other](#other)
-
-## Pack Formats
+# Pack Formats
 
 If you want to create your own cosmetic pack you need to adhere to the following format.
 
@@ -31,11 +17,9 @@ events/
 You can name the files whatever you want they just need to have been converted with the n64 midi tool and saved as a .bin file.
 Currently we just randomly select from the whole list of files and will eventually allow specific song placement.
 
-   
+# Creating Custom music
 
-## Creating Custom music
-
-### Video Tutorial
+## Video Tutorial
 
 It's worth noting that some information that this tutorial talks about is out of date, including (but not limited to):
 - File Size Restrictions
@@ -43,9 +27,9 @@ It's worth noting that some information that this tutorial talks about is out of
 
 It's recommended that you visit [the discord](https://discord.dk64randomizer.com) for any information until a more up-to-date tutorial is available.
 
-[![Video Tutorial - Creating Custom Music](https://img.youtube.com/vi/gvPjUqf4ju4/0.jpg)](https://www.youtube.com/watch?v=gvPjUqf4ju4)
+<ytvideo yt-id="gvPjUqf4ju4">[![Video Tutorial - Creating Custom Music](https://img.youtube.com/vi/gvPjUqf4ju4/0.jpg)](https://www.youtube.com/watch?v=gvPjUqf4ju4)</ytvideo>
 
-### Acquiring the DK64 Soundfont
+## Acquiring the DK64 Soundfont
 1. Open `N64 SoundBank Tool` (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/tree/master)
 2. Select `Donkey Kong 64 (U)` in the dropdown and load your DK64 US ROM
 3. Select "Write all DLS Soundfont Banks", and select a folder. It should write a file called `ExtractedSoundbank_00.dls` in there
@@ -55,36 +39,31 @@ It's recommended that you visit [the discord](https://discord.dk64randomizer.com
 7. Click `Download`.
 8. Happy Donkin'
 
-#### Acquire other soundfonts
+### Acquire other soundfonts
 
-1) Open N64 SoundBank Tool (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/tree/master)
-2) Select the game of your choice in the dropdown and load the relevant ROM
-3) Select `"Write all DLS Soundfont Banks"`, and select a folder. It should write a file called `ExtractedSoundbank_00.dls` in there
-4) Go to this page and [download the installation package for Viena64](http://www.synthfont.com/Downloads.html)
-5) Do all the installation setup. You will only need this program for the next 5-10 minutes.
-6) `File > Import Soundfonts > Click "Ok" > Files > Select the ExtractedSoundbank_00.dls file > Open`
-7) In the prompt that has popped up: `Select all in all Soundfonts > Ok`
-8) `File > Save as > Save as a .sf2 file`
-9) The SF2 file you just saved should now be the relevant soundfont you can work from. Feel free to uninstall Viena64 as you will no longer need it.
+1. Open N64 SoundBank Tool (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/tree/master)
+2. Select the game of your choice in the dropdown and load the relevant ROM
+3. Select `"Write all DLS Soundfont Banks"`, and select a folder. It should write a file called `ExtractedSoundbank_00.dls` in there
+4. Go to this page and [download the installation package for Viena64](http://www.synthfont.com/Downloads.html)
+5. Do all the installation setup. You will only need this program for the next 5-10 minutes.
+6. `File > Import Soundfonts > Click "Ok" > Files > Select the ExtractedSoundbank_00.dls file > Open`
+7. In the prompt that has popped up: `Select all in all Soundfonts > Ok`
+8. `File > Save as > Save as a .sf2 file`
+9. The SF2 file you just saved should now be the relevant soundfont you can work from. Feel free to uninstall Viena64 as you will no longer need it.
 
-### Common Problems
-<details>
-<summary>Important changes between vanilla DK64 and Randomizer</summary>
+## Common Problems
 
-- From 2.0 onwards, DK64 Randomizer can support files as big as 32768 bytes instead of 16512 for main BGM tracks. 
-- Compressed file sizes aren't a concern with regard to DK64 Randomizer.
-</details>
+**Important changes between vanilla DK64 and Randomizer**
+> From 2.0 onwards, DK64 Randomizer can support files as big as 32768 bytes instead of 16512 for main BGM tracks. 
+> Compressed file sizes aren't a concern with regard to DK64 Randomizer.
 
-<details>
-<summary>An instrument is looping out of sync of other instruments when playing back my song in-game</summary>
+**An instrument is looping out of sync of other instruments when playing back my song in-game**
+> Before importing your MIDI into `N64 Midi Tool`, check **BOTH** `No Repeaters` and `Extend Short Tracks`
 
-- Before importing your MIDI into `N64 Midi Tool`, check **BOTH** `No Repeaters` and `Extend Short Tracks`
-</details>
-
-## Custom Music Categorization
+# Custom Music Categorization
 Music in DK64 is classed into 5 categories: BGM (Background Music), Major Items, Minor Items, Events, Other.
 
-### Background Music
+## Background Music
 *Will play in the background in levels when walking around.*
 - Jungle Japes
 	- Jungle Japes (Starting Area)
@@ -219,7 +198,7 @@ Music in DK64 is classed into 5 categories: BGM (Background Music), Major Items,
 	- Wrinkly Kong
 	- Nintendo Logo
 
-### Major Items
+## Major Items
 *The song will play whenever a major item is spawned or collected.*
 - Golden Banana (GB) / Key Get
 - Company Coin Get
@@ -234,7 +213,7 @@ Music in DK64 is classed into 5 categories: BGM (Background Music), Major Items,
 - Bean Get
 - Banana Medal Get
 
-### Minor Items
+## Minor Items
 *The song will play whenever a minor item is spawned or collected.*
 - Banana Coin Get
 - Minecart Coin Get
@@ -246,7 +225,7 @@ Music in DK64 is classed into 5 categories: BGM (Background Music), Major Items,
 - Checkpoint
 - Normal Star
 
-### Events
+## Events
 *The song will play sometimes when triggering an event.*
 - Triangle Trample
 - Guitar Gazump
@@ -266,7 +245,7 @@ Music in DK64 is classed into 5 categories: BGM (Background Music), Major Items,
 - Going Through Vulture Ring
 - BBlast final star
 
-### Other
+## Other
 *(There is no way to randomize these tracks by design. These are purely listed to prevent confusion)*
 - Silence
 - Unused Coin Pickup (In rando, this is changed to the windows 95 theme that plays on fast boot)
