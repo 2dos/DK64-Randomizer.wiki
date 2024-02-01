@@ -1,15 +1,9 @@
-## Information
-2721 seeds have been generated with the S2 preset to bring you the distributions of what items are listed as [Way of the Hoard](https://github.com/2dos/DK64-Randomizer/wiki/All-About-Hints#way-of-the-hoard-hints) in a seed.
+2721 seeds have been generated with the S2 preset to bring you the distributions of what items are listed as [Way of the Hoard](./AllAboutHints#wayofthehoardhints) in a seed.
 
-### Disclaimer
-All seeds were generated on 2.1 for speed purposes. Whilst S2 on 2.1 is the same series of settings as S2 on 2.0, there might be slight differences.
+# Disclaimer
+All seeds were generated on 3.0 for speed purposes. Whilst S2 on 3.0 is the same series of settings as S2 on 2.0, there might be slight differences.
 
-## Links
-Jump to:
-- [Item Way of the Hoard Distribution](#item-way-of-the-hoard-distribution)
-- [Check Way of the Hoard Distribution](#check-way-of-the-hoard-distribution)
-
-## Item Way of the Hoard Distribution
+# Item Way of the Hoard Distribution
 Pastebin Mirror: [https://pastebin.com/acZRzL4W](https://pastebin.com/acZRzL4W)
 ```
 Key 2: 2721 (100.0%)
@@ -59,7 +53,7 @@ Oranges: 285 (10.47%)
 Bean: 108 (3.96%)
 ```
 
-## Check Way of the Hoard Distribution
+# Check Way of the Hoard Distribution
 Pastebin Mirror: [https://pastebin.com/1NinP2sn](https://pastebin.com/1NinP2sn)
 ```
 The End of Helm: 2721 (100.0%)
