@@ -1,4 +1,4 @@
-## General Rules
+# General Rules
 
 * Timer starts immediately upon pressing "A" on the screen where it displays your file's items.
 * Timer ends on the end of the final (3rd) phase of the fight. The following situations determine when the timer stops:
@@ -10,11 +10,13 @@
   * [Click here for a video example of the exact spots for stopping the timer.](https://www.youtube.com/watch?v=ShpwgLA4-rI)
 * Using the in-game cheats menu is banned
 
-## Settings
+# Settings
 
 Anything not listed is turned off/left vanilla by default. For the entire detailed list of settings, apply the **Season 2 Race Settings** on the DK64 Randomizer website or import the following settings string:
 
-`bKEFiRorPN5ysnPCBogPQ+qBoRDIhKlsa58B+I0eu0uXxCnLE2nBACoMgt1PX4EkAyaBkF1kssFAXQAgwE6gIHA3YBhAI7gQJBXgChQM8gYLB3oDhgQoQ08e2QpHqKhnKlMubRbwM0NjlFuCFRFgMTEUDF61xyN2q/32RQPAZiqcuUOS2EJIIvoE5IMMGY2mMHFosi0rlgVigthoTiwVCkwEwYEYkHERh0AVQA`
+```
+bKEFiRorPN5ysnPCBogPQ+qBoRDIhKlsa58B+I0eu0uXxCnLE2nBACoMgt1PX4EkAyaBkF1kssFAXQAgwE6gIHA3YBhAI7gQJBXgChQM8gYLB3oDhgQoQ08e2QpHqKhnKlMubRbwM0NjlFuCFRFgMTEUDF61xyN2q/32RQPAZiqcuUOS2EJIIvoE5IMMGY2mMHFosi0rlgVigthoTiwVCkwEwYEYkHERh0AVQA
+```
 
 * Item Randomizer enabled. The following items are shuffled amongst each other:
   * Shops
@@ -66,13 +68,13 @@ Anything not listed is turned off/left vanilla by default. For the entire detail
 * Helm door requirements: both pre-opened with no requirement.
 * Miscellaneous changes: Reward dances turned off, fast game boot-up, no falling rocks in Caves, Rambi and Enguarde can grab items, various spots have less lag at the cost of visual effects, various cutscenes are removed, hint textboxes do not close automatically, wrinkly puzzles are removed, faster fairy camera pictures, the D-up button now displays total bananas and blueprint count, the D-down button now cycles between homing and regular ammo, homing ammo homes in on balloons, transformation barrels do not have a transform animation, audio queue when you have enough bananas for Troff n Scoff in a level, lower Aztec lobby bonus barrel, star in Galleon only requires 1 passthrough instead of 3 to activate, various vanilla bugs have been patched, K Rool fight progress is saved if you die or need to leave, small bananas are always visible even if you don't have a kong unlocked, wrinkly hints display faster, enemies in the Mad Maze Maul game are brighter so they are easier to see, the vanilla hidden Fungi dirt patch was raised to see it above the grass.
 * Addtional gameplay changes: Shorter boss fights, tag anywhere enabled, shop hints enabled (Cranky/Funky/Candy will hint at the type of item you are going to get before purchase and if you don't have enough coins), shops display which kong purchases what item, all kongs can check all hint doors without unlocking the specific kong, "warp to isles" added as a menu option, faster bananaport warps, auto key turn ins, start Helm in the blast-o-matic room, Troff n Scoff banana requirement is listed on Troff n Scoff portals, item rewards are hinted on long checks such as bosses, races, crowns and bonus barrels.
-* Hints: [Fixed Season 2 Hints](https://github.com/2dos/DK64-Randomizer/wiki/All-About-Hints#season-2-hints), Monkeyport location is hinted when standing on the Isles Monkeyport pad after having enough GBs to enter level 7, Gorilla Gone location is hinted when standing on the Helm lobby Gorilla Gone pad, instrument locations are hinted when standing on the Helm blast-o-matic instrument pads, one of the simian slams is hinted by the announcer of the K Rool fight at the beginning of the Chunky phase.
+* Hints: [Fixed Season 2 Hints](./AllAboutHints#season2hints), Monkeyport location is hinted when standing on the Isles Monkeyport pad after having enough GBs to enter level 7, Gorilla Gone location is hinted when standing on the Helm lobby Gorilla Gone pad, instrument locations are hinted when standing on the Helm blast-o-matic instrument pads, one of the simian slams is hinted by the announcer of the K Rool fight at the beginning of the Chunky phase.
 
-## Glitchless Ruleset
+# Glitchless Ruleset
 
 This ruleset is taken from the official glitchless speedrun ruleset for the vanilla DK64 speedrun. All rules here also apply to glitchless randomizer settings, with some minor changes which are listed in bold. If any clarifications are needed, post in the #races channel in the DK64 Randomizer Discord server.
 
-### Allowed:
+## Allowed
 
 * Lag boosting via oranges to increase kong speed
 * Damage boosting
@@ -95,7 +97,7 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Taking fairy pictures of the Aztec fairy in Tiny's 5 door temple or the Castle fairy in the museum in the Mini Monkey walkways
 * ~~Filling up the top 5 scores in the DK Arcade beforehand so you don't high score mid-run~~ (**Not an issue in Season 2 settings.**)
 
-### Banned:
+## Banned
 
 * Entering a lobby without opening it ~~in K Lumsy~~ (**Keys get auto turned-in upon grabbing them under Season 2 settings.**)
 * Entering a level without removing the B. Locker
