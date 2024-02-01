@@ -1,6 +1,6 @@
 This ruleset is taken from the official glitchless speedrun ruleset for the vanilla DK64 speedrun. All rules here also apply to glitchless randomizer settings, with some minor changes which are listed in bold. If any clarifications are needed, post in the #races channel in the DK64 Randomizer Discord server.
 
-### Allowed:
+# Allowed
 
 * Lag boosting via oranges to increase kong speed
 * Damage boosting
@@ -23,7 +23,7 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Taking fairy pictures of the Aztec fairy in Tiny's 5 door temple or the Castle fairy in the museum in the Mini Monkey walkways
 * ~~Filling up the top 5 scores in the DK Arcade beforehand so you don't high score mid-run~~ (**Not an issue in Season 2 settings.**)
 
-### Banned:
+# Banned
 
 * Entering a lobby without opening it ~~in K Lumsy~~ (**Keys get auto turned-in upon grabbing them under Season 2 settings.**)
 * Entering a level without removing the B. Locker
@@ -58,7 +58,7 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 
 **Caveat to banned glitches: We know DK64 is incredibly buggy. Accidental glitches that save no or very minimal time will not invalidate a run.**
 
-## Additional Randomizer Clarifications
+# Additional Randomizer Clarifications
 
 * Using tag anywhere mid-jump to swap to a kong to grab a higher ledge than the max grab range of the kong that originally jumped is **allowed**.
 * Diving underwater without the dive move is **banned**. (Exception: entering Galleon lobby through a loading zone that isn't underwater is **allowed**.)
