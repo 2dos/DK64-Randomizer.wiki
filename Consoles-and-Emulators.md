@@ -84,6 +84,10 @@ Use the specific DK64 build of Bizhawk instead; you will not be able to save the
 
 Anything listed under **Do Not Use** or anything else that isn't listed on this page will not be officially supported by DK64 Randomizer.
 
+# Mac Emulators
+
+**We do not currently support any emulators for MacOS**. However, we recognize that there are some users who are only able to play on Mac. As such, we would recommend [Ares Emulator](https://ares-emu.net/) for DK64 Randomizer gameplay.
+
 # Troubleshooting
 
 ## BizHawk (DK64 Edition)
