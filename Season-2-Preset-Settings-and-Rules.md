@@ -50,7 +50,7 @@ bKEFiRorPN5ysnPCBogPQ+qBoRDIhKlsa58B+I0eu0uXxCnLE2nBACoMgt1PX4EkAyaBkF1kssFAXQAg
   * Galleon's instrument pads and switches open the sunken ship doors permanently (instead of closing on a timer).
     * Multiple doors can be opened at the same time.
   * Caves' 5 Door igloo instrument pads are pre-spawned.
-* [Faster GB Checks](./wiki/Feature-Explanations#fast-golden-bananas) enabled.
+* [Faster GB Checks](./Feature-Explanations#fast-golden-bananas) enabled.
 * Smaller Shops enabled. Shops are capped at offering 3 items maximum for purchase.
 * Logic: Glitchless Logic.
 * Win Condition: Beat K. Rool.
