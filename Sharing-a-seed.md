@@ -11,7 +11,18 @@ If you have received a `.lanky` file and wish to generate a ROM from that `.lank
 - Allows others to modify cosmetic features whilst racing the exact same seed functionality-wise
 
 ## Drawbacks
-- Files only work for the same version of the site that they were generated. If the site base code changes between the making of the `.lanky` file and the usage of it, it will fail to work.
+- The cosmetics only work for the same version of the site that they were generated. If the site base code changes between the making of the `.lanky` file and the usage of it, you will be unable to modify any cosmetic aspect.
+
+# Seed URL
+## Creating and Patching
+Upon creating your seed, the URL of the site will be modified to have a URL parameter denoting the seed ID. You can then share this URL with others so that they can play your seed.
+
+## Benefits
+- No files need to be shared at all, just the Seed URL
+- Allows others to modify cosmetic features whilst racing the exact same seed functionality-wise
+
+## Drawbacks
+- Aside from special cases, seed URLs will only work for 7 days after generation. At which point, they will stop functioning
 
 # Settings String
 ## Creating and Patching
