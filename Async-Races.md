@@ -10,7 +10,7 @@ For those wishing to compete in async races we would request that those who wish
 
 # Links
 **NOTE**: Any pre-2.0 Asyncs will need to be genned on that version of DK64 Randomizer, you can visit the [versions page](https://github.com/2dos/DK64-Randomizer/releases) and download that version of DK64 Randomizer and run it locally to run pre-2.0 Asyncs.
-- 2.0: [Link](https://async.dk64randomizer.com/)
+- 2.0 and higher: [Link](https://async.dk64randomizer.com/)
 - 1.5 (OUTDATED): [Link](https://docs.google.com/spreadsheets/d/1AqyWKKde_mU34fCKAp-CdUg02CjdhOj6NBiadZcdjJo/edit?usp=sharing)
 - 1.0 (OUTDATED): [Link](https://docs.google.com/spreadsheets/d/1tzJHOnU-BhRontI7jpD16t7PLsqhj0j_1KYkSXitevA/edit#gid=781703310)
 
