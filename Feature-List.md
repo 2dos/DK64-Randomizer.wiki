@@ -1,5 +1,7 @@
-# V2.0
+# V3.0
 *(In Progress)*
+
+# V2.0
 ## Item Randomizer
 - **Added Items / Locations**:
 	-	Moves / Shops
