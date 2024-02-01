@@ -14,7 +14,7 @@ If you have received a `.lanky` file and wish to generate a ROM from that `.lank
 - Files only work for the same version of the site that they were generated. If the site base code changes between the making of the `.lanky` file and the usage of it, it will fail to work.
 
 # Settings String
-### Creating and Patching
+## Creating and Patching
 After picking your settings, click "Export" in the lower section of the generator page. This will fill a textbox to the left of the button with a settings string that you can copy and paste to others.
 To import a settings string, paste the desired settings string into the textbox on the left of the aforementioned buttons, and then click "Import". This will change all the settings on the website to match those which were set when the setting string was exported.
 
