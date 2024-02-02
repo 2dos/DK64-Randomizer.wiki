@@ -218,8 +218,8 @@ Most microhints follow the Direct Item Hint format:
 If the location is not tied to a kong, it will instead state the type of location:  
 `"You would be better off looking for {item type} with in {level} for this"`
 ## Some
-- Monkeyport: Touching the Monkeyport pad at the back of Krem Isle while holding enough GBs to enter the most expensive non-Helm B. Locker (usually level 7) will give you a hint to its location.
-- Gorilla Gone: Touching the Gorilla Gone pad in Helm Lobby while holding enough GBs to enter Helm will give you a hint to its location.
+- Monkeyport: Touching the Monkeyport pad at the back of Krem Isle while holding enough GBs to enter the most expensive non-Helm B. Locker (usually level 7) will give you a hint to its location. If Switchsanity has randomized this pad, you will receive a hint for that item instead.
+- Gorilla Gone: Touching the Gorilla Gone pad in Helm Lobby while holding enough GBs to enter Helm will give you a hint to its location. If Switchsanity has randomized this pad, you will receive a hint for that item instead.
 - Slam: Entering the Chunky phase of K. Rool without a slam upgrade will have the announcer tell you what levels you can find both slam upgrades in. If they are in the same level, he tells you a single level.  
 Note that K. Rool progress is saved. You can progress up to this phase, get the hint, get a slam, and return straight to Chunky phase.
 ## All
