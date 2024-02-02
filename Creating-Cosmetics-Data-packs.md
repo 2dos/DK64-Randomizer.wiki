@@ -1,4 +1,5 @@
-# Pack Formats
+# File Formats
+## Pack Formats
 
 If you want to create your own cosmetic pack you need to adhere to the following format.
 
@@ -16,6 +17,42 @@ events/
 
 You can name the files whatever you want they just need to have been converted with the n64 midi tool and saved as a .bin file.
 Currently we just randomly select from the whole list of files and will eventually allow specific song placement.
+
+## `.candy` File Formats
+
+`.candy` files are essentially renamed `.zip` files, which contain two files. `song.bin` which is the song binary file, and `data.json` which contains various pieces of information which are relevant for sorting.
+
+`data.json` has the following JSON structure:
+
+```
+{
+   "song":"Rusty Bucket Bay: Engine Room", // Song Name, as a string
+   "game":"Banjo-Kazooie", // Game name as a string
+   "group":"bgm", // Either "bgm", "events", "majoritems" or "minoritems"
+   "length":126.66375, // Length of the song in seconds, as a float
+   "logo":"Banjo-Kazooie.png", // Path to the image in your pack with the logo
+   "composer":"Grant Kirkhope", // List of composers who made the song, as a string, where each composer is delimited by a comma
+   "converter":"Ballaam", // List of converters who converted the song, as a string, where each converter is delimited by a comma
+   "tags":[
+      "Interiors",
+      "Gloomy"
+   ] // Array of strings, see "Accepted Tags" for more
+}
+```
+
+### Accepted tags
+
+The following strings are acceptable tags:
+- Exteriors
+- Interiors
+- Lobbies and Shops
+- Fights
+- Minigames
+- Spawning
+- Collection
+- Calm
+- Happy
+- Gloomy
 
 # Creating Custom music
 
