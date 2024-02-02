@@ -59,7 +59,7 @@ This can include level 4's lobby in some circumstances.
 - **(S2)** Entering the Japes minecart logically requires Chimpy Charge to slow down the conveyors and open the gate (despite the potential to jump around it).
 - **(S2)** The Tiny Shellhive logically requires one of Saxophone or Oranges due to the strong, very large enemies that can prevent you from slamming the switches.
 - **(S2)** Vines is logically required to reach the Troff 'N' Scoff alcove above the right tunnel. You can jump down from above with careful kicks, but this is not particularly intuitive and only considered in Advanced Platforming logic. Logical access to T&S's in Japes is tricky, so watch out for one of your requirements (Vines, Peanut, Coconut).
-- In Japes Diddy Mountain, hitting the Peanut Switch is not logically required to reach the slam switch. Diddy can jump across the gap or backflip up. This is generally only relevant in LZR, where you might not already have the gun.
+- In Japes Diddy Mountain, hitting the Peanut Switch **is** logically required to reach the slam switch. With Advanced Platforming, Diddy can instead jump across the gap or backflip up. This is generally only relevant in LZR, where you might not already have the gun.
 
 # Angry Aztec
 - **(S2)** Similar to the Diddy-freeing-Kong scenario (see Jungle Japes), the Tiny and Lanky cages work the same way.
