@@ -88,7 +88,7 @@ This can include level 4's lobby in some circumstances.
 # Crystal Caves
 - **(S2)** There is a Strong Kong barrel added to the Donkey igloo. Because of that barrel, this location now logically requires Strong Kong.
 - **(S2)** The Donkey Shooting Cabin logically requires Homing or the hard shooting setting.
-- **(S2)** The Diddy Lower Cabin does NOT logically require Rocketbarrel. It is easy to backflip up to a side platform instead.
+- **(S2)** The Diddy Lower Cabin **does** logically require Rocketbarrel even though you can backflip up to a side platform instead. It is not an easy cabin doing it this way, so the Rocketbarrel inside the cabin has been included in logic to assist.
 - **(S2)** The Tiny and Diddy Lower Cabins each logically require Oranges and are two of the very few locations to always logically require Oranges.
 - **(S2)** Don't forget about the dirt patch in the Giant Kosha room!
 - The Diddy Upper Cabin logically requires Guitar or Oranges. In non-LZR this is trivial, as the room requires Guitar to enter.
