@@ -4,10 +4,15 @@ This page is designed to explain the ins and outs of the hint system in DK64 Ran
 - The "Standard" hint system is recommended for most settings. This system is flexible and accounts for all kinds of win conditions, seed length, predicted fill difficulty, and many other settings.  
 - The "Cryptic" setting is identical to "Standard" with some light riddling in names.
 - The "Fixed" setting is optimized for Season 2 racing. See Season 2 Hints below for details.
+- The "Item Hinting" setting is a separately designed hint system ideal for beginners.
+- The "Advanced Item Hinting" setting is a twist on Item Hinting intended to increase the complexity of that hint system.
 
-# Path Hints
-Path hints are critical to finding very important items across your seed. They come in the basic form of: `"An item in the {hint region} is on the path to {path endpoint}."`
-## How do they work?
+# Standard Hints
+The following hints are hint types that will show up in the Standard, Cryptic, and Fixed settings.
+
+## Path Hints
+Path hints are critical to finding very important items across your seed. They come in the basic form of: `"An item in the {hint region} is on the path to {a list of path endpoints}."`
+### How do they work?
 The goal with path hints is to pare down to the bare essentials (within reason) for the end item on the path. So if Key 8 is locked by Coconut, Key 8 will have Coconut on its path. This then applies to all other prerequisites, so all items needed to get Coconut will be on the path to Key 8. This repeats until the moves needed have no prerequisites. At this point you have created the path. Here's an example.
 ```
 "Key 7": {
@@ -19,7 +24,7 @@ The goal with path hints is to pare down to the bare essentials (within reason) 
 }
 ```
 The goal of the path is on the top of the path listed, and then items are generally acquired in order. Bongos + Coconut will get you Peanut out of Donkey's 5 Door Cabin. Then Peanut will get Punch from Diddy's Castle Medal. Finally you get Key 7 from the dirt patch in the Factory Dark Room.
-## Assumptions
+### Assumptions
 Some assumptions are made to improve the quality of the paths. This is important to more efficiently hint more relevant things. These assumptions are ***critical*** to maximizing your understanding of how path hints will direct you. Assumptions made vary by settings.  
 For path generation it is assumed that:
 - You have infinite coins. No moves will be hinted strictly for acquiring coins. This would be absolutely awful to get hinted, as it would intuitively point you in the wrong direction entirely.
@@ -39,77 +44,84 @@ One half of your path hint is comprised of a region of DK64. These regions are a
 The full list of regions is here: https://docs.google.com/spreadsheets/d/1V8E9CzuS0SfXl9vVpm4oMn2ddJVNrwXDOKlIL109tOE/edit#gid=0  
 A full list of location-region pairs for all S2 locations is here: https://docs.google.com/spreadsheets/d/1V8E9CzuS0SfXl9vVpm4oMn2ddJVNrwXDOKlIL109tOE/edit#gid=510482791  
 If the location that is being hinted is a starting move, it will directy hint the move itself instead of the location. e.g. `"Your training with Rocketbarrel Boost in on the path to..."`
-## Path Endpoints
-There are a couple different path endpoints and they largely behave literally with some nuance:
+### Path Endpoints
+In Standard settings, the number of path hints you get is based on the length of the paths to each of your goals. For each path's length, it adds a corresponding number of path hints to the total number of path hints you will receive. The endpoints are as follows:
 - Keys can be an endpoint to hinted paths. e.g. `"path to Key 4."`  
-The number of hints you will get for a Key depends on the length of the path. Longer paths get more hints. Fixed hints has a specialized algorithm to distribute the fixed number of hints *(see Season 2 section)* while in Standard settings the number of hints correlates to path length as follows:  
-  - Length 1-2: 1 Hint
-  - Length 3-6: 2 Hints
-  - Length 7-10: 3 Hints
-  - Length 11+: 4 Hints  
+The number of hints each Key adds depends on the length of the path. Longer paths get more hints. In Standard settings the number of hints correlates to path length as follows:  
+  - Length 1-2: +1 path hint
+  - Length 3-5: +2 path hints
+  - Length 6-9: +3 path hints
+  - Length 10-13: +4 path hints
+  - Length 14+: +5 path hints  
 
   *The path length to Key 8 does not include Monkeyport, Gorilla Gone, or Vines if you start with them and Key 8 is guaranteed to be in Helm.*
-- K. Rool phases can be an endpoint if your win condition is to defeat K. Rool. e.g. `"path to aiding Diddy's fight against K. Rool."`  
-  - The Donkey phase requires nothing and will never be hinted
+- K. Rool phases can be an endpoint if your win condition is to defeat K. Rool. e.g. `"path to K. Rool. vs Diddy"`  
+  - The Donkey phase requires nothing and will never be hinted (except for extreme circumstances)
   - The Diddy phase requires Peanut and Rocketbarrel
   - The Lanky phase requires Trombone and Barrels
   - The Tiny phase requires Feather and Mini Monkey
   - The Chunky phase requires one Slam upgrade, Primate Punch, Hunky Chunky, and Gorilla Gone  
 
-  Similarly to Key paths, in Standard hints the number of K. Rool path hints seen is based on the number of items on the path to defeating K. Rool. Season 2 has a corner case regarding this. *(see Season 2 section)*  
+  Similarly to Key paths, the number of path hints added is based on the number of items on the path to collectively defeating K. Rool.
 *Starting moves that are used for K. Rool phases do not count towards this path length!*  
   - Length 0: No Hints (you started with all the moves you need)
-  - Length 1-2: 1 Hint
-  - Length 3-4: 2 Hints
-  - Length 5-7: 3 Hints
-  - Length 8-10: 4 Hints
-  - Length 11+: 5 Hints
-- The camera can be an endpoint if you don't start with it and your win condition is All Fairies or Kremling Kapture. This is to assist in your search for the Camera as needed. The number of hints you get is identical to the path length of Keys.
-## Duplicate Path Hints
-If you see two path hints with **exactly** identical phrasing, *they refer to different locations in that region!*  
-If you see `"An item in the Japes Hillside is on the path to Key 5."` on two different hint doors, then two different items in Japes Hillside are on the path to Key 5.  
-If you see these two hints  
-`"An item in the Japes Hillside is on the path to Key 4."`  
-`"An item in the Japes Hillside is on the path to Key 5."`  
-They could be referring to the same location (see Duplicate Aversion).  
-**NOTE: The K. Rool path is treated as one path, regardless of phase!** This means that you can see these two hints:  
-`"An item in the Giant Mushroom Exterior is on the path aiding Diddy's fight against K. Rool."`  
-`"An item in the Giant Mushroom Exterior is on the path to aiding Chunky's fight against K. Rool."`  
-and know they always refer to different locations!  
+  - Length 1-2: +1 path hint
+  - Length 3-4: +2 path hints
+  - Length 5-7: +3 path hints
+  - Length 8-10: +4 path hints
+  - Length 11+: +5 path hints
+- The camera can be an endpoint if you don't start with it and your win condition is All Fairies or Kremling Kapture. This is to assist in your search for the Camera as needed. The number of hints is as follows:
+  - Length 0: No Hints (you started with it)
+  - Length 1-2: +1 path hint
+  - Length 3-6: +2 path hints
+  - Length 7-10: +3 path hints
+  - Length 11+: +4 path hints
+### Multipath
+Each hinted move is hinted to **every** path it is on.
+- Hints can point to key and win condition paths at the same time. e.g. `Something in the Lighthouse Area is on the path to Key 8 and K. Rool vs. Lanky`
+- Every endpoint in your seed is guaranteed to be on at least one path hint unless hinting it would be useless. This might look like: `Your training with Mini Monkey is on the path to K. Rool vs Tiny` (and nothing else!)
+- **All path hints will always point to different items.** Identically worded path hints point to different items.
+- You can get a LOT of paths hinted for a single item. Fear not! This is usually a very important item with broad uses and your path hints that point to single paths usually help home in on your goals.
+### Negative Information from Multiple Goals
+Because **ALL** paths are hinted for the chosen item, you can use that information to deduce what an item is NOT on the path to. This may assist you as you track down your last items - remember what they cannot be behind!
+- e.g. `Something in the Main Isle is on the path to Key 4 and K. Rool vs Diddy` and NOT on the path to any other Keys or K. Rool phases! If you only found Peanuts in the Main Isle, it would be wise to not use Peanuts to look for Key 7.  
 
-# Way of the Hoard Hints
+## Way of the Hoard Hints
 These are hints that point to distinct individual locations that are strictly logically required to beat the seed. Whatever item you find at that location will be helpful in achieving your win condition. This is a riff on ZOOTR's Way of the Hero and functions identically.
-## "Strictly Required"
+### "Strictly Required"
 A "strictly required" item means that every sequence of events that can logically complete the seed will always use that location. This means that either/or situations are often neither Way of the Hoard.  
 The most notable example of this is with Progressive Slams. Often you need one slam upgrade for Chunky phase. In many of those worlds, you could logically acquire either slam upgrade to beat the seed. This means that neither is "strictly required" because there exists a world where you did not go to one of the slams' locations and still beat the seed. If one slam locks the other slam, then all worlds will route through the first slam's location, making that location Way of the Hoard.
-## Interaction with Path Hints
+### Interaction with Path Hints
 While Way of the Hoard hints are *always* unique from each other, there can be some overlap with path hints. Two of your hints may be:  
 `"An item in the Giant Mushroom Insides is on the path to Key 5."`  
 `"Forest Tiny Mushroom Barrel is on the Way of the Hoard"`  
 It is possible for these to both be referring to the same location, but you cannot be certain until you have full cleared the region. It could be that Key 5 is on Forest Donkey Mushroom Cannons while Gorilla Gone is in that bonus barrel.
-## Duplication Aversion
+### Duplication Aversion
 Both Path hints and Way of the Hoard hints are aimed at specific locations. These two categories of hints are generated independently of each other with one exception. There is a mechanism which attempts to reduce the number of times a location is hinted.  
 Each hint is looking at a specific location. If a location is randomly chosen to be hinted but is already hinted elsewhere, it will reroll that choice exactly once. If the reroll is an already hinted location, tough luck.
 
-# Helm Order Hints
-You may find these hints if your Helm requires fewer than 5 Kongs. You are *guaranteed* to find one somewhere in your seed if eligible.
+## Helm Order Hints
+You may find these hints if your Helm requires fewer than 5 Kongs. You are *guaranteed* to find one somewhere in your seed if Helm is a known component of your seed.
+- The Item Hinting system will always have one if you need Helm.
 
-# K. Rool Order Hints
-You may find these hints if your goal is K. Rool and you have fewer than 5 phases. In addition to these hints you may find on doors, you can find the K. Rool fight order on the wall in K. Rool's throne room in Helm. Because of this, you are not guaranteed to find one of these hints if your seed is expected to route through Helm (required Key 8 in Helm).
+## K. Rool Order Hints
+You may find these hints if your goal is K. Rool and you have fewer than 5 phases. In addition to these hints you may find on doors, you can find the K. Rool fight order on the wall in K. Rool's throne room in Helm. Because of this, you are not guaranteed to find one of these hints if your seed is expected to route through Helm (required Key 8 in Helm). 
+- The Item Hinting System will always have one if you need Helm.
 
-# Kong Location Hints
+## Helm Door Hints
+You may find these hints if one or more of your Crown or Key Helm doors have a random requirement. For each door that is random, you will receive one hint telling you what the requirement is.
+- The Item Hinting system abides by the same rules and will place these hints as necessary.
+
+## Kong Location Hints
 You may find these hints if you unlock your Kongs throughout your seed. 
 - If Kongs are in cages, you will find hints that tell you which Kong frees another in a level. This will not distinguish between cages in Aztec.
 - If Kongs are not in cages (e.g. on GBs, in shops, etc.), you will find hints that tell you who finds each Kong and in what level. e.g. `"Tiny can find Diddy in Jungle Japes."`  
 Sometimes they will not hint the Kong but instead hint the item type they are on (e.g. "A fairy holds Diddy in Jungle Japes"). You will always get one hint per locked Kong.  
 In some rare scenarios, you may see `"{kong name} can find {him/her}self in {level}? How odd..."` This means that the kong is on a check flagged for themself but is still available for other kongs, usually through the Free Trade Agreement used in S2.
+- Note that if the kong is on a boss, your hint will point to the Kong the boss is for, but it will not tell you it's a boss!
+- In progressive hints, your Kong hints will always appear on or before the 20th hint (the 5th pack of hints)
 
-# Direct Item Hints
-You may find these if you have early randomized keys to find. These constitute Keys 1 and 2 in simple level order. This is relevant to S2 specifically for Key 2.  
-These hints are identically formatted to the Kong location hints when Kongs are out of cages: `"Key 2 can be found by {kong} in {level}."`
-- Note that if the item is on a boss, your hint will point to the Kong the boss is for, but it will not tell you it's a boss!
-
-# Foolish Hints
+## Foolish Hints
 A region is "foolish" if you need no items inside that region.
 - Collectibles are NOT considered when calculating foolish regions. You may need to enter foolish regions for coins, colored bananas, or GBs.
 - Foolish hints are specific to major item locations. They only care about the locations contained in the specific region, not any events. If the Lighthouse is foolish, that does not kill every location that needs the water raised, nor does it mean that all entrances in the region are foolish in LZR.
@@ -117,36 +129,32 @@ A region is "foolish" if you need no items inside that region.
 - These hints do take into account items locking other items. For example if you find a crown in a foolish region, you know that neither Helm door requires crowns.
 - The only vials that can be in foolish regions are Ammo Belts and Instrument Upgrades. No vials that have logic implications can be found in foolish regions.
  
-# Entrance Hints
+## Region Potion Counts
+These hints tell you how many potions are contained in a hint region.
+- The hint will look something like: `Scouring the Forest Mills will yield you 2 potions.`
+- The hints have nothing to do with the quality of the potion. Instrument Upgrades and Ammo Belts are included in the count!
+- Eligible hint regions are regions that *are not shops* and contain at least one potion.
+- There is no bias to what eligible regions it will select.
+- *This only counts potions!* You may find Kongs or Keys in that region that do not contribute to the count.
+
+## Entrance Hints
 You may find these hints if you are in coupled or decoupled loading zone randomizer seeds.
 - You are prioritized one hint that points you to Japes, Aztec, and Factory each.
 - The remaining entrance hints will usually point to important locations, prioritizing useful connectors like Castle tunnels or Training Grounds.
 
-# Microhints
-Most microhints follow the Direct Item Hint format:  
-`"You would be better off looking in {level} with {kong} for this."`  
-If the location is not tied to a kong, it will instead state the type of location:  
-`"You would be better off looking for {item type} with in {level} for this"`
-## Some
-- Monkeyport: Touching the Monkeyport pad at the back of Krem Isle while holding enough GBs to enter the most expensive non-Helm B. Locker (usually level 7) will give you a hint to its location.
-- Gorilla Gone: Touching the Gorilla Gone pad in Helm Lobby while holding enough GBs to enter Helm will give you a hint to its location.
-- Slam: Entering the Chunky phase of K. Rool without a slam upgrade will have the announcer tell you what levels you can find both slam upgrades in. If they are in the same level, he tells you a single level.  
-Note that K. Rool progress is saved. You can progress up to this phase, get the hint, get a slam, and return straight to Chunky phase.
-## All
-- Helm Instruments: Touching an instrument pad in Helm while not in possession of that instrument will give you a hint to its location.
-
-# Season 2 Hints
+# Fixed Hints (Season 2)
 The "Fixed" option uses a fixed distribution of hint types and is optimized for the S2 racing preset. It is best used in conjunction with exactly the S2 racing preset.  
 The distribution is as follows:
 - Helm Order: 1
 - Kong Location: 3 (one for each locked kong)
-- Key Path: 10
-- K. Rool Path: 5
+- Path: 14
 - Way of the Hoard: 9
-- Foolish Region: 7  
+- Foolish Region: 5
+- Region Potion Count: 3
 
 These numbers were taken from the rough average of the "Standard" system's outputs for S2 settings while also culling worse hint categories.  
-A notable absence is a K. Rool order hint. You are expected to piece this together from K. Rool path hints as well as the wall in Helm.
+A notable absence is a K. Rool order hint. You are expected to piece this together from path hints to K. Rool phases as well as the wall in Helm.  
+Remember that all Keys are guaranteed to be hinted at least once among your path hints.
 
 ## When to use this Fixed setting
 This option does not have anything specific enabling or disabling it, but you are ***VERY*** likely to encounter errors if the settings deviate significantly from the S2 preset.  
@@ -160,61 +168,8 @@ Breaking deviations can include (but are not limited to):
 
 If you're not sure, the "Standard" settings are more likely to give your custom settings a suitable (or better) experience.
 
-## Fixed Number of Key Path Hints
-With a fixed number of key path hints, the fixed number of hints are distributed to give more hints to keys with longer paths. This can lead to an arbitrary number of hints for a key, possibly up to 6 if one key is WAY more locked than the others.  
-It is possible to deduce the relative lengths of paths for each key depending on how many hints you get. If you get more hints for Key 5 than Key 7, you know that Key 5 has more items on its path and could be harder to find.  
-***Every key is guaranteed to have a hint!***
-
-## Fixed Number of K. Rool Hints
-There exists a niche corner case for K. Rool path hints in the Fixed setting:  
-`"Very little is on the path to K. Rool."`  
-This means that there are fewer than 5 hintable things on the path to K. Rool. This usually manifests through some combination of Donkey phase being required, a number of K. Rool moves in your starting move set, and/or other moves being lightly locked.
-
-# Dev Hints (coming in 3.0)
-## Multipath
-Multipath hints are a natural extension of path generation. Instead of one move hinted to one path, it is **one move** hinted to **every path** it is on.
-- These share the same hint regions, endpoints, and assumptions as the old single-path hints.
-- Hints can point to key and win condition paths at the same time. e.g. `Something in the Lighthouse Area is on the path to Key 8 and K. Rool vs. Lanky`
-- Every endpoint in your seed is guaranteed to be on at least one multipath hint unless hinting it would be useless. This might look like: `Your training with Mini Monkey is on the path to K. Rool vs Tiny` (and nothing else!)
-- Keys 1 and 2 in simple level order are no longer given direct item hints, and are instead given paths and folded into the multipath hints. You may see things on the path to Key 2 now.
-- Same hint availability rules apply: if you're missing a Key 2 hint, it should be available without Key 2.
-- All multipath hints will always point to different items. Identically worded multipath hints still point to different items (as path hints do).
-- You can get a LOT of paths hinted for a single item. Fear not! This is usually a very important item with broad uses and your path hints that point to single paths usually help home in on your goals.
-- The number of multipath hints you get is tied to the overall length of your paths by a similar formula as before. It calculates how many hints you would get in the old version (see Path Endpoints section above) and then gives you about that many Multipath hints. To simplify, you should be getting a comparable amount of multipath hints as you got path hints. Given that they generally give more info, this is a buff!
-### Negative Information from Multipath
-Because ALL paths are hinted for the chosen item, you can use that information to deduce what an item is NOT on the path to. This may assist you as you track down your last items - remember what they cannot be behind!
-- e.g. `Something in the Main Isle is on the path to Key 4 and K. Rool vs Diddy` (and NOT on the path to any other Keys or K. Rool phases!)   
-
-## Foreseen Pathless
-An item is "foreseen pathless" if it is not on the path to anything. This essentially means the item is not "strictly required" and is not Way of the Hoard.
-- The hint will look something like: `I have foreseen that there are no paths to the Hoard which contain Baboon Blast.`
-- You may need a pathless item to satisfy an either/or, but it will still not be on any paths. e.g. Japes Painting Hill Dirt can be acquired with either Orangstand or Pony Tail Twirl. If both are available, then an item in that dirt patch would not prevent either from being hinted pathless.
-- Only moves can be hinted pathless. You're welcome beanlievers.
-- Progressive Slams cannot be hinted pathless.
-- Certain moves are obviously more important than others, and the hints are biased to hint those moves pathless more than others. The moves are: every gun, every instrument, Vines, Diving, Barrels, Camera, Shockwave, Rocketbarrel, Mini Monkey, and Primate Punch.
-
-## Region Potion Counts
-These hints tell you how many potions are contained in a hint region.
-- The hint will look something like: `Scouring the Forest Mills will yield you 2 potions.`
-- The hints have nothing to do with the quality of the potion. Instrument Upgrades and Ammo Belts are included in the count!
-- Eligible hint regions are regions that *are not shops* and contain at least one potion.
-- There is no bias to what eligible regions it will select.
-- *This only counts potions!* You may find Kongs or Keys in that region that do not contribute to the count.
-
-## Other Hint Changes
-- You can only receive a maximum of 1 a Helm Order hint and 1 K. Rool Order hint. I will not apologize for Rocketbarrel locked Helm orders.
-- B. Locker and Troff 'N' Scoff value hints have been disabled for item rando. These hints are so bad they aren't even mentioned anywhere in this document.
-- The Fixed hint preset has changed to account for the new hint types. It is now the following:
-  - Helm Order: 1
-  - Kong Location: 3 (one for each locked kong)
-  - Multipath: 14
-  - Way of the Hoard: 9
-  - Foolish Region: 4
-  - Forseen Pathless: 2
-  - Region Potion Count: 2
-
-# Item Hinting Hints (Dev)
-This is an entirely separate hint system designed to be a streamlined experience. It is intended to be more approachable than learning paths while still maintaining complexity and depth in analysis. It is entirely separate from the standard hint system, as none of the above hint types will appear.
+# Item Hinting
+This is an entirely separate hint system designed to be a streamlined experience. It is intended to be more approachable than learning paths while still maintaining complexity and depth in analysis. It is entirely separate from the Standard hint system. Of the above hint types, only Helm Door, K. Rool Order, and Helm Order hints will carry over.
 
 ## Hint Structure
 The hints have a 50/50 chance to be either:
@@ -256,3 +211,16 @@ All the same rules apply to Advanced Item Hinting except that the item to-be-hin
 - Camera and Shockwave are hinted as `Looking for fairy moves?`
 - A hint to the Bean will be unchanged.
 - The category is plural for grammatical purposes - *each hint always refers to a single item.*
+
+# Microhints
+Most microhints follow the Direct Item Hint format:  
+`"You would be better off looking in {level} with {kong} for this."`  
+If the location is not tied to a kong, it will instead state the type of location:  
+`"You would be better off looking for {item type} with in {level} for this"`
+## Some
+- Monkeyport: Touching the Monkeyport pad at the back of Krem Isle while holding enough GBs to enter the most expensive non-Helm B. Locker (usually level 7) will give you a hint to its location.
+- Gorilla Gone: Touching the Gorilla Gone pad in Helm Lobby while holding enough GBs to enter Helm will give you a hint to its location.
+- Slam: Entering the Chunky phase of K. Rool without a slam upgrade will have the announcer tell you what levels you can find both slam upgrades in. If they are in the same level, he tells you a single level.  
+Note that K. Rool progress is saved. You can progress up to this phase, get the hint, get a slam, and return straight to Chunky phase.
+## All
+- Helm Instruments: Touching an instrument pad in Helm while not in possession of that instrument will give you a hint to its location.
