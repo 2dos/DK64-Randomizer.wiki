@@ -58,7 +58,7 @@ This can include level 4's lobby in some circumstances.
 - **(S2)** The dirt patch on the hill to the painting room logically requires one of Lanky + Orangstand OR Tiny + Twirl.
 - **(S2)** Entering the Japes minecart logically requires Chimpy Charge to slow down the conveyors and open the gate (despite the potential to jump around it).
 - **(S2)** The Tiny Shellhive logically requires one of Saxophone or Oranges due to the strong, very large enemies that can prevent you from slamming the switches.
-- **(S2)** Vines is not logically required to reach the Troff 'N' Scoff alcove above the right tunnel. You are expected to be able to jump into the alcove from the upper levels of the hillside.
+- **(S2)** Vines is logically required to reach the Troff 'N' Scoff alcove above the right tunnel. You can jump down from above with careful kicks, but this is not particularly intuitive and only considered in Advanced Platforming logic. Logical access to T&S's in Japes is tricky, so watch out for one of your requirements (Vines, Peanut, Coconut).
 - In Japes Diddy Mountain, hitting the Peanut Switch is not logically required to reach the slam switch. Diddy can jump across the gap or backflip up. This is generally only relevant in LZR, where you might not already have the gun.
 
 # Angry Aztec
@@ -96,7 +96,7 @@ This can include level 4's lobby in some circumstances.
 
 # Creepy Castle
 - **(S2)** You are logically required to Monkeyport into the Museum to take the photo of the fairy there. It is possible (but not in logic) to take a photo of that fairy through the glass on Chunky's side of the Museum.
-- **(S2)** Logic may require you to do the Lanky Tower with either Sniper or Homing. To hit the grape switches with Homing, you have to stand closer to the targeted switch's wall and let the homing shot carry the grape above your reticle.
+- **(S2)** Lanky's Tower logically requires Sniper. If Hard Shooting is enabled, you may have to do it with either Sniper or Homing. To hit the grape switches with Homing, you have to stand closer to the targeted switch's wall and let the homing shot carry the grape above your reticle.
 - **(S2)** Despite the Sprint barrel inside, Lanky's Greenhouse does not logically require Sprint.
 - **(S2)** Chunky's Shed can be completed by killing all the invisible enemies with either Triangle OR (Gorilla Gone + Pineapple). Both of these cases still logically require Primate Punch to open the box.
 - **(S2)** The fairy inside the tree logically requires Diving. This is because it could be possible to softlock a seed by completing Donkey Tree Sniping, raising the water, and leaving (for whatever reason). You would then need Diving to get back to the fairy.  
