@@ -55,7 +55,7 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Collecting a GB spawned from a race without completing the race
 * ~~Entering the Mini Monkey pipe in Hideout Helm as a regular-sized kong~~ (**This section is skipped in Season 2 settings.**)
 * Taking fairy pictures through an object/wall/door/etc (VC/emulator only)
-* Using Rocketbarrel or Mini Monkey in K. Rool without the respective moves unlocked.
+* Using transform barrels without their moves by entering them as they spawn. Example: [Link](https://www.youtube.com/watch?v=db2F5Aoxmao)
 
 **Caveat to banned glitches: We know DK64 is incredibly buggy. Accidental glitches that save no or very minimal time will not invalidate a run.**
 
