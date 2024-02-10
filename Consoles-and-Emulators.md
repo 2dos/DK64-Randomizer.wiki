@@ -61,7 +61,7 @@ Save Type=16kbit Eeprom
 Linking=Off
 ```
 
-## Bizhawk (DK64 Edition)
+## Bizhawk DK64 Edition
 
 **NOTE**: BizHawk tries to emulate the lag of the N64 and is more PC intensive. If this doesn't sound like something you'd be happy with using, use a different platform.
 
@@ -69,7 +69,7 @@ Linking=Off
 
 In order to run BizHawk, you may need to install the [pre-requisites](https://github.com/TASEmulators/BizHawk-Prereqs/releases/tag/1.4).
 
-## Rosalie's Mupen GUI (RMG)
+## Rosalie's Mupen GUI
 
 [Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG/releases/latest), often abbreviated to RMG, is a Mupen-based emulator which allows you to play DK64 Randomizer after a few adjustments have been applied.
 
