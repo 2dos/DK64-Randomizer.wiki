@@ -34,14 +34,6 @@ The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up 
 | US             | 5.5.6      |
 | Europe & Japan | 5.5.5      |
 
-## Bizhawk (DK64 Edition)
-
-**NOTE**: BizHawk tries to emulate the lag of the N64 and is more PC intensive. If this doesn't sound like something you'd be happy with using, use a different platform.
-
-[Bizhawk (DK64 Edition)](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-1.0) is a special build of Bizhawk specifically for DK64 randomizer. The game otherwise doesn't save on normal Bizhawk builds.
-
-In order to run BizHawk, you may need to install the [pre-requisites](https://github.com/TASEmulators/BizHawk-Prereqs/releases/tag/1.4).
-
 ## Project 64 3.0
 
 [Project 64 3.0](https://www.pj64-emu.com/public-releases) introduced several changes that fixed several problems with DK64 emulation that older versions had. By default, Project 64 should detect that Donkey Kong 64 is the game being played when a DK64 Randomizer ROM is loaded. However, there are still adjustments that need to be made to make it fully playable with DK64 Randomizer. 
@@ -68,6 +60,48 @@ Primary Frame Buffer=1
 Save Type=16kbit Eeprom
 Linking=Off
 ```
+
+## Bizhawk (DK64 Edition)
+
+**NOTE**: BizHawk tries to emulate the lag of the N64 and is more PC intensive. If this doesn't sound like something you'd be happy with using, use a different platform.
+
+[Bizhawk (DK64 Edition)](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-1.0) is a special build of Bizhawk specifically for DK64 randomizer. The game otherwise doesn't save on normal Bizhawk builds.
+
+In order to run BizHawk, you may need to install the [pre-requisites](https://github.com/TASEmulators/BizHawk-Prereqs/releases/tag/1.4).
+
+## Rosalie's Mupen GUI (RMG)
+
+[Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG/releases/latest), often abbreviated to RMG, is a Mupen-based emulator which allows you to play DK64 Randomizer after a few adjustments have been applied.
+
+### Getting the Game to Save
+
+You have two options with getting DK64R to save:
+1. Utilize the [Advanced ROM Header](./Advanced-Homebrew-ROM-Header) on the DK64R website. This has to be done for every seed you play.
+2. Change the settings of RMG to expect 16KB EEPROM.
+
+If you decide to change the settings, perform the following steps for every seed you play:
+1. After opening your ROM, click `Settings` to open the settings menu
+2. Click `Game` and ensure you're on the `Game` sub-tab
+3. Set the save type to `16KB EEPROM`. Then click `Ok` to close the settings menu
+4. Click `Shutdown` on the emulator, then reload your ROM
+
+We would recommend using the Advanced ROM Header over changing the settings.
+
+### Reduce game lag
+
+Without changing any settings, the in-game lag you will experience will be closer to how it would play on N64. If you would like to change this so that it lags less, perform the following steps:
+
+1. Once you have loaded up your DK64R ROM, click `Settings` to open up the settings menu
+2. Click `Core` in the settings menu, then ensure `Override Game Specific Settings` is checked.
+3. Set the counter factor to 1. This will bring the experienced lag to be inline
+
+## Simple64
+
+[Simple64](https://simple64.github.io/) is an emulator based on a heavily modified Mupen core. Simple64 aims for game accuracy, so will result in lag closer to what you would experience on the N64. Additionally, one mandatory adjustment needs to be made in order to play DK64R seeds:
+
+### Getting the Game to Save
+
+Unlike RMG, Simple64 doesn't have any settings to be able to change the save type of the game. As such, utilizing the [Advanced ROM Header](./Advanced-Homebrew-ROM-Header) is **MANDATORY** to get the game to save. All seeds you play which you want to play through Simple64 will need to have the Advanced ROM Header setting enabled.
 
 # Do not use
 
