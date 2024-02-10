@@ -93,7 +93,7 @@ Without changing any settings, the in-game lag you will experience will be close
 
 1. Once you have loaded up your DK64R ROM, click `Settings` to open up the settings menu
 2. Click `Core` in the settings menu, then ensure `Override Game Specific Settings` is checked.
-3. Set the counter factor to 1. This will bring the experienced lag to be inline
+3. Set the counter factor to 1. This will bring the experienced lag to be inline with PJ64.
 
 ## Simple64
 
