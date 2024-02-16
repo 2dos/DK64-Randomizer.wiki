@@ -41,8 +41,8 @@ For path generation it is assumed that:
 *Note for Loading Zone Randomizer: This assumption does not apply in LZR! This is because it is again loading-zone-based in settings where these specific loading zones likely matter significantly less.*
 ### Hint Regions
 One half of your path hint is comprised of a region of DK64. These regions are arbitrarily created by us and utilize natural divisions in levels to help intuit reasonably-sized chunks of the game. **All locations are in exactly one region.**  
-The full list of regions is here: https://docs.google.com/spreadsheets/d/1V8E9CzuS0SfXl9vVpm4oMn2ddJVNrwXDOKlIL109tOE/edit#gid=0  
-A full list of location-region pairs for all S2 locations is here: https://docs.google.com/spreadsheets/d/1V8E9CzuS0SfXl9vVpm4oMn2ddJVNrwXDOKlIL109tOE/edit#gid=510482791  
+The full list of regions is here: [Link](https://docs.google.com/spreadsheets/d/1V8E9CzuS0SfXl9vVpm4oMn2ddJVNrwXDOKlIL109tOE/edit#gid=0)  
+A full list of location-region pairs for all S2 locations is here: [Link](https://docs.google.com/spreadsheets/d/1V8E9CzuS0SfXl9vVpm4oMn2ddJVNrwXDOKlIL109tOE/edit#gid=510482791)  
 If the location that is being hinted is a starting move, it will directy hint the move itself instead of the location. e.g. `"Your training with Rocketbarrel Boost in on the path to..."`
 ### Path Endpoints
 In Standard settings, the number of path hints you get is based on the length of the paths to each of your goals. For each path's length, it adds a corresponding number of path hints to the total number of path hints you will receive. The endpoints are as follows:
