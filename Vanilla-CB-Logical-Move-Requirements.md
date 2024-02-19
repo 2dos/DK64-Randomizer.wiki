@@ -255,7 +255,7 @@ You can calculate the moves required for a specific kong/level combo for whateve
 - Sax: 15
 - Sax, Feather: 20
 - Feather: 10
-- Feather, Mini: 10
+- Feather, Mini, Twirl: 10
 - Mini, Monkeyport, Twirl: 5
 - Mini: 5
 - Barrel Throwing, Punch, Hunky Chunky, Monkeyport: 20
