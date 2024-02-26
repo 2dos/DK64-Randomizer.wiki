@@ -149,6 +149,9 @@ Anything listed under **Do Not Use** or anything else that isn't listed on this 
 **I'm getting an emulator setup error on the main menu**
 > This is a symptom of an incorrectly set up emulator, generally `Project64.rdb` not being created correctly. See "Getting a fatal error or some form of other error upon booting ROM" above.
 
+**My kong's eyes are gone**
+> Visit `Options > Graphics Settings > Emulation`, and then uncheck `Enable N64-style mip-mapping`
+
 ## Rosalie's Mupen GUI
 **My kong's eyes are gone**
 > Go to `Settings > Graphics > Emulation`, then uncheck `Enable N64-style mip-mapping`
