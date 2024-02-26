@@ -95,6 +95,9 @@ Without changing any settings, the in-game lag you will experience will be close
 2. Click `Core` in the settings menu, then ensure `Override Game Specific Settings` is checked.
 3. Set the counter factor to 1. This will bring the experienced lag to be in line with PJ64.
 
+If you are running this via Steamdeck, this setting will be located under the Quick menu option:
+![image](https://github.com/2dos/DK64-Randomizer/assets/18194547/3a608c92-91f4-43c6-a4ce-94bf86559ba5)
+
 ## Simple64
 
 [Simple64](https://simple64.github.io/) is an emulator based on a heavily modified Mupen core. Simple64 aims for game accuracy, so will result in lag closer to what you would experience on the N64. Additionally, one mandatory adjustment needs to be made in order to play DK64R seeds:
