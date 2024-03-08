@@ -202,7 +202,7 @@ You can calculate the moves required for a specific kong/level combo for whateve
 - Moveless: 10
 - Mini, Punch: 5
 - Mini: 10
-- Mini, Night: 5
+- Mini, Night, Punch: 5
 - Diving: 17
 - Feather: 24
 - Feather, Pineapple: 16
