@@ -22,7 +22,7 @@ Upon creating your seed, the URL of the site will be modified to have a URL para
 - Allows others to modify cosmetic features whilst racing the exact same seed functionality-wise
 
 ## Drawbacks
-- Aside from special cases, seed URLs will only work for 7 days after generation. At which point, they will stop functioning
+- Aside from special cases, seed URLs will only work for 30 days after generation. At which point, they will stop functioning
 
 # Settings String
 ## Creating and Patching
