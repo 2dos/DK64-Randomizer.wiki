@@ -39,10 +39,11 @@ The following puzzles have their solutions randomized in some manner if the **Ra
 
 *(To clarify, "shuffle" implies that items are shuffled within their vanilla positions, anything else implies that they are randomly placed irrespective of vanilla positions).*
 
-- **Minecart Rides & Races**: Coin requirements are randomized
-- **Llama Temple Matching Game**: Stone head placement is shuffled, sound for hitting a head is randomized
-- **Helm Stars**: Stars inside Hideout Helm have their positions randomized
-- **Factory Number Game**: Buttons are shuffled around and rotated. A line is placed under the 9 and the 6 to help indicate which button is which
+- **Minecart Rides & Races**: Coin requirements are randomized.
+- **Llama Temple Matching Game**: Stone head placement is shuffled, sound for hitting a head is randomized.
+- **Lanky R&D**: Piano sequence is randomized.
+- **Helm Stars**: Stars inside Hideout Helm have their positions randomized.
+- **Factory Number Game**: Buttons are shuffled around and rotated. A line is placed under the 9 and the 6 to help indicate which button is which.
 - **Castle Museum Shields**: Shields are shuffled within themselves, meaning that the order is randomized.
 - **Aztec Vase Room**: Vases and Vase pads are shuffled.
 - **Tiny Temple KONG Letters**: Letters are shuffled within themselves.
