@@ -154,7 +154,6 @@ Music in DK64 is classed into 5 categories: BGM (Background Music), Major Items,
 	- Fungi Forest (Night)
 	- Fungi Forest (Minecart)
 	- Fungi Forest (Dogadon)
-	- Fungi Forest (Winch Room)
 	- Fungi Forest (Lobby)
 	- Fungi Forest (Baboon Blast)
 	- Fungi Forest (Rabbit Race)
@@ -185,6 +184,7 @@ Music in DK64 is classed into 5 categories: BGM (Background Music), Major Items,
 	- Creepy Castle (Dungeon with Chains)
 	- Creepy Castle (Lobby)
 	- Creepy Castle (Trash Can)
+	- Creepy Castle (Toolshed)
 	- Creepy Castle (Baboon Blast)
 - Hideout Helm
 	- Hideout Helm (Blast-o-Matic on)
