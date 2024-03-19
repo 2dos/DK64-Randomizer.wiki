@@ -62,7 +62,8 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 # Additional Randomizer Clarifications
 
 * Using tag anywhere mid-jump to swap to a kong to grab a higher ledge than the max grab range of the kong that originally jumped is **allowed**.
-* Diving underwater without the dive move is **banned**. (Exception: entering Galleon lobby through a loading zone that isn't underwater is **allowed**.)
+* Diving underwater without the dive move is **banned**. (Exception: entering a non-underwater loading zone where the destination is underwater is **allowed**. For example: Galleon lobby through a loading zone that isn't underwater.)
+    * This ban also includes various methods of underwater travel when you shouldn't, including tag spam, and all other future potential loopholes.
 * Accessing the Helm Lobby loading zone without using the Monkeyport pad to get there is **banned**.
 * Clearing the Hideout Helm B Locker without using Chunky, Gorilla Gone and Vines is **banned**.
 * Getting an item to go through a wall so you can collect it without the kong clipping through walls is **banned**
