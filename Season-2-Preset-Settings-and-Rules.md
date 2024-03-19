@@ -9,6 +9,7 @@
   * Chunky Phase: The start of the cutscene where K Rool gets punched after the final (3rd) hit. (This is as the cutscene begins, not when Chunky connects the punch during the cutscene.)
   * [Click here for a video example of the exact spots for stopping the timer.](https://www.youtube.com/watch?v=ShpwgLA4-rI)
 * Using the in-game cheats menu is banned
+* You must **NOT** have any streams open for a race that you are involved in. This includes your username being present in twitch chats of other racers or any official restream. Any infractions will be an immediate DQ from the race, as well as further investigation to preserve race integrity.
 
 # Settings
 
