@@ -16,8 +16,16 @@ General Clips is an overarching term for many of the wall clips within DK64 that
 
 ## Tricks covered under General Clips
 
+### Japes
+- [Lanky Torch Push](https://www.youtube.com/watch?v=vHFUMwe5CSI&t=2755s)
+- [Tiny Shellhive Torch Clip](https://www.youtube.com/watch?v=vHFUMwe5CSI&t=3488s)
+
 ### Factory
 - [Ladder Push](https://www.youtube.com/watch?v=0Zg1P7mvxYQ)
+- [Crusher Clip](https://www.youtube.com/watch?v=vHFUMwe5CSI&t=1h17m10s)
+
+### Fungi
+- [Mill Box Push](https://www.youtube.com/watch?v=IrItiu3oI7k)
 
 ### Caves
 - [Chunky Ice Shield Clip](https://www.youtube.com/watch?v=vHFUMwe5CSI&t=15895s)
@@ -27,13 +35,13 @@ General Clips is an overarching term for many of the wall clips within DK64 that
 - [DK, Diddy and Chunky Crypt Torch Clips](https://www.twitch.tv/videos/154483186)
 - [Lanky Crypt Torch Clip](https://www.youtube.com/watch?v=Q6py4v9wyCc)
 - [Chunky Dungeon Balloon Shots](https://www.youtube.com/watch?v=vHFUMwe5CSI&t=2h41m0s)
+- [DK Tree Roll Clip](https://www.youtube.com/watch?v=vHFUMwe5CSI&t=2h37m32s)
 
 ### Isles
 - [Diddy Helm Early](https://www.youtube.com/watch?v=r0XJKtf_4O4)
 - [Tiny Helm Early](https://www.youtube.com/watch?v=XbR_FXuZ1FU&t=5792s)
 
-
-
+Got up to `randomizer/Lists/CustomLocations.py`
 
 # Ledge Clips
 
