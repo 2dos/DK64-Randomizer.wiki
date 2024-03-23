@@ -24,7 +24,11 @@ Memes
 
 # Phase Swimming
 
-Memes
+Phase swimming is a trick that allows you to go through roughly 25% of walls whilst the player is underwater by utilizing first person. Since pseudo-diving is never in logic, phase swimming logically requires the player to have dive.
+
+**Tutorial by Ballaam**
+
+<ytvideo yt-id="yK0q0EV_pjg&t=690s">[![Video Tutorial - Phaseswimming](https://img.youtube.com/vi/yK0q0EV_pjg/0.jpg)](https://www.youtube.com/watch?v=yK0q0EV_pjg&t=690s)</ytvideo>
 
 # Phase Walking
 
