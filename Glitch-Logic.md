@@ -32,7 +32,7 @@ Memes
 
 Phase walking is a trick that allows you to go through roughly 25% of walls in the game by utilizing first person and it's essentially triple-frame perfect. The general idea is that if the player is encapsulated in a box-like room, one of the walls will allow you to phasewalk through. As such, it can be used almost anywhere in the game to get out of bounds and bypass requirements.
 
-## Tutorial
+**Tutorial by Zorulda**
 
 <ytvideo yt-id="fxHu9BIjThk">[![Video Tutorial - Phasewalking](https://img.youtube.com/vi/fxHu9BIjThk/0.jpg)](https://www.youtube.com/watch?v=fxHu9BIjThk)</ytvideo>
 
