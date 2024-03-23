@@ -12,7 +12,28 @@ Memes
 
 # General Clips
 
-Memes
+General Clips is an overarching term for many of the wall clips within DK64 that can't be neatly categorized into an overarching trick like [phase swimming](#phase-swimming) or [ledge clips](#ledge-clips). Rather than list out each trick individually and potentially cause decision fatigue from a UX perspective, we categorized all of them into 1 selectable setting.
+
+## Tricks covered under General Clips
+
+### Factory
+- [Ladder Push](https://www.youtube.com/watch?v=0Zg1P7mvxYQ)
+
+### Caves
+- [Chunky Ice Shield Clip](https://www.youtube.com/watch?v=vHFUMwe5CSI&t=15895s)
+
+### Castle
+- [Diddy Crypt Balloon Shot](https://www.youtube.com/watch?v=vHFUMwe5CSI&t=10940s)
+- [DK, Diddy and Chunky Crypt Torch Clips](https://www.twitch.tv/videos/154483186)
+- [Lanky Crypt Torch Clip](https://www.youtube.com/watch?v=Q6py4v9wyCc)
+- [Chunky Dungeon Balloon Shots](https://www.youtube.com/watch?v=vHFUMwe5CSI&t=2h41m0s)
+
+### Isles
+- [Diddy Helm Early](https://www.youtube.com/watch?v=r0XJKtf_4O4)
+- [Tiny Helm Early](https://www.youtube.com/watch?v=XbR_FXuZ1FU&t=5792s)
+
+
+
 
 # Ledge Clips
 
