@@ -28,7 +28,7 @@ Memes
 
 # Phase Walking
 
-<alert_warning> **WARNING**: Phasewalking takes a very big sledgehammer to logic, and as soon as you enable it, logic expects you to use phasewalking basically everywhere in the game. It is advised that you don't enable this until you are very comfortable with phasewalking and are happy to perform it several times in a run.</alert_warning>
+<alert_warning>**WARNING**: Phasewalking takes a very big sledgehammer to logic, and as soon as you enable it, logic expects you to use phasewalking basically everywhere in the game. It is advised that you don't enable this until you are very comfortable with phasewalking and are happy to perform it several times in a run.</alert_warning>
 
 Memes
 
