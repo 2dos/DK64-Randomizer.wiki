@@ -144,27 +144,29 @@ The following article is a list of all major item/check locations in the vanilla
 - Inside the upper cave, near Candy's Music Shop
 
 # Melon Crates
+Album: [Link](https://imgur.com/a/miKqmsJ)
+
 ## Jungle Japes
-- Behind the Mountain near Snide's HQ
-- Behind the Rambi Door near the stormy area
+- [Behind the Mountain near Snide's HQ](https://i.imgur.com/M8titP7.png)
+- [Behind the Rambi Door near the stormy area](https://i.imgur.com/k148h7u.png)
 
 ## Angry Aztec
-- Inside the Llama Temple in between the two warp pads
-- Near the rising Gong Tower
-- **On top** of Llama Temple, only accessible with a rocketbarrel
+- [Inside the Llama Temple in between the two warp pads](https://i.imgur.com/Co7vf3E.png)
+- [Near the rising Gong Tower](https://i.imgur.com/LNHYfR7.png)
+- [**On top** of Llama Temple, only accessible with a rocketbarrel](https://i.imgur.com/mjTYNQW.png)
 
 ## Frantic Factory
-- Near Candy's and Cranky's shops
-- Near Funky's Armory
+- [Near Candy's and Cranky's shops](https://i.imgur.com/OHIiRR2.png)
+- [Near Funky's Armory](https://i.imgur.com/0UF1wcH.png)
 
 ## Gloomy Galleon
-- Near the cactus-like structure near Funky's Armory
+- [Near the cactus-like structure near Funky's Armory](https://i.imgur.com/2kxQ3Io.png)
 
 ## Fungi Forest
-- Near the Dark Attic in the Mill area
-- Near the Rocketbarrel in the Owl Tree area
-- To the side of the Thornvine Barn
-- **Inside** Thornvine Barn
+- [Near the Dark Attic in the Mill area](https://i.imgur.com/4fxcGcc.png)
+- [Near the Rocketbarrel in the Owl Tree area](https://i.imgur.com/UoMobgd.png)
+- [To the side of the Thornvine Barn](https://i.imgur.com/YzCDoVC.png)
+- [**Inside** Thornvine Barn](https://i.imgur.com/cpPxESi.png)
 
 ## Creepy Castle
-- Behind entrance to Mausoleum
+- [Behind entrance to Mausoleum](https://i.imgur.com/hceMjk8.png)
