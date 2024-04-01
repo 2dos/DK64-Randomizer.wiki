@@ -1,3 +1,5 @@
+This page also covers general rules regarding seasonal presets
+
 # General Rules
 
 * Timer starts immediately upon pressing "A" on the screen where it displays your file's items.
