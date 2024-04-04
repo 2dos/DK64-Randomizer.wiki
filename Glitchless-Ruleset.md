@@ -1,4 +1,4 @@
-This ruleset is taken from the official glitchless speedrun ruleset for the vanilla DK64 speedrun. All rules here also apply to glitchless randomizer settings, with some minor changes which are listed in bold. If any clarifications are needed, post in the #races channel in the DK64 Randomizer Discord server.
+This ruleset is based off the official glitchless speedrun ruleset for the vanilla DK64 speedrun. All rules here also apply to glitchless randomizer settings, with some minor changes which are listed in bold. If any clarifications are needed, post in the #races channel in the DK64 Randomizer Discord server.
 
 # Allowed
 
@@ -12,16 +12,14 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Resetting the console
 * Pause exiting a level
 * Orange/Move Dives (exception: gun dives, diving without having the diving move)
-* ~~GB Dance Skips~~ (**GB dance cutscenes have been removed from Season 2 settings.**)
 * Jumping out of bonus/training/helm barrels after completing them
 * Bridge Grab in Diddy's Mountain in Japes
 * Chimpy Charging the "KONG" switches in Tiny's area in Aztec before raising the platforms
-* ~~Freeing Kongs via King Kut Out~~ (**This was patched in Randomizer and is no longer possible.**)
 * Freezing DK's ice maze in Crystal Caves via damage or instrument (still not allowed to clip through the maze walls)
 * Putting the gun in the light in Diddy's phase in K Rool, or peanut ammo clipping through the light, to shoot the switch from the opposite side (very easy to accidentally do)
 * Mechanical Fish Desync (which allows you to shoot targets through the fan blades)
-* Taking fairy pictures of the Aztec fairy in Tiny's 5 door temple or the Castle fairy in the museum in the Mini Monkey walkways
-* ~~Filling up the top 5 scores in the DK Arcade beforehand so you don't high score mid-run~~ (**Not an issue in Season 2 settings.**)
+* Filling up the top 5 scores in the DK Arcade beforehand so you don't high score mid-run
+* Taking pictures of fairies through a window, or in a mini monkey walkway (in the context of 5-Door Temple Fairy)
 
 # Banned
 
@@ -53,8 +51,9 @@ This ruleset is taken from the official glitchless speedrun ruleset for the vani
 * Gun Dive
 * ~~Klaptrap Kontrol Glitch (Kong control in mini games where you otherwise cant control or have limited control of your kong. Restart the mini game if this happens.)~~ (**This was patched in Randomizer and is no longer possible.**)
 * Collecting a GB spawned from a race without completing the race
-* ~~Entering the Mini Monkey pipe in Hideout Helm as a regular-sized kong~~ (**This section is skipped in Season 2 settings.**)
-* Taking fairy pictures through an object/wall/door/etc (VC/emulator only)
+* Entering the Mini Monkey pipe in Hideout Helm as a regular-sized kong
+* Taking fairy pictures through an object/wall/door/etc
+    * We do know that fairies have a wonderful tendency to fly behind a wall at a moment's notice. As long as you are in a position where you're intending to capture it legally, and you accidentally capture it from behind a wall, it's acceptable.
 * Using transform barrels without their moves by entering them as they spawn. Example: [Link](https://www.youtube.com/watch?v=db2F5Aoxmao)
 
 **Caveat to banned glitches: We know DK64 is incredibly buggy. Accidental glitches that save no or very minimal time will not invalidate a run.**
