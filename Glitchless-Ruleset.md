@@ -19,7 +19,7 @@ This ruleset is based off the official glitchless speedrun ruleset for the vanil
 * Putting the gun in the light in Diddy's phase in K Rool, or peanut ammo clipping through the light, to shoot the switch from the opposite side (very easy to accidentally do)
 * Mechanical Fish Desync (which allows you to shoot targets through the fan blades)
 * Filling up the top 5 scores in the DK Arcade beforehand so you don't high score mid-run
-* Taking pictures of fairies through a window, or in a mini monkey walkway (in the context of 5-Door Temple Fairy)
+* Taking pictures of fairies through a window (eg. Museum Fairy), or in a mini monkey walkway (eg. 5-Door Temple Fairy)
 
 # Banned
 
