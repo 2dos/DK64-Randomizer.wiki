@@ -33,7 +33,12 @@ A tracker based off of Gossip Stone Tracker that allows for keeping track of all
 
 A tracker in the style of Kingdom Hearts II Randomizer trackers, but for Donkey Kong 64 Randomizer. It has support for alternate hint systems, such as Points and Vials that other trackers are not tailored to.
 
-**3.0 Dev only**
+## Lanky Tracker
+<flex><fa-icon class="fa-solid fa-code">Developers:</fa-icon>&nbsp;&nbsp;Wolfman2000
+<fa-icon class="fa-solid fa-link">| Visit:</fa-icon>&nbsp;&nbsp;[Link](https://wolfman2000.github.io/)
+</flex>
+
+Web-based tracker enabling you to track obtained items, region hints and checked locations.
 
 # Excel Based Trackers
 
@@ -58,3 +63,11 @@ Trackers used for the KEVIN Preset
 **Track-o-Matic**: [Made by OnlySpaghettiCode](https://github.com/Brian0255/Track-O-Matic/releases/latest)
 
 **GST**: [Made by JXJacob](https://github.com/jxjacob/GSTHD/releases/latest)
+
+# Other Misc Tools
+## Cave Logic
+<flex><fa-icon class="fa-solid fa-code">Developers:</fa-icon>&nbsp;&nbsp;sebulous
+<fa-icon class="fa-solid fa-link">| Visit:</fa-icon>&nbsp;&nbsp;[Link](https://cavelogic.app/play/)
+</flex>
+
+Web-based spoiler log and logic explorer, enabling a more visualized way to figure out the logical decisions to make within a seed post-playthrough.
