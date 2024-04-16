@@ -25,7 +25,12 @@ The 64drive has not been tested, but likely works.
 
 ## Wii U VC
 
-The DK64 randomizer works via inject on Wii U VC. Instructions on how to set up a Wii U VC inject can be found [on Ballaam's DK64 Practice ROM website](https://dk64practicerom.com/install?guide=wii_inject).
+The DK64 randomizer works via inject on Wii U VC. To do so, follow these instructions:
+- Set up Aroma by following [this](https://wiiu.hacks.guide/#/aroma/getting-started) guide
+- Once Aroma is set up, use the homebrew app installer to install NUSspli Lite
+- Go find the sigpatches module and add it to Aroma
+- Follow steps 2-8 here: [Link](https://dk64practicerom.com/install?guide=wii_inject)
+- Put the SD card in the Wii U and install the randomizer rom via NUSspli Lite
 
 **Please ensure your Wii U is up to date with it's OS.** OS Versions which are too old can cause issues with DK64 Hack emulation. See the below table:
 
