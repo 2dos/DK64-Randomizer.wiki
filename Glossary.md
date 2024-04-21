@@ -12,14 +12,16 @@ This guide goes through the definition of a few terms that pertain to DK64 Rando
 | **Beanlievers** | Viewers or participants who think a seed is going to require the bean to be obtained to beat the seed. |
 | **Blitz Tournament** | A periodic community event where an entire tournament is run within one week. It usually begins with a single qualifier and runs the top finishers from that seed through a single-elimination bracket. |
 | **Boulder Tech** | Some sort of boulder manipulation to go "Out of Logic" in some way. Most commonly achieved by utilizing the boulder as an elevated platform to reach something higher up. |
-| **Casino** | An item that is required to beat the seed that is not hinted in any capacity through the various hint methods |
+| **Casino** | An item that is required to beat the seed that is not hinted in any capacity through the various hint methods. |
+| **Check of Legends** | The item that spawns on the top floor of the Giant Mushroom, which requires each kong's gun switch to be activated in order to spawn the cannons. |
+| **Lobby Check of Legends** | Isles Battle Arena 2, which is the crown pad in the Fungi Forest lobby, which requires all 5 guns and Gorilla Gone. |
 | **Know Mode** | The restream, through knowledge gained by watching the two players featured on the restream, knows the location of every unique item required to beat the seed. |
-| **GB** | Abbreviation of "Golden Banana. |
+| **GB** | Abbreviation of "Golden Banana". |
 | **Go Mode** | A player has all unique items required to beat a seed, and only needs to go through Helm, K. Rool and perhaps collect some golden bananas to beat the seed. |
 | **Jet seed** | A very quick seed, often having very few moves on the *Way of the Hoard*. |
 | **NSAK** | Abbreviation of "No Style, All Keys", which is a preset which contains a lot of location randomizers, and is based around obtaining all 8 keys to beat the seed. |
 | **Out of Logic** | Performing a check to obtain it's item without obtaining the moves that are required to obtain it according to the logic system for the randomizer. For example, the Kasplat in Japes underground requires Pineapple and Vines to cross the gap, however, those two moves can be bypassed by using Ponytail Twirl to cross the gap instead. |
 | **TA** | Abbreviation of *Tag Anywhere*. |
 | **Tag Anywhere** | The ability to change the kong by pressing D-Pad left or right. |
-| **WotH** | Abbreviation of *Way of the Hoard* |
+| **WotH** | Abbreviation of *Way of the Hoard*. |
 | **Way of the Hoard** | Required to beat the seed. |
