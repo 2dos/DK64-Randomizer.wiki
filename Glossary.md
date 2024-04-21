@@ -9,6 +9,7 @@ This guide goes through the definition of a few terms that pertain to DK64 Rando
 | **Altatweet 3** | Thinking you are in go mode, but missing Key 7, which is required for Helm Entry. [Link](https://twitter.com/altabiscuit/status/1751743011355025588) |
 | **Altatweet 4** | A gun being *Way of the Hoard*, solely for completing a minigame where the gun requirement can be bypassed by usage of *Tag Anywhere*. [Link](https://twitter.com/altabiscuit/status/1762592008864940134) |
 | **Altatweet 5** | Forgetting to tag the far blue bananaport in Frantic Factory. [Link](https://twitter.com/altabiscuit/status/1770288329751162896) |
+| **Blitz Tournamet** | A periodic community event where an entire tournament is run within one week. It usually begins with a single qualifier and runs the top finishers from that seed through a single-elimination bracket. |
 | **Casino** | An item that is required to beat the seed that is not hinted in any capacity through the various hint methods |
 | **Know Mode** | The restream, through knowledge gained by watching the two players featured on the restream, knows the location of every unique item required to beat the seed. |
 | **Go Mode** | A player has all unique items required to beat a seed, and only needs to go through Helm, K. Rool and perhaps collect some golden bananas to beat the seed. |
