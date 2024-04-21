@@ -9,10 +9,12 @@ This guide goes through the definition of a few terms that pertain to DK64 Rando
 | **Altatweet 3** | Thinking you are in go mode, but missing Key 7, which is required for Helm Entry. [Link](https://twitter.com/altabiscuit/status/1751743011355025588) |
 | **Altatweet 4** | A gun being *Way of the Hoard*, solely for completing a minigame where the gun requirement can be bypassed by usage of *Tag Anywhere*. [Link](https://twitter.com/altabiscuit/status/1762592008864940134) |
 | **Altatweet 5** | Forgetting to tag the far blue bananaport in Frantic Factory. [Link](https://twitter.com/altabiscuit/status/1770288329751162896) |
+| **Beanlievers** | Viewers or participants who think a seed is going to require the bean to be obtained to beat the seed. |
 | **Blitz Tournament** | A periodic community event where an entire tournament is run within one week. It usually begins with a single qualifier and runs the top finishers from that seed through a single-elimination bracket. |
 | **Boulder Tech** | Some sort of boulder manipulation to go "Out of Logic" in some way. Most commonly achieved by utilizing the boulder as an elevated platform to reach something higher up. |
 | **Casino** | An item that is required to beat the seed that is not hinted in any capacity through the various hint methods |
 | **Know Mode** | The restream, through knowledge gained by watching the two players featured on the restream, knows the location of every unique item required to beat the seed. |
+| **GB** | Abbreviation of "Golden Banana. |
 | **Go Mode** | A player has all unique items required to beat a seed, and only needs to go through Helm, K. Rool and perhaps collect some golden bananas to beat the seed. |
 | **Jet seed** | A very quick seed, often having very few moves on the *Way of the Hoard*. |
 | **NSAK** | Abbreviation of "No Style, All Keys", which is a preset which contains a lot of location randomizers, and is based around obtaining all 8 keys to beat the seed. |
