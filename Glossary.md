@@ -14,8 +14,8 @@ This guide goes through the definition of a few terms that pertain to DK64 Rando
 | **Boulder Tech** | Some sort of boulder manipulation to go "Out of Logic" in some way. Most commonly achieved by utilizing the boulder as an elevated platform to reach something higher up. |
 | **Casino** | An item that is required to beat the seed that is not hinted in any capacity through the various hint methods. |
 | **Check of Legends** | The item that spawns on the top floor of the Giant Mushroom, which requires each kong's gun switch to be activated in order to spawn the cannons. |
-| **Lobby Check of Legends** | Isles Battle Arena 2, which is the crown pad in the Fungi Forest lobby, which requires all 5 guns and Gorilla Gone. |
 | **Know Mode** | The restream, through knowledge gained by watching the two players featured on the restream, knows the location of every unique item required to beat the seed. |
+| **Lobby Check of Legends** | Isles Battle Arena 2, which is the crown pad in the Fungi Forest lobby, which requires all 5 guns and Gorilla Gone. |
 | **GB** | Abbreviation of "Golden Banana". |
 | **Go Mode** | A player has all unique items required to beat a seed, and only needs to go through Helm, K. Rool and perhaps collect some golden bananas to beat the seed. |
 | **Jet seed** | A very quick seed, often having very few moves on the *Way of the Hoard*. |
