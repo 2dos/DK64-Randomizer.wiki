@@ -10,6 +10,7 @@ This guide goes through the definition of a few terms that pertain to DK64 Rando
 - **Know Mode**: The restream, through knowledge gained by watching the two players featured on the restream, knows the location of every unique item required to beat the seed.
 - **Go Mode**: A player has all unique items required to beat a seed, and only needs to go through Helm, K. Rool and perhaps collect some golden bananas to beat the seed.
 - **Jet seed**: A very quick seed, often having very few moves on the *Way of the Hoard*.
+- **NSAK**: Abbreviation of "No Style, All Keys", which is a preset which contains a lot of location randomizers, and is based around obtaining all 8 keys to beat the seed.
 - **Out of Logic**: Performing a check to obtain it's item without obtaining the moves that are required to obtain it according to the logic system for the randomizer. For example, the Kasplat in Japes underground requires Pineapple and Vines to cross the gap, however, those two moves can be bypassed by using Ponytail Twirl to cross the gap instead.
 - **TA**: Abbreviation of *Tag Anywhere*.
 - **Tag Anywhere**: The ability to change the kong by pressing D-Pad left or right.
