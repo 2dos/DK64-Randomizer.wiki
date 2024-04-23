@@ -9,7 +9,7 @@ This guide goes through the definition of a few terms that pertain to DK64 Rando
 | **Blitz Tournament** | A periodic community event where an entire tournament is run within one week. It usually begins with a single qualifier and runs the top finishers from that seed through a single-elimination bracket. |
 | **Boulder Tech** | Some sort of boulder manipulation to go "Out of Logic" in some way. Most commonly achieved by utilizing the boulder as an elevated platform to reach something higher up. |
 | **Casino** | An item that is required to beat the seed that is not hinted in any capacity through the various hint methods. |
-| **Cave Game** | An informal term used to describe Donkey Kong 64, referring to the game's many glitches, quirky mechanics and ease of ability to accidentally clip through a wall |
+| **Cave Game** | An informal term used to describe Donkey Kong 64, referring to the game's many glitches, quirky mechanics and ease of ability to accidentally clip through a wall. |
 | **Check of Legends** | The item that spawns on the top floor of the Giant Mushroom, which requires each kong's gun switch to be activated in order to spawn the cannons. |
 | **KEVIN** | Abbreviation of "Keiper's Extraordinary Very Interesting Nice (Settings)", which is a preset which uses spoiler hints to denote how many items are in certain levels through special trackers. Also used as the name for Diddy's Kasplat in Galleon near the Lighthouse. |
 | **Know Mode** | The restream, through knowledge gained by watching the two players featured on the restream, knows the location of every unique item required to beat the seed. |
