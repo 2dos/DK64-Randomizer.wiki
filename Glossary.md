@@ -3,12 +3,7 @@ This guide goes through the definition of a few terms that pertain to DK64 Rando
 # Definitions
 | Term | Definition |
 | ---- | ---------- |
-| **Altatweet** | Various tweets composed by DK64 Randomizer player Altabiscuit describing various comical scenarios a player might come across. |
-| **Altatweet 1** | Unhinted Medal is *Way of the Hoard*. [Link](https://twitter.com/altabiscuit/status/1721567990481584139) |
-| **Altatweet 2** | Super Duper Simian Slam is *Way of the Hoard*. [Link](https://twitter.com/altabiscuit/status/1744217725327610167) |
-| **Altatweet 3** | Thinking you are in go mode, but missing Key 7, which is required for Helm Entry. [Link](https://twitter.com/altabiscuit/status/1751743011355025588) |
-| **Altatweet 4** | A gun being *Way of the Hoard*, solely for completing a minigame where the gun requirement can be bypassed by usage of *Tag Anywhere*. [Link](https://twitter.com/altabiscuit/status/1762592008864940134) |
-| **Altatweet 5** | Forgetting to tag the far blue bananaport in Frantic Factory. [Link](https://twitter.com/altabiscuit/status/1770288329751162896) |
+| **Altatweet** | Various tweets composed by DK64 Randomizer player Altabiscuit describing various comical scenarios a player might come across. Altatweets are as follows<br>1. Unhinted Medal is *Way of the Hoard*. [Link](https://twitter.com/altabiscuit/status/1721567990481584139)<br>2. Super Duper Simian Slam is *Way of the Hoard*. [Link](https://twitter.com/altabiscuit/status/1744217725327610167)<br>3. Thinking you are in go mode, but missing Key 7, which is required for Helm Entry. [Link](https://twitter.com/altabiscuit/status/1751743011355025588)<br>4. A gun being *Way of the Hoard*, solely for completing a minigame where the gun requirement can be bypassed by usage of *Tag Anywhere*. [Link](https://twitter.com/altabiscuit/status/1762592008864940134)<br>5. Forgetting to tag the far blue bananaport in Frantic Factory. [Link](https://twitter.com/altabiscuit/status/1770288329751162896) |
 | **Beanlievers** | Viewers or participants who think a seed is going to require the bean to be obtained to beat the seed. |
 | **Blitz Tournament** | A periodic community event where an entire tournament is run within one week. It usually begins with a single qualifier and runs the top finishers from that seed through a single-elimination bracket. |
 | **Boulder Tech** | Some sort of boulder manipulation to go "Out of Logic" in some way. Most commonly achieved by utilizing the boulder as an elevated platform to reach something higher up. |
