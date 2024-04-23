@@ -21,5 +21,6 @@ This guide goes through the definition of a few terms that pertain to DK64 Rando
 | **Out of Logic** | Performing a check to obtain it's item without obtaining the moves that are required to obtain it according to the logic system for the randomizer. For example, the Kasplat in Japes underground requires Pineapple and Vines to cross the gap, however, those two moves can be bypassed by using Ponytail Twirl to cross the gap instead. |
 | **TA** | Abbreviation of *Tag Anywhere*. |
 | **Tag Anywhere** | The ability to change the kong by pressing D-Pad left or right. |
+| **Vin Diesel%** | When you have obtained all 5 members of the Kong Family. Because "Family is everything". |
 | **WotH** | Abbreviation of *Way of the Hoard*. |
 | **Way of the Hoard** | Required to beat the seed. |
