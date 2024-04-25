@@ -21,6 +21,8 @@ Season 2 abides by the Glitchless Ruleset, which can be found [here](./Glitchles
 
 **This page serves as general rules for many presets. Ignore the settings below if you are not doing the Season 2 Preset**
 
+---
+
 Anything not listed is turned off/left vanilla by default. For the entire detailed list of settings, apply the **Season 2 Race Settings** on the DK64 Randomizer website or import the following settings string:
 
 ```
