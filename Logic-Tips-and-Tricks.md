@@ -1,4 +1,4 @@
-This page is intended to clarify some knowledge about how the fill places items and notable logic useful for many playthroughs. Tips are provided in no particular order, but are grouped by level. Information relevant (but not necessarily exclusive) to Season 2 will is tagged.  
+This page is intended to clarify some knowledge about how the fill places items and notable logic useful for many playthroughs. Tips are provided in no particular order, but are grouped by level. Information relevant (but not necessarily exclusive) to Season 3 will is tagged.  
 
 # Terminology
 Some terminology is commonly used in randomizer discussion. Some definitions and examples should help clarify intent in the language used in the tips and tricks below.
@@ -48,7 +48,7 @@ This can include level 4's lobby in some circumstances.
   - Hunky Chunky is always placed in or before the level that Dogadon 2 appears.
   - Twirl is always placed in or before the level that Mad Jack appears (in non-hard bosses).
   - Barrels is always placed in or before the level of the first barrels-required boss.
-  - If the Aztec T&S is suspiciously cheap, it is likely that Guitar is placed after Aztec and locking the majority of CBs. This one is a little trickier to read as it's not a guarantee unless it's blatant.
+  - If the Guitar door is closed and the Aztec T&S is suspiciously cheap, it is likely that Guitar is placed after Aztec and locking the majority of CBs. This one is a little trickier to read as it's not a guarantee unless it's blatant.
 
 # DK Isles
 - **(S3)** Diddy's Peanut Cage above the waterfall logically requires the Rocketbarrel barrel to be spawned and used. This makes the location logically require significantly more things than you might expect at first glance. At a minimum, Barrels, Trombone, Rocketbarrel, and Peanut are all required.
