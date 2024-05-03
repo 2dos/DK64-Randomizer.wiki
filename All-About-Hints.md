@@ -230,4 +230,4 @@ As an example, here's a progressive hint cap of 50 (the Season 3 value):
 - Hints 33 & 34: 45 GBs
 - Hint 35: 50 GBs
 
-For other hint caps, use the [Calculator](https://theballaam96.github.io/progressive_hint_calculator)
+For other hint caps, use the [calculator](https://theballaam96.github.io/progressive_hint_calculator).
