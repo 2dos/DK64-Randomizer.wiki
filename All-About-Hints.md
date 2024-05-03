@@ -160,7 +160,7 @@ Breaking deviations can include (but are not limited to):
 If you're not sure, the "Standard" settings are more likely to give your custom settings a suitable (or better) experience.
 
 # Item Hinting
-This is an entirely separate hint system designed to be a streamlined experience. It is intended to be more approachable than learning paths while still maintaining complexity and depth in analysis. It is entirely separate from the Standard hint system. Of the above hint types, only Helm Door, K. Rool Order, and Helm Order hints will carry over.
+This is an entirely separate hint system designed to be a streamlined experience. It is intended to be more approachable than learning paths while still maintaining complexity and depth in analysis. It is entirely separate from the Standard hint system. Of the above hint types, only Helm Door and K. Rool Order hints will carry over.
 
 ## Hint Structure
 The hints have a 50/50 chance to be either:
@@ -187,7 +187,6 @@ The hints have a 50/50 chance to be either:
   - e.g. A Rocketbarrel hint will not be on the Rocketbarrel-locked door in Caves lobby unless it is not Way of the Hoard.
   - e.g. A Key 2 hint will not be in lobby 3 or lobby 4.
 - There are a few hints that will be placed before item hinting hints:
-  - A Helm Order hint will be placed if Helm is random and required.
   - A K. Rool Order hint will be placed if K. Rool is random and required.
   - A hint will be placed for each random Helm door.
 
