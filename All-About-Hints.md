@@ -214,3 +214,18 @@ If the location is not tied to a kong, it will instead state the type of locatio
 Note that K. Rool progress is saved. You can progress up to this phase, get the hint, get a slam, and return straight to Chunky phase.
 ## All
 - Helm Instruments: Touching an instrument pad in Helm while not in possession of that instrument will give you a hint to its location.
+
+# Progressive Hints
+The delivery mechanism for your hints is one of two ways. The default is to have the Wrinkly doors each give a hint, but Progressive Hints puts all your hints on the pause menu. Progressive Hints unlock as you collect GBs in bundles of up to 4. You can specify the cost of the 35th hint and the rest will be distributed accordingly. The formula tends to weight towards giving more hints early to better match the hint door experience.
+
+As an example, here's a progressive hint cap of 50 (the Season 3 value):
+- Hints 1-4: 1 GB
+- Hints 5-8: 1 GB
+- Hints 9-12: 4 GBs
+- Hints 13-16: 8 GBs
+- Hints 17-20: 13 GBs
+- Hints 21-24: 20 GBs
+- Hints 25-28: 28 GBs
+- Hints 29-32: 36 GBs
+- Hints 33 & 34: 45 GBs
+- Hint 35: 50 GBs
