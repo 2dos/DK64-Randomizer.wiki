@@ -50,7 +50,7 @@ For path generation it is assumed that:
 *Note for Loading Zone Randomizer: This assumption does not apply in LZR! This is for similar reasons as the previous, as gaining access to a single random entrance is less impactful.*
 - You can get past the quicksand at the start of Aztec. Vines or Tiny + Twirl is always available before Aztec, but we don't want that to overload or misdirect paths for anything in Aztec. *However*, Vines often ends up on the path to things in the back of Aztec because you may need Vines (or Rocketbarrel) to get to the Guitar pad that opens it up.  
 *Note for Loading Zone Randomizer: This assumption does not apply in LZR! Much of the time you have access to Aztec via exiting the 5-Door Temple, and when you don't it is notable.*
-- You have access to upper Isles. Again, another Vines constraint to possibly save some headaches. This is far more niche and not relevant to S2 because with activated Isles warps you immediately have access to upper Isles.  
+- You have access to upper Isles. Again, another Vines constraint to possibly save some headaches. This is far more niche and not relevant to Season 3 because with activated Isles warps you immediately have access to upper Isles.  
 *Note for Loading Zone Randomizer: This assumption does not apply in LZR! This is because it is again loading-zone-based in settings where these specific loading zones likely matter significantly less.*
 ### Hint Regions
 One half of your path hint is comprised of a region of DK64. These regions are arbitrarily created by us and utilize natural divisions in levels to help intuit reasonably-sized chunks of the game. **All locations are in exactly one region.**  
