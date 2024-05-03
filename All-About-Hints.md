@@ -3,9 +3,22 @@ This page is designed to explain the ins and outs of the hint system in DK64 Ran
 # A quick note on hint systems
 - The "Standard" hint system is recommended for most settings. This system is flexible and accounts for all kinds of win conditions, seed length, predicted fill difficulty, and many other settings.  
 - The "Cryptic" setting is identical to "Standard" with some light riddling in names.
-- The "Fixed" setting is optimized for Season 2 racing. See Season 2 Hints below for details.
+- The "Fixed" setting is largely no longer used, as it was optimized for Season 2 racing. See Season 2 Hints below for details.
 - The "Item Hinting" setting is a separately designed hint system ideal for beginners.
 - The "Advanced Item Hinting" setting is a twist on Item Hinting intended to increase the complexity of that hint system.
+
+# Guaranteed Hints
+The following hints are in every seed, and are generally extremely helpful.
+
+## Helm Order Hint
+Entering Snide's with a Kong without any blueprints will have Snide inform you the Kongs required (in order) to shut off the Blast-O-Matic. *This was previously on a hint door and is now found exclusively at Snide's!*
+
+## Jetpac Hint
+Cranky will inform you if the item on the Jetpac game is foolish or not. For more detail on what "foolish" entails, see the Foolish Hints section below.
+- "A foolish game" will mean it is a foolish item
+- "Something you might need on your quest" is a non-foolish item. Note that this is not necessarily a required item, merely not foolish.
+
+Upon obtaining enough medals to play the game, Cranky will be more specific about the type of item on the minigame instead.
 
 # Standard Hints
 The following hints are hint types that will show up in the Standard, Cryptic, and Fixed settings.
@@ -42,40 +55,19 @@ For path generation it is assumed that:
 ### Hint Regions
 One half of your path hint is comprised of a region of DK64. These regions are arbitrarily created by us and utilize natural divisions in levels to help intuit reasonably-sized chunks of the game. **All locations are in exactly one region.**  
 The full list of regions is here: [Link](https://docs.google.com/spreadsheets/d/1V8E9CzuS0SfXl9vVpm4oMn2ddJVNrwXDOKlIL109tOE/edit#gid=0)  
-A full list of location-region pairs for all S2 locations is here: [Link](https://docs.google.com/spreadsheets/d/1V8E9CzuS0SfXl9vVpm4oMn2ddJVNrwXDOKlIL109tOE/edit#gid=510482791)  
+A full list of location-region pairs for most major locations is here: [Link](https://docs.google.com/spreadsheets/d/1V8E9CzuS0SfXl9vVpm4oMn2ddJVNrwXDOKlIL109tOE/edit#gid=510482791)  
 If the location that is being hinted is a starting move, it will directy hint the move itself instead of the location. e.g. `"Your training with Rocketbarrel Boost in on the path to..."`
 ### Path Endpoints
 In Standard settings, the number of path hints you get is based on the length of the paths to each of your goals. For each path's length, it adds a corresponding number of path hints to the total number of path hints you will receive. The endpoints are as follows:
-- Keys can be an endpoint to hinted paths. e.g. `"path to Key 4."`  
-The number of hints each Key adds depends on the length of the path. Longer paths get more hints. In Standard settings the number of hints correlates to path length as follows:  
-  - Length 1-2: +1 path hint
-  - Length 3-5: +2 path hints
-  - Length 6-9: +3 path hints
-  - Length 10-13: +4 path hints
-  - Length 14+: +5 path hints  
+- Keys can be an endpoint to hinted paths. e.g. `"path to Key 4."`
 
-  *The path length to Key 8 does not include Monkeyport, Gorilla Gone, or Vines if you start with them and Key 8 is guaranteed to be in Helm.*
-- K. Rool phases can be an endpoint if your win condition is to defeat K. Rool. e.g. `"path to K. Rool. vs Diddy"`  
-  - The Donkey phase requires nothing and will never be hinted (except for extreme circumstances)
-  - The Diddy phase requires Peanut and Rocketbarrel
-  - The Lanky phase requires Trombone and Barrels
-  - The Tiny phase requires Feather and Mini Monkey
-  - The Chunky phase requires one Slam upgrade, Primate Punch, Hunky Chunky, and Gorilla Gone  
-
-  Similarly to Key paths, the number of path hints added is based on the number of items on the path to collectively defeating K. Rool.
-*Starting moves that are used for K. Rool phases do not count towards this path length!*  
-  - Length 0: No Hints (you started with all the moves you need)
-  - Length 1-2: +1 path hint
-  - Length 3-4: +2 path hints
-  - Length 5-7: +3 path hints
-  - Length 8-10: +4 path hints
-  - Length 11+: +5 path hints
-- The camera can be an endpoint if you don't start with it and your win condition is All Fairies or Kremling Kapture. This is to assist in your search for the Camera as needed. The number of hints is as follows:
-  - Length 0: No Hints (you started with it)
-  - Length 1-2: +1 path hint
-  - Length 3-6: +2 path hints
-  - Length 7-10: +3 path hints
-  - Length 11+: +4 path hints
+In the Standard hint system, the number of path hints you will be given is a percentage of the number of distinct locations eligible for path hints, rounded randomly.
+To build an example, here's a scenario:
+- You have two path endpoints in your seed, Key 1 and Key 2.
+- The path to Key 1 is 4 steps, and the path to Key 2 is 5 steps.
+- There is one move on both paths.
+- This leads to the number of eligible path hinted locations being 8 - 4 from one path, 5 from the other, minus the 1 shared between them for 8 distinct locations.
+- The number of path hints you will receive is then `8 * .59`, rounded randomly.
 ### Multipath
 Each hinted move is hinted to **every** path it is on.
 - Hints can point to key and win condition paths at the same time. e.g. `Something in the Lighthouse Area is on the path to Key 8 and K. Rool vs. Lanky`
@@ -98,15 +90,12 @@ While Way of the Hoard hints are *always* unique from each other, there can be s
 It is possible for these to both be referring to the same location, but you cannot be certain until you have full cleared the region. It could be that Key 5 is on Forest Donkey Mushroom Cannons while Gorilla Gone is in that bonus barrel.
 ### Duplication Aversion
 Both Path hints and Way of the Hoard hints are aimed at specific locations. These two categories of hints are generated independently of each other with one exception. There is a mechanism which attempts to reduce the number of times a location is hinted.  
-Each hint is looking at a specific location. If a location is randomly chosen to be hinted but is already hinted elsewhere, it will reroll that choice exactly once. If the reroll is an already hinted location, tough luck.
-
-## Helm Order Hints
-You may find these hints if your Helm requires fewer than 5 Kongs. You are *guaranteed* to find one somewhere in your seed if Helm is a known component of your seed.
-- The Item Hinting system will always have one if you need Helm.
+Each hint is looking at a specific location. If a location is randomly chosen to be hinted but is already hinted elsewhere, it will reroll that choice up to two times attempting to find an unhinted location. If the last reroll is an already hinted location, tough luck.
 
 ## K. Rool Order Hints
 You may find these hints if your goal is K. Rool and you have fewer than 5 phases. In addition to these hints you may find on doors, you can find the K. Rool fight order on the wall in K. Rool's throne room in Helm. Because of this, you are not guaranteed to find one of these hints if your seed is expected to route through Helm (required Key 8 in Helm). 
 - The Item Hinting System will always have one if you need Helm.
+- The existence of Multipath hints in a seed will prevent this hint from appearing, as you will get your phases hinted through those hints instead.
 
 ## Helm Door Hints
 You may find these hints if one or more of your Crown or Key Helm doors have a random requirement. For each door that is random, you will receive one hint telling you what the requirement is.
@@ -143,7 +132,9 @@ You may find these hints if you are in coupled or decoupled loading zone randomi
 - The remaining entrance hints will usually point to important locations, prioritizing useful connectors like Castle tunnels or Training Grounds.
 
 # Fixed Hints (Season 2)
-The "Fixed" option uses a fixed distribution of hint types and is optimized for the S2 racing preset. It is best used in conjunction with exactly the S2 racing preset.  
+*The Fixed hint system is no longer widely used, as it was designed for Season 2.*
+
+The "Fixed" option uses a fixed distribution of hint types and was optimized for the S2 racing preset. It is best used in conjunction with exactly the S2 racing preset.  
 The distribution is as follows:
 - Helm Order: 1
 - Kong Location: 3 (one for each locked kong)
@@ -156,7 +147,7 @@ These numbers were taken from the rough average of the "Standard" system's outpu
 A notable absence is a K. Rool order hint. You are expected to piece this together from path hints to K. Rool phases as well as the wall in Helm.  
 Remember that all Keys are guaranteed to be hinted at least once among your path hints.
 
-## When to use this Fixed setting
+### When to use this Fixed setting
 This option does not have anything specific enabling or disabling it, but you are ***VERY*** likely to encounter errors if the settings deviate significantly from the S2 preset.  
 Breaking deviations can include (but are not limited to):
 - Changing the win condition
@@ -220,7 +211,7 @@ If the location is not tied to a kong, it will instead state the type of locatio
 ## Some
 - Monkeyport: Touching the Monkeyport pad at the back of Krem Isle while holding enough GBs to enter the most expensive non-Helm B. Locker (usually level 7) will give you a hint to its location. If Switchsanity has randomized this pad, you will receive a hint for that item instead.
 - Gorilla Gone: Touching the Gorilla Gone pad in Helm Lobby while holding enough GBs to enter Helm will give you a hint to its location. If Switchsanity has randomized this pad, you will receive a hint for that item instead.
-- Slam: Entering the Chunky phase of K. Rool without a slam upgrade will have the announcer tell you what levels you can find both slam upgrades in. If they are in the same level, he tells you a single level.  
+- Slam: Entering the Chunky phase of K. Rool without the level of slam needed to beat the encounter will have the announcer tell you what levels you can find slam upgrades in. If two slams are in the same level, the level will only be listed once.  
 Note that K. Rool progress is saved. You can progress up to this phase, get the hint, get a slam, and return straight to Chunky phase.
 ## All
 - Helm Instruments: Touching an instrument pad in Helm while not in possession of that instrument will give you a hint to its location.
