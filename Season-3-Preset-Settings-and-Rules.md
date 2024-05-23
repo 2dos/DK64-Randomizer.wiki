@@ -54,7 +54,7 @@ bKEGiRqzxNXnerKEDRAejpFjAIbiDLWIQXr5/ANnj4YTRzu6leyszOKbOrYvhTgfVA4IhkQlS2Nc+Eae
 * Entrance randomizer: Level Order. Only the lobby entrance loading zones are shuffled. Hideout Helm is always level 8.
   * Switches inside each level will always match the level slot the levels gets randomized to: levels 1-4 will only require Simian Slam, 5-6 requires Super Simian Slam, 7 requires Super Duper Simian Slam
 * Miscellaneous randomized items: enemies (including the Kop from Stealthy Snoop), bonus barrel games (exceptions: no Minecart Mayhem, Beaver Bother Teetering Turtle Trouble, or hard variants of minigames), enemy speed, boss locations, puzzle solutions, K Rool phase order, Helm room order, kong required for boss fights, shop prices (1-9 coins with a 4.5 coin average cost (it's not linear)).
-* Various GBs with high requirements have been adjusted.
+* Various are more accessible than in the vanilla game:
   * Aztec 5 Door Temple switches are pre-spawned.
   * The stone door leading to the back of Aztec starts open.
   * Factory's Production Room is turned on automatically.
@@ -62,6 +62,7 @@ bKEGiRqzxNXnerKEDRAejpFjAIbiDLWIQXr5/ANnj4YTRzu6leyszOKbOrYvhTgfVA4IhkQlS2Nc+Eae
   * Factory's gate to Testing starts open.
   * Galleon's K Rool Ship in the lighthouse area is pre-spawned.
   * Galleon's Coconut gate to the lighthouse starts open.
+  * Galleon's water level starts raised.
   * Galleon's instrument pads and switches open the sunken ship doors permanently (instead of closing on a timer).
     * Multiple doors can be opened at the same time.
   * Caves' 5 Door igloo instrument pads are pre-spawned.
