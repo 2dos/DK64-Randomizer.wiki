@@ -37,7 +37,7 @@ bKEGiRqzxNXnerKEDRAejpFjAIbiDLWIQXr5/ANnj4YTRzu6leyszOKbOrYvhTgfVA4IhkQlS2Nc+Eae
     * Both Beetle Races (Aztec Tiny, Caves Lanky)
     * Forest and Caves Baboon Blast Courses
     * All 4 Critter Obstacle Courses (Aztec Diddy Vulture, Galleon DK Seal, Forest Lanky Rabbit, Forest Diddy Owl)
-    * Arcade Round 1 (note - this check has been moved to the Baboon Blast course. Arcade then starts at Round 2, which is not enabled as a randomized check)
+    * Arcade Round 1 (note - this check has been moved to the Baboon Blast course. Arcade then starts at Round 2)
     * Rareware Golden Banana (note - requires only 4 fairies instead of 20)
   * Blueprints
   * Keys
