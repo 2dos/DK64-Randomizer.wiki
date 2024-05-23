@@ -19,7 +19,7 @@ Season 3 abides by the Glitchless Ruleset, which can be found [here](./Glitchles
 
 # Settings
 
-**This page serves as general rules for many presets. Ignore the settings below if you are not doing the Season 2 Preset**
+**This page serves as general rules for many presets. Ignore the settings below if you are not doing the Season 3 Preset**
 
 ---
 
