@@ -15,7 +15,7 @@ This page also covers general rules regarding seasonal presets
 
 # Glitchless Ruleset
 
-Season 2 abides by the Glitchless Ruleset, which can be found [here](./Glitchless-Ruleset)
+Season 3 abides by the Glitchless Ruleset, which can be found [here](./Glitchless-Ruleset)
 
 # Settings
 
@@ -23,10 +23,10 @@ Season 2 abides by the Glitchless Ruleset, which can be found [here](./Glitchles
 
 ---
 
-Anything not listed is turned off/left vanilla by default. For the entire detailed list of settings, apply the **Season 2 Race Settings** on the DK64 Randomizer website or import the following settings string:
+Anything not listed is turned off/left vanilla by default. For the entire detailed list of settings, apply the **Season 3 Race Settings** on the DK64 Randomizer website or import the following settings string:
 
 ```
-bKEFiRorPN5ysnPCBogPQ+qBoRDIhKlsa58B+I0eu0uXxCnLE2nBACoMgt1PX4EkAyaBkF1kssFAXQAgwE6gIHA3YBhAI7gQJBXgChQM8gYLB3oDhgQoQ08e2QpHqKhnKlMubRbwM0NjlFuCFRFgMTEUDF61xyN2q/32RQPAZiqcuUOS2EJIIvoE5IMMGY2mMHFosi0rlgVigthoTiwVCkwEwYEYkHERh0AVQA
+bKEGiRqzxNXnerKEDRAejpFjAIbiDLWIQXr5/ANnj4YTRzu6leyszOKbOrYvhTgfVA4IhkQlS2Nc+EaePxGj12ly+IU5Ym04IUBR6QJE0Z4q+ApBbqevwJIBk0UJooZBdZLLBQF0AIMBOoCBwN2AYQCO4ECQV4AoUDPIGCwd6A4YEKENQHtkKRKitZyJTqZcklmi3gRwdItIuCn6KiLAImIoAr1rjkbtV/vsigcxYigDNZsyqMSRYAExgAExoADxwADx4ACyAACyIAByQAByYABygABqcuUOS4VOmEJIIvoE5IMMJUzG0xg4tC0rlgVocthoTiwVGAmDAjKY4p5FJkRqUAVQCXAwwpMJwhCAkKCw2lIisPEBEjLBMUFSQtFxgZJS4bHB0mLx8gISco
 ```
 
 * Item Randomizer enabled. The following items are shuffled amongst each other:
@@ -38,13 +38,14 @@ bKEFiRorPN5ysnPCBogPQ+qBoRDIhKlsa58B+I0eu0uXxCnLE2nBACoMgt1PX4EkAyaBkF1kssFAXQAg
     * Forest and Caves Baboon Blast Courses
     * All 4 Critter Obstacle Courses (Aztec Diddy Vulture, Galleon DK Seal, Forest Lanky Rabbit, Forest Diddy Owl)
     * Arcade Round 1 (note - this check has been moved to the Baboon Blast course. Arcade then starts at Round 2, which is not enabled as a randomized check)
-    * Rareware Golden Banana (note - requires only 5 fairies instead of 20)
-  * Battle Crowns
+    * Rareware Golden Banana (note - requires only 4 fairies instead of 20)
   * Blueprints
   * Keys
   * Banana Medals
   * Kongs
   * Rainbow Coins
+  * Fairies
+  * Company Coins (Jetpac & DK Arcade)
   * Miscellaneous Items
   * Junk Items
 * Move Randomizer: Cross Kong Purchases. Kongs can purchase other kong's moves.
@@ -52,12 +53,15 @@ bKEFiRorPN5ysnPCBogPQ+qBoRDIhKlsa58B+I0eu0uXxCnLE2nBACoMgt1PX4EkAyaBkF1kssFAXQAg
 * No shuffled custom locations.
 * Entrance randomizer: Level Order. Only the lobby entrance loading zones are shuffled. Hideout Helm is always level 8.
   * Switches inside each level will always match the level slot the levels gets randomized to: levels 1-4 will only require Simian Slam, 5-6 requires Super Simian Slam, 7 requires Super Duper Simian Slam
-* Miscellaneous randomized items: enemies (including the Kop from Stealthy Snoop), bonus barrel games (exceptions: no Minecart Mayhem, Beaver Bother or Teetering Turtle Trouble), enemy speed, boss locations, puzzle solutions, K Rool phase order, Helm room order, kong required for boss fights, shop prices (1-8 coins with a 4.5 coin average cost).
+* Miscellaneous randomized items: enemies (including the Kop from Stealthy Snoop), bonus barrel games (exceptions: no Minecart Mayhem, Beaver Bother Teetering Turtle Trouble, or hard variants of minigames), enemy speed, boss locations, puzzle solutions, K Rool phase order, Helm room order, kong required for boss fights, shop prices (1-8 coins with a 4.5 coin average cost).
 * Various GBs with high requirements have been adjusted.
   * Aztec 5 Door Temple switches are pre-spawned.
+  * The stone door leading to the back of Aztec starts open.
   * Factory's Production Room is turned on automatically.
     * DK's GB for turning on the production room is pre-spawned, but you will still need Coconut Gun to access the room containing it.
+  * Factory's gate to Testing starts open.
   * Galleon's K Rool Ship in the lighthouse area is pre-spawned.
+  * Galleon's Coconut gate to the lighthouse starts open.
   * Galleon's instrument pads and switches open the sunken ship doors permanently (instead of closing on a timer).
     * Multiple doors can be opened at the same time.
   * Caves' 5 Door igloo instrument pads are pre-spawned.
@@ -67,16 +71,15 @@ bKEFiRorPN5ysnPCBogPQ+qBoRDIhKlsa58B+I0eu0uXxCnLE2nBACoMgt1PX4EkAyaBkF1kssFAXQAg
 * Win Condition: Beat K. Rool.
 * Free Trade Agreement: Major Collectables. Blueprints, Keys, Crowns, Golden Bananas, potions and rainbow coins are able to be picked up by any Kong if they are able to.
 * Activate Bananaports: Isles only. Isles bananaport pads are pre-activated.
-* Crown enemies: Easy.
-* B Lockers: random amounts, capped at 60 GBs for the Hideout Helm B Locker.
+* B Lockers: random amounts, capped at 64 GBs for the Hideout Helm B Locker.
 * Troff N Scoff: random amounts, capped at 200.
 * Banana medal check requirement: 40 bananas.
 * Fairy Island (Rareware GB) check: 5 fairies.
 * K Rool phase length: 3 random.
-* Helm room length: 3 random.
-* Key settings: 8 keys required to unlock K Rool fight, always start with keys 1, 3 and 6. Key 8 is locked in Helm.
+* Helm room length: 2 random.
+* Key settings: 8 keys required to unlock K Rool fight, always start with keys 1 and 3. Key 8 is locked in Helm.
 * Starting kongs: 2 random.
 * Helm door requirements: both pre-opened with no requirement.
 * Miscellaneous changes: Reward dances turned off, fast game boot-up, no falling rocks in Caves, Rambi and Enguarde can grab items, various spots have less lag at the cost of visual effects, various cutscenes are removed, hint textboxes do not close automatically, wrinkly puzzles are removed, faster fairy camera pictures, the D-up button now displays total bananas and blueprint count, the D-down button now cycles between homing and regular ammo, homing ammo homes in on balloons, transformation barrels do not have a transform animation, audio queue when you have enough bananas for Troff n Scoff in a level, lower Aztec lobby bonus barrel, star in Galleon only requires 1 passthrough instead of 3 to activate, various vanilla bugs have been patched, K Rool fight progress is saved if you die or need to leave, small bananas are always visible even if you don't have a kong unlocked, wrinkly hints display faster, enemies in the Mad Maze Maul game are brighter so they are easier to see, the vanilla hidden Fungi dirt patch was raised to see it above the grass.
 * Addtional gameplay changes: Shorter boss fights, tag anywhere enabled, shop hints enabled (Cranky/Funky/Candy will hint at the type of item you are going to get before purchase and if you don't have enough coins), shops display which kong purchases what item, all kongs can check all hint doors without unlocking the specific kong, "warp to isles" added as a menu option, faster bananaport warps, auto key turn ins, start Helm in the blast-o-matic room, Troff n Scoff banana requirement is listed on Troff n Scoff portals, item rewards are hinted on long checks such as bosses, races, crowns and bonus barrels.
-* Hints: [Fixed Season 2 Hints](./All-About-Hints#season-2-hints), Monkeyport location is hinted when standing on the Isles Monkeyport pad after having enough GBs to enter level 7, Gorilla Gone location is hinted when standing on the Helm lobby Gorilla Gone pad, instrument locations are hinted when standing on the Helm blast-o-matic instrument pads, one of the simian slams is hinted by the announcer of the K Rool fight at the beginning of the Chunky phase.
+* Hints: [Fixed Season 2 Hints](./All-About-Hints#season-2-hints), Monkeyport location is hinted when standing on the Isles Monkeyport pad after having enough GBs to enter level 7, Gorilla Gone location is hinted when standing on the Helm lobby Gorilla Gone pad, instrument locations are hinted when standing on the Helm blast-o-matic instrument pads, the Helm rooms required are told to you by Snide, Cranky will tell you if Jetpac is "foolish" or not.
