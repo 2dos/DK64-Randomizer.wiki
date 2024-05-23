@@ -73,8 +73,8 @@ bKEGiRqzxNXnerKEDRAejpFjAIbiDLWIQXr5/ANnj4YTRzu6leyszOKbOrYvhTgfVA4IhkQlS2Nc+Eae
 * Activate Bananaports: Isles only. Isles bananaport pads are pre-activated.
 * B Lockers: random amounts, capped at 64 GBs for the Hideout Helm B Locker.
 * Troff N Scoff: random amounts, capped at 200.
-* Banana medal check requirement: 40 bananas.
-* Fairy Island (Rareware GB) check: 5 fairies.
+* Banana medal check requirement: 45 bananas.
+* Fairy Island (Rareware GB) check: 4 fairies.
 * K Rool phase length: 3 random.
 * Helm room length: 2 random.
 * Key settings: 8 keys required to unlock K Rool fight, always start with keys 1 and 3. Key 8 is locked in Helm.
