@@ -78,7 +78,7 @@ Limes (Krusha): 3 dmg
 
 ## Moves
 ### Baboon Blast
-The Baboon Blast courses across the game require Baboon Blast to enter. However, it's worth noting that the cannon barrels in DK's Helm Target minigame and in DK Phase of K. Rool do **NOT** require Baboon Blast
+The Baboon Blast courses across the game require Baboon Blast to enter. However, it's worth noting that the cannon barrels in DK's Helm Target minigame and in DK Phase of K. Rool are dependent on the "Balanced Phases" setting. If that setting is enabled, those cannon barrels DO require Baboon Blast.
 
 ### Orangstand Sprint
 Despite the name and the similarities to another move ("Orangstand"), usage of Orangstand Sprint does **NOT** require having regular Orangstand.
