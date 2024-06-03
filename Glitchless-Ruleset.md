@@ -70,3 +70,5 @@ This ruleset is based off the official glitchless speedrun ruleset for the vanil
 * Getting an item to go through a wall so you can collect it without the kong clipping through walls is **banned**
 * Using Chunky to grab the ledge which houses Lanky's wrinkly door in Factory Lobby to gain access to the upper floor of Factory lobby is **banned**. You are allowed to read Lanky's wrinkly door hint, as this is readable without clipping through the floor.
 * You are able to kill enemies in general through walls with shockwave. In some instances, like the Castle Lobby Kasplat based on the Kasplat's location, can drop the item close enough to the wall or even outside the enclosure where you can collect it without needing to open the Coconut gate to get it. This falls under the previous ruling where collecting items that clip outside their intended enclosed area is **banned**.
+* Carrying Chunky Kong-only carriable objects with other kongs other than Chunky (or Krusha only if Krusha replaced Chunky Kong) is **banned**.
+    * These objects include: Boulders, Cannonballs, Vases, Steel Kegs and the Apple.
