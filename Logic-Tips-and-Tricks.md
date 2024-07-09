@@ -44,7 +44,7 @@ This can include level 4's lobby in some circumstances.
 
 # Bosses
 - **(S3)** Dogadon 2 does NOT require Primate Punch. Standard B punches also damage him while you are Hunky Chunky.
-- **(S3)** If level order is important, bosses are placed in such a way as to guarantee they are beatable in logic with moves in or before their level. This means you can use boss placement to read the placement of specific items:
+- **(S3)** If level order is important, bosses are placed in such a way as to guarantee they are beatable *(but not necessarily reachable!)* in logic with moves in or before their level. This means you can use boss placement to read the placement of specific items:
   - Hunky Chunky is always placed in or before the level that Dogadon 2 appears.
   - Twirl is always placed in or before the level that Mad Jack appears (in non-hard bosses).
   - Barrels is always placed in or before the level of the first barrels-required boss.
