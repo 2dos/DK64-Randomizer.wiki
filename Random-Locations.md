@@ -4,7 +4,7 @@ The following links are links to a list of presets for random settings and the c
 
 <flex>
 
-<imgbtn img="https://i.imgur.com/kECS2Mx.png" href="./RandomSettingsEasy.html" text="Easy">[Easy](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/RandomSettingsEasy.MD)</imgbtn>
+<imgbtn img="https://i.imgur.com/q4BPnIT.png" href="./RandomSettingsEasy.html" text="Easy">[Easy](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/RandomSettingsEasy.MD)</imgbtn>
 
 <imgbtn img="https://i.imgur.com/fO770GY.png" href="./RandomSettingsStandard.html" text="Standard">[Standard](https://github.com/2dos/DK64-Randomizer/blob/dev/wiki/article_markdown/custom_locations/RandomSettingsStandard.MD)</imgbtn>
 
