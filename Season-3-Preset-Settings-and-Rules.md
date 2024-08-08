@@ -12,6 +12,12 @@ This page also covers general rules regarding seasonal presets
   * [Click here for a video example of the exact spots for stopping the timer.](https://www.youtube.com/watch?v=ShpwgLA4-rI)
 * Using the in-game cheats menu is banned
 * You must **NOT** have any streams open for a race that you are involved in. This includes your username being present in twitch chats of other racers or any official restream. Any infractions will be an immediate DQ from the race, as well as further investigation to preserve race integrity.
+* You MUST use the seed provided when doing a race or an async. A time for a seed does not count if you're not doing the right seed. Check your hash
+* In races and asyncs, discussion of the seed/helping players out/etc is strictly forbidden if a player has not completed or forfeited the seed. Raiding players still racing is fine, as long as it doesn't lead to the raider/chat members helping out the player.
+  * "Discussion" or "Help" is defined as:
+    * Talking about where unobtained items are.
+    * Talking about items in path to other items, regardless of whether the end item has been obtained or not. This kind of talk can help a racer figure out unsolved path hints to other items, or figure out mistakes if they've noted down something wrong
+    * Correcting incorrect assumptions
 
 # Glitchless Ruleset
 
