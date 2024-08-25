@@ -2,14 +2,10 @@ This article serves as documentation for a list of browser extensions which eith
 
 It's worth noting that the websites we operate do not have any advertisements or tracking. As such, any issues regarding adblockers is unrelated to their intended purpose.
 
-# Issue Keys
-- SG = Seed Generation
-- SL = Site Loading
-
 # Active Extension Issues
-- **Ruffle** [SG]
-- **McAfee WebAdvisor** [SL]
-- **AdBlocker Ultimate** [SG]
+- **Ruffle**: Seed Generation
+- **McAfee WebAdvisor**: Site Loading
+- **AdBlocker Ultimate**: Seed Generation
 
 # Prior Extension Issues
-- **Dashlane - Password Manager** [SG]
+- **Dashlane - Password Manager**: Seed Generation
