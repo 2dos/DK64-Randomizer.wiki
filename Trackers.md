@@ -15,7 +15,7 @@ A tracker based off of Gossip Stone Tracker that allows for keeping track of all
 <fa-icon class="fa-regular fa-file-lines fa-lg">| Instructions:</fa-icon>&nbsp;&nbsp;[Instructions](https://github.com/Brian0255/Track-O-Matic#track-o-matic)
 </flex>
 
-A tracker in the style of Kingdom Hearts II Randomizer trackers, but for Donkey Kong 64 Randomizer. It has support for alternate hint systems, such as Points and Vials that other trackers are not tailored to.
+An autotracker for Project64 and RMG that supports all playstyles of DK64R, such as using Spoiler Hints. Contains large sections for hint notetaking as well as showing what levels items have been obtained in.
 
 # Other Trackers
 
