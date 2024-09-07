@@ -6,7 +6,7 @@ The following wiki article serves as a list of all trackers which have been made
 <fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/jxjacob/GSTHD/releases/latest)
 </flex>
 
-A tracker based off of Gossip Stone Tracker that allows for keeping track of all hints and also supports autotracking for Project64, Bizhawk, and Rosalie's Mupen GUI
+A tracker based off of Gossip Stone Tracker that allows for keeping track of all hints and also supports autotracking for all platforms supported for DK64R
 
 ## Track-o-Matic
 
