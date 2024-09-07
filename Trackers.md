@@ -1,14 +1,23 @@
 The following wiki article serves as a list of all trackers which have been made by the community for DK64 Randomizer
 
-# Primary Trackers
-
-## Emotracker
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;JXJacob, 2dos
-<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/2dos/bananatracker/archive/refs/heads/master.zip)
-<fa-icon class="fa-regular fa-file-lines fa-lg">| Instructions:</fa-icon>&nbsp;&nbsp;[Instructions](https://github.com/2dos/bananatracker)
+# Autotrackers
+## GST
+<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;JXJacob
+<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/jxjacob/GSTHD/releases/latest)
 </flex>
 
-Basic Tracker which allows you to track what items you have obtained. Has multiple layouts for you to choose from based on your preference
+A tracker based off of Gossip Stone Tracker that allows for keeping track of all hints and also supports autotracking for Project64, Bizhawk, and Rosalie's Mupen GUI
+
+## Track-o-Matic
+
+<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;OnlySpaghettiCode
+<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/Brian0255/Track-O-Matic/releases)
+<fa-icon class="fa-regular fa-file-lines fa-lg">| Instructions:</fa-icon>&nbsp;&nbsp;[Instructions](https://github.com/Brian0255/Track-O-Matic#track-o-matic)
+</flex>
+
+A tracker in the style of Kingdom Hearts II Randomizer trackers, but for Donkey Kong 64 Randomizer. It has support for alternate hint systems, such as Points and Vials that other trackers are not tailored to.
+
+# Other Trackers
 
 ## Map Tracker
 <flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;ElectricFortune
@@ -18,20 +27,13 @@ Basic Tracker which allows you to track what items you have obtained. Has multip
 
 An EmoTracker pack for Donkey Kong 64 randomizer that allows you to keep track of checks on a map
 
-## Wrinky Hint Tracker + Autotracker
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;JXJacob
-<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/jxjacob/GSTHD/releases/latest)
+## Emotracker
+<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;JXJacob, 2dos
+<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/2dos/bananatracker/archive/refs/heads/master.zip)
+<fa-icon class="fa-regular fa-file-lines fa-lg">| Instructions:</fa-icon>&nbsp;&nbsp;[Instructions](https://github.com/2dos/bananatracker)
 </flex>
 
-A tracker based off of Gossip Stone Tracker that allows for keeping track of all hints and also supports autotracking for Project64, Bizhawk, and Rosalie's Mupen GUI
-
-## Spoiler Hints Tracker (Track-o-matic)
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;OnlySpaghettiCode
-<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/Brian0255/Track-O-Matic/releases)
-<fa-icon class="fa-regular fa-file-lines fa-lg">| Instructions:</fa-icon>&nbsp;&nbsp;[Instructions](https://github.com/Brian0255/Track-O-Matic#track-o-matic)
-</flex>
-
-A tracker in the style of Kingdom Hearts II Randomizer trackers, but for Donkey Kong 64 Randomizer. It has support for alternate hint systems, such as Points and Vials that other trackers are not tailored to.
+Basic Tracker which allows you to track what items you have obtained. Has multiple layouts for you to choose from based on your preference
 
 ## Lanky Tracker
 <flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;Wolfman2000
