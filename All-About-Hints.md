@@ -88,9 +88,9 @@ While Way of the Hoard hints are *always* unique from each other, there can be s
 `"An item in the Giant Mushroom Insides is on the path to Key 5."`  
 `"Forest Tiny Mushroom Barrel is on the Way of the Hoard"`  
 It is possible for these to both be referring to the same location, but you cannot be certain until you have full cleared the region. It could be that Key 5 is on Forest Donkey Mushroom Cannons while Gorilla Gone is in that bonus barrel.
-### Duplication Aversion
+### WotH Hint and Path Hint Overlaps
 Both Path hints and Way of the Hoard hints are aimed at specific locations. These two categories of hints are generated independently of each other with one exception. There is a mechanism which attempts to reduce the number of times a location is hinted.  
-Each hint is looking at a specific location. If a location is randomly chosen to be hinted but is already hinted elsewhere, it will reroll that choice up to two times attempting to find an unhinted location. If the last reroll is an already hinted location, tough luck.
+At a low level, each hint is looking at one specific location. If a location is randomly chosen to be hinted but is already hinted elsewhere (by a different type of hint), it will reroll that choice of location to two times attempting to find an unhinted location. If the last reroll is an already hinted location, tough luck - the location will end up hinted by two different types of hints (e.g. path hinted and WotH hinted, Kong Location hinted and WotH hinted).
 
 ## K. Rool Order Hints
 You may find these hints if your goal is K. Rool and you have fewer than 5 phases. In addition to these hints you may find on doors, you can find the K. Rool fight order on the wall in K. Rool's throne room in Helm. Because of this, you are not guaranteed to find one of these hints if your seed is expected to route through Helm (required Key 8 in Helm). 
