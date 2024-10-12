@@ -67,7 +67,7 @@ It's recommended that you visit [the discord](https://discord.dk64randomizer.com
 <ytvideo yt-id="gvPjUqf4ju4">[![Video Tutorial - Creating Custom Music](https://img.youtube.com/vi/gvPjUqf4ju4/0.jpg)](https://www.youtube.com/watch?v=gvPjUqf4ju4)</ytvideo>
 
 ## Acquiring the DK64 Soundfont
-1. Open `N64 SoundBank Tool` (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/tree/master)
+1. Open `N64 SoundBank Tool` (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/releases/latest)
 2. Select `Donkey Kong 64 (U)` in the dropdown and load your DK64 US ROM
 3. Select "Write all DLS Soundfont Banks", and select a folder. It should write a file called `ExtractedSoundbank_00.dls` in there
 4. Visit the [online version of N64 Midi Tool](https://theballaam96.github.io/music_converter) and click `"Fix Soundfont"`.
