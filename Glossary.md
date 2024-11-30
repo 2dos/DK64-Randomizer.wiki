@@ -11,6 +11,8 @@ This guide goes through the definition of a few terms that pertain to DK64 Rando
 | **Casino** | An item that is required to beat the seed that is not hinted in any capacity through the various hint methods. |
 | **Cave Game** | An informal term used to describe Donkey Kong 64, referring to the game's many glitches, quirky mechanics and ease of ability to accidentally clip through a wall. |
 | **CB** | Abbreviation of "Colored Banana". |
+| **CoL** | Abbreviation of "Check of Legends". |
+| **CoL 2** | Alternative name to "Lobby Check of Legends". |
 | **Check of Legends** | The item that spawns on the top floor of the Giant Mushroom, which requires each kong's gun switch to be activated in order to spawn the cannons. |
 | **KEVIN** | Abbreviation of "Keiper's Extraordinary Very Interesting Nice (Settings)", which is a preset which uses spoiler hints to denote how many items are in certain levels through special trackers. Also used as the name for Diddy's Kasplat in Galleon near the Lighthouse. |
 | **Know Mode** | The restream, through knowledge gained by watching the two players featured on the restream, knows the location of every unique item required to beat the seed. |
