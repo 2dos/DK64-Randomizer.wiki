@@ -102,6 +102,7 @@ Without changing any settings, the in-game lag you will experience will be close
 3. Set the counter factor to 1. This will bring the experienced lag to be in line with PJ64.
 
 If you are running this via Steamdeck, this setting will be located under the Quick menu option:
+
 ![image](https://github.com/2dos/DK64-Randomizer/assets/18194547/66b5a459-5247-4b6f-a906-4e903f2895d5)
 
 ---
