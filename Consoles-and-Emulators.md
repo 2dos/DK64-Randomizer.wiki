@@ -23,6 +23,8 @@ Simply format your SD card then extract the contents of the downloaded folder to
 
 The 64drive has not been tested, but likely works.
 
+---
+
 ## Wii U VC
 
 The DK64 randomizer works via inject on Wii U VC. To do so, follow these instructions:
@@ -38,6 +40,8 @@ The DK64 randomizer works via inject on Wii U VC. To do so, follow these instruc
 | -------------- | ---------- |
 | US             | 5.5.6      |
 | Europe & Japan | 5.5.5      |
+
+---
 
 ## Project 64 3.0
 
@@ -69,13 +73,7 @@ Save Type=16kbit Eeprom
 Linking=Off
 ```
 
-## Bizhawk DK64 Edition
-
-**NOTE**: BizHawk tries to emulate the lag of the N64 and is more PC intensive. If this doesn't sound like something you'd be happy with using, use a different platform.
-
-[Bizhawk (DK64 Edition)](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-1.0) is a special build of Bizhawk specifically for DK64 randomizer. The game otherwise doesn't save on normal Bizhawk builds.
-
-In order to run BizHawk, you may need to install the [pre-requisites](https://github.com/TASEmulators/BizHawk-Prereqs/releases/tag/1.4).
+---
 
 ## Rosalie's Mupen GUI
 
@@ -105,6 +103,16 @@ Without changing any settings, the in-game lag you will experience will be close
 
 If you are running this via Steamdeck, this setting will be located under the Quick menu option:
 ![image](https://github.com/2dos/DK64-Randomizer/assets/18194547/66b5a459-5247-4b6f-a906-4e903f2895d5)
+
+---
+
+## Bizhawk DK64 Edition
+
+**NOTE**: BizHawk tries to emulate the lag of the N64 and is more PC intensive. If this doesn't sound like something you'd be happy with using, use a different platform.
+
+[Bizhawk (DK64 Edition)](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-1.0) is a special build of Bizhawk specifically for DK64 randomizer. The game otherwise doesn't save on normal Bizhawk builds.
+
+In order to run BizHawk, you may need to install the [pre-requisites](https://github.com/TASEmulators/BizHawk-Prereqs/releases/tag/1.4).
 
 # Do not use
 
