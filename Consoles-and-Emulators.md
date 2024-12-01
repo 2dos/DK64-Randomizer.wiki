@@ -109,7 +109,7 @@ If you are running this via Steamdeck, this setting will be located under the Qu
 
 ## Parallel Launcher
 
-[Parallel Launcher](https://parallel-launcher.ca/) is an emulator which, in the context of DK64 Randomizer, launches a fork of RetroArch. Unlike other emulators which are supported for DK64 Randomizer, this emulator is best used with the ParallelN64 Core. This offers a low level of lag similar to Project64, but without as much setup for each ROM as Rosalie's Mupen GUI, at the cost of some graphical issues.
+[Parallel Launcher](https://parallel-launcher.ca/) is an emulator launcher which, in the context of DK64 Randomizer, launches a fork of RetroArch, and allows for some settings that are not offered with vanilla RetroArch. Unlike other emulators which are supported for DK64 Randomizer, this emulator is best used with the ParallelN64 Core. This offers a low level of lag similar to Project64, but without as much setup for each ROM as Rosalie's Mupen GUI, at the cost of some graphical issues.
 
 ### Setup Notes
 
