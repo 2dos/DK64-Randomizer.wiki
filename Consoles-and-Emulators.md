@@ -106,14 +106,6 @@ Without changing any settings, the in-game lag you will experience will be close
 If you are running this via Steamdeck, this setting will be located under the Quick menu option:
 ![image](https://github.com/2dos/DK64-Randomizer/assets/18194547/66b5a459-5247-4b6f-a906-4e903f2895d5)
 
-## Simple64 (v2024.09.01 or prior)
-
-[Simple64](https://simple64.github.io/) is an emulator based on a heavily modified Mupen core. Simple64 aims for game accuracy, so will result in lag closer to what you would experience on the N64. Additionally, one mandatory adjustment needs to be made in order to play DK64R seeds:
-
-### Getting the Game to Save
-
-Unlike RMG, Simple64 doesn't have any settings to be able to change the save type of the game. As such, utilizing the [Advanced ROM Header](./Advanced-Homebrew-ROM-Header) is **MANDATORY** to get the game to save. All seeds you play which you want to play through Simple64 will need to have the Advanced ROM Header setting enabled.
-
 # Do not use
 
 ## Project 64 versions 0, 1 or 2
@@ -130,9 +122,9 @@ Retroarch cannot save DK64 save files and therefore is not recommended for use w
 
 Use the specific DK64 build of Bizhawk instead; you will not be able to save the game otherwise and will likely experience game-affecting graphical glitches.
 
-## Simple64 (v2024.11.1)
+## Simple64
 
-This version of Simple64 broke compatibility with DK64R. We're working with the S64 developers to try and remedy this issue.
+This emulator used to be supported, but is no longer supported as of DEC-01-2024 due to issues with the most recent stable build of the emulator with DK64 Randomizer that have not present in prior versions. We will revisit the revoking of support once the issues are resolved with their emulator.
 
 ## Anything Else Not Listed
 
