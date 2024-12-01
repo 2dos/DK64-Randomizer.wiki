@@ -118,7 +118,7 @@ Retroarch cannot save DK64 save files and therefore is not recommended for use w
 - The Mupen core has the usual ugly graphical spiking bugs that exist in basically every other Mupen-based emulator.
 - The ParaLLEI core does not have the graphical spiking bugs, but instead has various graphics that don't properly load when you are far away (objects are just black shapes) or simply dont load at all.
 
-## BizHawk
+## Vanilla BizHawk
 
 Use the specific DK64 build of Bizhawk instead; you will not be able to save the game otherwise and will likely experience game-affecting graphical glitches.
 
