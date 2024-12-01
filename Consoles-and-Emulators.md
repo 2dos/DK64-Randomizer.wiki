@@ -123,7 +123,7 @@ If you are running this via Steamdeck, this setting will be located under the Qu
 
 ## Bizhawk DK64 Edition
 
-<alertwarning>BizHawk tries to emulate the lag of the N64 and is more PC intensive. If this doesn't sound like something you'd be happy with using, use a different platform.</alertwarning>
+<alertwarning>**NOTE**: BizHawk tries to emulate the lag of the N64 and is more PC intensive. If this doesn't sound like something you'd be happy with using, use a different platform.</alertwarning>
 
 [Bizhawk (DK64 Edition)](https://github.com/theballaam96/BizHawk-dk64Edition/releases/tag/DK64-1.0) is a special build of Bizhawk specifically for DK64 randomizer. The game otherwise doesn't save on normal Bizhawk builds.
 
