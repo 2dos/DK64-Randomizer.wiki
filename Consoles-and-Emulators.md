@@ -190,11 +190,9 @@ In order to run BizHawk, you may need to install the [pre-requisites](https://gi
 
 Old versions of PJ64 have game breaking bugs such as random void outs and warping across the map. Please use 3.0 or above.
 
-## Retroarch
+## Retroarch (ParaLLEI N64 core)
 
-Retroarch cannot save DK64 save files and therefore is not recommended for use with DK64 randomizer. In addition, the cores have various issues with the way the game is rendered:
-- The Mupen core has the usual ugly graphical spiking bugs that exist in basically every other Mupen-based emulator.
-- The ParaLLEI core does not have the graphical spiking bugs, but instead has various graphics that don't properly load when you are far away (objects are just black shapes) or simply dont load at all.
+The ParaLLEI core does not have the graphical spiking bugs, but instead has various graphics that don't properly load when you are far away (objects are just black shapes) or simply dont load at all. In addition, the advanced ROM header is not supported and thus your game will not save.
 
 ## Vanilla BizHawk
 
