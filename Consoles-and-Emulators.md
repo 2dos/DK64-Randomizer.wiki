@@ -159,6 +159,10 @@ RetroArch has a unique menu interface which can make it difficult to find the ri
 5. Go back out to the "Quick Menu" then click "Close Content".
 6. In the "Main Menu", click "Restart" to restart the application to save the change.
 
+### Known Issues
+
+- RetroArch does not have a way to disable N64-style mipmapping. As such, textures such as the Kong's eyes, render as very blurry.
+
 ---
 
 ## Parallel Launcher
