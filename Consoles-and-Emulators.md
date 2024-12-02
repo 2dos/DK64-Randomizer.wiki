@@ -208,7 +208,7 @@ Anything listed under **Do Not Use** or anything else that isn't listed on this 
 
 # Mac Emulators
 
-**We do not currently support any emulators for MacOS**. However, we recognize that there are some users who are only able to play on Mac. As such, we would recommend [Ares Emulator](https://ares-emu.net/) for DK64 Randomizer gameplay.
+**RetroArch now works for DK64 Randomizer, but we need confirmation from Mac users that it works as expected before officially supporting RetroArch on Mac.**. [Ares Emulator](https://ares-emu.net/) was recommended in the past, but we do not officially support this emulator.
 
 # Troubleshooting
 
