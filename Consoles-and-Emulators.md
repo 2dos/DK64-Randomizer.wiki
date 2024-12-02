@@ -109,7 +109,7 @@ If you are running this via Steamdeck, this setting will be located under the Qu
 
 ## RetroArch (Mupen64Plus-Next core only)
 
-[RetroArch](https://www.retroarch.com/), is a multi-emulator GUI frontend which allows you to play DK64 Randomizer using the Mupen64Plus-Next core. (Do NOT use the ParaLLEI N64 core.) The Mupen64Plus-Next core was updated on July 19 2024 to allow the advanced ROM header to be used with RetroArch, which DK64 Randomizer uses to allow the game to save and set various other settings.
+[RetroArch](https://www.retroarch.com/), is a multi-emulator GUI frontend which allows you to play DK64 Randomizer using the Mupen64Plus-Next core. (Do NOT use the ParaLLEI N64 core.) The Mupen64Plus-Next core was updated on July 19 2024 to allow the advanced ROM header to be used with RetroArch, which DK64 Randomizer uses to allow the game to save and set various other settings. You will want to use RetroArch version 1.19.1 or later, and ensure you have the latest version of the Mupen64Plus-Next core.
 
 ### Getting the Game to Save
 
@@ -119,7 +119,7 @@ Utilize the [Advanced ROM Header](./Advanced-Homebrew-ROM-Header) on the DK64R w
 
 RetroArch has a unique menu interface which can make it difficult to find the right settings to make adjustments. Please read through all of the topics below to ensure everything is set up correctly. If done correctly, you will only need to make the following adjustments one time.
 
-**Install the Mupen64Plus-Next core**
+**Install / Reinstall the Mupen64Plus-Next core**
 
 1. Under the "Main Menu" tab, click "Load Core".
 2. Click "Download a Core".
