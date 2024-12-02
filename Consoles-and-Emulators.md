@@ -113,11 +113,11 @@ If you are running this via Steamdeck, this setting will be located under the Qu
 
 ### Getting the Game to Save
 
-Utilize the [Advanced ROM Header](./Advanced-Homebrew-ROM-Header) on the DK64R website. This has to be done for every seed you play. You do not need to change any RetroArch settings for this.
+Utilize the [Advanced ROM Header](./Advanced-Homebrew-ROM-Header) on the DK64R website. This has to be done for every seed you play on RetroArch.
 
 ### Setting Up RetroArch for DK64 Randomizer
 
-RetroArch has a unique menu interface which can make it difficult to find the right settings to make adjustments. Please read through all of the topics below to ensure everything is set up correctly. You will only need to make the following adjustments one time.
+RetroArch has a unique menu interface which can make it difficult to find the right settings to make adjustments. Please read through all of the topics below to ensure everything is set up correctly. If done correctly, you will only need to make the following adjustments one time.
 
 **Install the Mupen64Plus-Next core**
 
