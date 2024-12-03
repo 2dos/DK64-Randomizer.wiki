@@ -5,7 +5,7 @@ The advanced homebrew ROM Header allows DK64 Randomizer to work on some mupen-ba
 * Rosalie's Mupen GUI
 * RetroArch
 * Simple64
-* Mupen 64 FZ
+* Mupen64FZ
 
 **DO NOT** use the header if you are going to run on one of the following platforms:
 * Everdrive 64 Version 2.5
