@@ -6,7 +6,7 @@ It's worth noting that the websites we operate do not have any advertisements or
 - **Ruffle**: Seed Generation
 - **McAfee WebAdvisor**: Site Loading
 - **AdBlocker Ultimate**: Seed Generation
-- **PrivacyBadger**: Resets some settings, namely Plandomizer, back to their default state. Causing issues with seed generation
+- **PrivacyBadger**: Resets some settings, namely Plandomizer, back to their default state. Causing issues with seed generation and displaying images
 
 # Prior Extension Issues
 - **Dashlane - Password Manager**: Seed Generation
