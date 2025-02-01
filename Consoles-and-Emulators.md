@@ -6,7 +6,7 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 ### Everdrive
 
-The DK64 Randomizer is confirmed to work with any Everdrive version 2.5 and above. This includes 2.5, 3, X5 and X7. Just simply drop the ROM into its SD card and load it as normal. We recommend that any players looking to play on N64 purchase one of these (note that only the X5 and X7 are currently sold as new).
+DK64 Randomizer is confirmed to work with any Everdrive version 2.5 and above. This includes 2.5, 3, X5 and X7. Just simply drop the ROM into its SD card and load it as normal. We recommend that any players looking to play on N64 purchase one of these or a [Summercart](#Summercart).
 
 Everdrive versions lower than 2.49 (including the Everdrive plus spinoff) does work, but may have saving issues. 
 
@@ -18,6 +18,10 @@ Everdrive versions lower than 2.49 (including the Everdrive plus spinoff) does w
 | X5, X7         | [3.06](https://krikzz.com/pub/support/everdrive-64/x-series/OS/OS-V3.06.zip)      |
 
 Simply format your SD card then extract the contents of the downloaded folder to your SD card to install the OS.
+
+### Summercart
+
+DK64 Randomizer also works with Summercart. Similar to an Everdrive, put your DK64 Randomizer ROM on an SD card and put the SD card into the Summercart.
 
 ### 64drive
 
