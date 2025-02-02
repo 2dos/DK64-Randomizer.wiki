@@ -5,14 +5,44 @@ If you want to create your own cosmetic pack you need to adhere to the following
 
 Within a zip file, eg: Pack.zip
 ```
-bgm/
-    - file1.bin
-majoritems/
-    - file2.bin
-minoritems/
-    - file3.bin
-events/
-    - file4.bin
+│
+└───bgm
+│   │   bgmsong1.bin
+│   │   bgmsong2.candy
+│   │   ...
+│
+└───majoritems
+│   │   majsong1.bin
+│   │   majsong2.candy
+│   │   ...
+│
+└───minoritems
+│   │   minsong1.bin
+│   │   minsong2.candy
+│   │   ...
+│
+└───events
+│   │   eventsong1.bin
+│   │   eventsong2.candy
+│   │   ...
+│
+└───textures
+│   │
+│   └───tns_portal
+│   │   │   portal_image1.png
+│   │   │   portal_image2.png
+│   │   │   ...
+│   │
+│   └───transitions
+│   │   │   transition_image1.png
+│   │   │   transition_image2.png
+│   │   │   ...
+│   │
+│   └───paintings
+│   │   │   painting_image1.png
+│   │   │   painting_image2.png
+│   │   │   ...
+
 ```
 
 You can name the files whatever you want they just need to have been converted with the n64 midi tool and saved as a .bin file.
