@@ -5,6 +5,7 @@ If you want to create your own cosmetic pack you need to adhere to the following
 
 Within a zip file, eg: Pack.zip
 ```
+pack.zip
 │
 └───bgm
 │   │   bgmsong1.bin
