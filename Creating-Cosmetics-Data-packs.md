@@ -50,5 +50,5 @@ You can name the files whatever you want they just need to have been converted w
 Currently we just randomly select from the whole list of files and will eventually allow specific song placement.
 
 ## Subpages
-- [Music](Cosmetic-Data-Packs:-Music)
-- [Textures](Cosmetic-Data-Packs:-Textures)
+- [Music]("./Cosmetic-Data-Packs:-Music")
+- [Textures]("./Cosmetic-Data-Packs:-Textures")
