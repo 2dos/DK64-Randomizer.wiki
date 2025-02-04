@@ -1,41 +1,5 @@
 Cosmetic Data Packs can handle encoded forms of custom music. This article covers the formats of Custom Music along with some resources that might be useful.
 
-## candy File Formats
-
-`.candy` files are essentially renamed `.zip` files, which contain two files. `song.bin` which is the song binary file, and `data.json` which contains various pieces of information which are relevant for sorting.
-
-`data.json` has the following JSON structure:
-
-```
-{
-   "song":"Rusty Bucket Bay: Engine Room", // Song Name, as a string
-   "game":"Banjo-Kazooie", // Game name as a string
-   "group":"bgm", // Either "bgm", "events", "majoritems" or "minoritems"
-   "length":126.66375, // Length of the song in seconds, as a float
-   "logo":"Banjo-Kazooie.png", // Path to the image in your pack with the logo
-   "composer":"Grant Kirkhope", // List of composers who made the song, as a string, where each composer is delimited by a comma
-   "converter":"Ballaam", // List of converters who converted the song, as a string, where each converter is delimited by a comma
-   "tags":[
-      "Interiors",
-      "Gloomy"
-   ] // Array of strings, see "Accepted Tags" for more
-}
-```
-
-### Accepted tags
-
-The following strings are acceptable tags:
-- Exteriors
-- Interiors
-- Lobbies and Shops
-- Fights
-- Minigames
-- Spawning
-- Collection
-- Calm
-- Happy
-- Gloomy
-
 # Creating Custom music
 
 ## Video Tutorial
@@ -281,3 +245,39 @@ Music in DK64 is classed into 5 categories: BGM (Background Music), Major Items,
 - Unused High-Pitched Japes
 - Bonus Barrel Introduction
 - Game Over
+
+# candy File Formats
+
+`.candy` files are essentially renamed `.zip` files, which contain two files. `song.bin` which is the song binary file, and `data.json` which contains various pieces of information which are relevant for sorting.
+
+`data.json` has the following JSON structure:
+
+```
+{
+   "song":"Rusty Bucket Bay: Engine Room", // Song Name, as a string
+   "game":"Banjo-Kazooie", // Game name as a string
+   "group":"bgm", // Either "bgm", "events", "majoritems" or "minoritems"
+   "length":126.66375, // Length of the song in seconds, as a float
+   "logo":"Banjo-Kazooie.png", // Path to the image in your pack with the logo
+   "composer":"Grant Kirkhope", // List of composers who made the song, as a string, where each composer is delimited by a comma
+   "converter":"Ballaam", // List of converters who converted the song, as a string, where each converter is delimited by a comma
+   "tags":[
+      "Interiors",
+      "Gloomy"
+   ] // Array of strings, see "Accepted Tags" for more
+}
+```
+
+## Accepted tags
+
+The following strings are acceptable tags:
+- Exteriors
+- Interiors
+- Lobbies and Shops
+- Fights
+- Minigames
+- Spawning
+- Collection
+- Calm
+- Happy
+- Gloomy
