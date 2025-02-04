@@ -1,4 +1,3 @@
-# Cosmetic Data Packs: Music
 Cosmetic Data Packs can handle encoded forms of custom music. This article covers the formats of Custom Music along with some resources that might be useful.
 
 ## candy File Formats
