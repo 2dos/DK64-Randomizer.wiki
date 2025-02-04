@@ -1,3 +1,6 @@
+# Cosmetic Data Packs: Music
+Cosmetic Data Packs can handle encoded forms of custom music. This article covers the formats of Custom Music along with some resources that might be useful.
+
 ## candy File Formats
 
 `.candy` files are essentially renamed `.zip` files, which contain two files. `song.bin` which is the song binary file, and `data.json` which contains various pieces of information which are relevant for sorting.
