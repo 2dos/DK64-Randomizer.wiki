@@ -21,4 +21,4 @@ All T&S Portal images need to be placed in the `textures/tns_portal/` directory.
 
 Painting images can be of any size, but it is recommended that the images are at least 128px x 128px to work with the bigger paintings (namely those in the museum). All images that do not match the target painting size will be rescaled to that size. Any image that doesn't match the aspect ratio of the target painting will take a portion of your selected image that is the correct aspect ratio to ensure no undesirable axis stretching.
 
-All T&S Portal images need to be placed in the `textures/paintings/` directory.
+All painting images need to be placed in the `textures/paintings/` directory.
