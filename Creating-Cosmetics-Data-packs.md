@@ -48,3 +48,7 @@ pack.zip
 
 You can name the files whatever you want they just need to have been converted with the n64 midi tool and saved as a .bin file.
 Currently we just randomly select from the whole list of files and will eventually allow specific song placement.
+
+## Subpages
+- [Music](Cosmetic-Data-Packs:-Music)
+- [Textures](Cosmetic-Data-Packs:-Textures)
