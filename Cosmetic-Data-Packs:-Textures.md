@@ -1,5 +1,5 @@
 # Texture Formats
-This article covers the texture portion of creating cosmetic data packs. As outlined in the primary article, textures need to be placed in the textures directory in the cosmetic data pack
+This article covers the texture portion of creating cosmetic data packs. As outlined in the primary article, textures need to be placed in the textures directory in the cosmetic data pack. Textures are only supported in v4.0+ of the randomizer.
 
 ## Generic Practices
 - Only `.png` files work. All other image formats are not supported yet.
