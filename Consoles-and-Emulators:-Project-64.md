@@ -4,7 +4,7 @@ This article covers how to run DK64 Randomizer on project 64, a popular N64 emul
 
 [Project 64 3.0](https://www.pj64-emu.com/public-releases) introduced several changes that fixed several problems with DK64 emulation that older versions had. By default, Project 64 should detect that Donkey Kong 64 is the game being played when a DK64 Randomizer ROM is loaded. However, there are still adjustments that need to be made to make it fully playable with DK64 Randomizer.
 
-### Walkthrough Video
+## Walkthrough Video
 <ytvideo yt-id="vZUiiMGtKAQ">[![Video Tutorial - Project 64 Setup](https://img.youtube.com/vi/vZUiiMGtKAQ/0.jpg)](https://www.youtube.com/watch?v=vZUiiMGtKAQ)</ytvideo>
 
 1. Go to Options -> Configurations to access the settings menu.
