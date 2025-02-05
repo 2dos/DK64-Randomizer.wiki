@@ -13,11 +13,11 @@ The DK64 randomizer works via inject on Wii U VC. To do so, follow these instruc
 8. Click `Load Base` and select the DK64 Base
 9. Go to Config file and select the `.ini` file
 10. Select the install folder on your FAT32 SD Card. Your SD card will also need the following folders correctly set up:
-  - apps
-  - hax chi
-  - Nintendo
-  - saves
-  - wiiu
+    - apps
+    - hax chi
+    - Nintendo
+    - saves
+    - wiiu
 11. Put the SD card in the Wii U and install the randomizer rom via NUSspli Lite
 
 # Valid OS Versions
