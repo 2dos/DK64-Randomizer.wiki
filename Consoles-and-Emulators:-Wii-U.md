@@ -10,8 +10,8 @@ The DK64 randomizer works via inject on Wii U VC. To do so, follow these instruc
 5. Open [PhacoxsInjector](https://gbatemp.net/threads/release-phacoxs-injector-nes-snes-n64-gba-nds-for-wii-u.554521/)
 6. Click `Choose` and select your modified ROM that has been converted with any of the above methods
 7. Add the Wii U "Common Key" on the settings tab. We cannot provide this for you
-8. Click `Load Base` and select the DK64 Base
-9. Go to Config file and select the `.ini` file
+8. Click `Load Base` and select the [DK64 Base](https://cheapergamer.co.uk/wii-u-usb-helper-guide/).
+9. Go to Config file and select the `.ini` [file](https://phacoxcll.blogspot.com/2019/09/archivos-ini-de-la-consola-virtual-de.html).
 10. Select the install folder on your FAT32 SD Card. Your SD card will also need the following folders correctly set up:
     - apps
     - hax chi
