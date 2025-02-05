@@ -40,13 +40,13 @@ Project64 4.0 is currently in development and therefore unsupported for the most
 
 # Troubleshooting
 ## Jittery Camera
-> Make sure `Emulate frame buffer` is on in `Options > Graphics Settings > Frame buffer`
+Make sure `Emulate frame buffer` is on in `Options > Graphics Settings > Frame buffer`
 
 ## Getting a fatal error or some form of other error upon booting ROM
-> This is most likely a symptom of `Project64.rdb` being incorrectly set up. I would advise re-performing those steps, ensuring that you are overwriting the existing `Project64.rdb` file located in the config folder, and that your file is named **EXACTLY** `Project64.rdb`
+This is most likely a symptom of `Project64.rdb` being incorrectly set up. I would advise re-performing those steps, ensuring that you are overwriting the existing `Project64.rdb` file located in the config folder, and that your file is named **EXACTLY** `Project64.rdb`
 
 ## I'm getting an emulator setup error on the main menu
-> This is a symptom of an incorrectly set up emulator, generally `Project64.rdb` not being created correctly. See "Getting a fatal error or some form of other error upon booting ROM" above.
+This is a symptom of an incorrectly set up emulator, generally `Project64.rdb` not being created correctly. See "Getting a fatal error or some form of other error upon booting ROM" above.
 
 ## My kong's eyes are gone
-> Visit `Options > Graphics Settings > Emulation`, and then uncheck `Enable N64-style mip-mapping`
+Visit `Options > Graphics Settings > Emulation`, and then uncheck `Enable N64-style mip-mapping`
