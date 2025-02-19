@@ -92,7 +92,6 @@
 - Adjusted the Helm Key Lock to account for Helm not always being Level 8. Now the key will correspond to Helm's place in the level order. In non-complex Level order shuffle, this toggle also forces Key 8 to be in the eighth level.
 
 ## Quality of Life
-- Enabled the ability to not skip the start of the game. You will start outside DK's treehouse and should probably go talk to Cranky to see about those training barrels.
 - Added a Misc Setting: Remove Galleon Ship Timers, where the timers to enter both Galleon shipwrecks can be added/removed
 - Added a Misc Setting: Japes Bridge Permanently Extended, where the spiral ramp around the mountain spawned by the Peanut switch will stay extended indefinitely
 - Added toggle to have slain enemies in Battle Arenas reduce the time remaining in the Battle Arena
