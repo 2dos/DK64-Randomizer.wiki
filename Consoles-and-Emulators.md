@@ -18,7 +18,7 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 <imgbtn img="https://i.imgur.com/XcTa5Vz.png" href="./Consoles-and-Emulators:-Project-64" text="Project 64">[Project 64](./Consoles-and-Emulators:-Project-64)</imgbtn>
 
-<imgbtn img="https://i.imgur.com/UNOFQvP.png" href="./Consoles-and-Emulators:-Rosalies-Mupen-GUI" text="Rosalie's Mupen GUI">[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalie's-Mupen-GUI)</imgbtn>
+<imgbtn img="https://i.imgur.com/UNOFQvP.png" href="./Consoles-and-Emulators:-Rosalies-Mupen-GUI" text="Rosalie's Mupen GUI">[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalies-Mupen-GUI)</imgbtn>
 
 <imgbtn img="https://i.imgur.com/D34NtKx.png" href="./Consoles-and-Emulators:-Parallel-Launcher" text="Parallel Launcher">[Parallel Launcher](./Consoles-and-Emulators:-Parallel-Launcher)</imgbtn>
 
@@ -32,7 +32,7 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 <flex>
 
-<imgbtn img="https://i.imgur.com/UNOFQvP.png" href="./Consoles-and-Emulators:-Rosalies-Mupen-GUI" text="Rosalie's Mupen GUI">[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalie's-Mupen-GUI)</imgbtn>
+<imgbtn img="https://i.imgur.com/UNOFQvP.png" href="./Consoles-and-Emulators:-Rosalies-Mupen-GUI" text="Rosalie's Mupen GUI">[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalies-Mupen-GUI)</imgbtn>
 
 </flex>
 
@@ -40,6 +40,6 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 <flex>
 
-<imgbtn img="https://i.imgur.com/UNOFQvP.png" href="./Consoles-and-Emulators:-Rosalies-Mupen-GUI" text="Rosalie's Mupen GUI">[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalie's-Mupen-GUI)</imgbtn>
+<imgbtn img="https://i.imgur.com/UNOFQvP.png" href="./Consoles-and-Emulators:-Rosalies-Mupen-GUI" text="Rosalie's Mupen GUI">[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalies-Mupen-GUI)</imgbtn>
 
 </flex>
