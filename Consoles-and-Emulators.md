@@ -2,6 +2,8 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 # Supported
 
+[BizHawk DK64 Edition](./Consoles-and-Emulators:-BizHawk-DK64-Edition)
+
 ## N64
 
 ### Everdrive
