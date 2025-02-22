@@ -2,9 +2,25 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 # Supported
 
-[BizHawk DK64 Edition](./Consoles-and-Emulators:-BizHawk-DK64-Edition)
+## Consoles
 
-[Nintendo 64](./Consoles-and-Emulators:-N64)
+<flex>
+
+<imgbtn img="https://i.imgur.com/ZYoiP1F.png" href="./Consoles-and-Emulators:-N64" text="Nintendo 64">[Nintendo 64](./Consoles-and-Emulators:-N64)</imgbtn>
+
+<imgbtn img="https://i.imgur.com/LjmOF2E.png" href="./Consoles-and-Emulators:-Wii-U" text="Wii U">[Wii U](./Consoles-and-Emulators:-Wii-U)</imgbtn>
+
+</flex>
+
+## Windows
+
+## Linux
+
+## Steamdeck
+
+<flex>
+
+[BizHawk DK64 Edition](./Consoles-and-Emulators:-BizHawk-DK64-Edition)
 
 [Parallel Launcher](./Consoles-and-Emulators:-Parallel-Launcher)
 
@@ -13,5 +29,3 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 [RetroArch](./Consoles-and-Emulators:-RetroArch)
 
 [Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalie's-Mupen-GUI)
-
-[Wii U](./Consoles-and-Emulators:-Wii-U)
