@@ -14,18 +14,32 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 ## Windows
 
+<flex>
+
+<imgbtn img="https://i.imgur.com/XcTa5Vz.png" href="./Consoles-and-Emulators:-Project-64" text="Project 64">[Project 64](./Consoles-and-Emulators:-Project-64)</imgbtn>
+
+<imgbtn img="https://i.imgur.com/UNOFQvP.png" href="./Consoles-and-Emulators:-Rosalie's-Mupen-GUI" text="Rosalie's Mupen GUI">[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalie's-Mupen-GUI)</imgbtn>
+
+<imgbtn img="https://i.imgur.com/D34NtKx.png" href="./Consoles-and-Emulators:-Parallel-Launcher" text="Parallel Launcher">[Parallel Launcher](./Consoles-and-Emulators:-Parallel-Launcher)</imgbtn>
+
+<imgbtn img="https://i.imgur.com/nKI7Gpx.png" href="./Consoles-and-Emulators:-RetroArch" text="RetroArch">[RetroArch](./Consoles-and-Emulators:-RetroArch)</imgbtn>
+
+<imgbtn img="https://i.imgur.com/TSxp5D0.png" href="./Consoles-and-Emulators:-BizHawk-DK64-Edition" text="BizHawk DK64 Edition">[BizHawk DK64 Edition](./Consoles-and-Emulators:-BizHawk-DK64-Edition)</imgbtn>
+
+</flex>
+
 ## Linux
+
+<flex>
+
+<imgbtn img="https://i.imgur.com/UNOFQvP.png" href="./Consoles-and-Emulators:-Rosalie's-Mupen-GUI" text="Rosalie's Mupen GUI">[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalie's-Mupen-GUI)</imgbtn>
+
+</flex>
 
 ## Steamdeck
 
 <flex>
 
-[BizHawk DK64 Edition](./Consoles-and-Emulators:-BizHawk-DK64-Edition)
+<imgbtn img="https://i.imgur.com/UNOFQvP.png" href="./Consoles-and-Emulators:-Rosalie's-Mupen-GUI" text="Rosalie's Mupen GUI">[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalie's-Mupen-GUI)</imgbtn>
 
-[Parallel Launcher](./Consoles-and-Emulators:-Parallel-Launcher)
-
-[Project64](./Consoles-and-Emulators:-Project-64)
-
-[RetroArch](./Consoles-and-Emulators:-RetroArch)
-
-[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalie's-Mupen-GUI)
+</flex>
