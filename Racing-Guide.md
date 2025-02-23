@@ -3,12 +3,22 @@ This article covers the rules of participating in races on [racetime.gg](https:/
 # Steps to getting started to racing
 ## One-time preparations
 1. You need to first create an account on [racetime](https://racetime.gg/dk64r), and you need to connect your twitch account. Streaming is required to join in the raceroom, however you may always choose to async the race on your own.
-2. Go to  ⁠Channels & Roles channel that is located at the top of the [discord](https://discord.dk64randomizer.com) and react to add the roles you would like. Season 3 is for official tournaments and the weekly races. S3 racing is for pick up or friendly races that anyone may offer and join. This will allow you to be pinged when people are proposing a race
-3. Make sure you are familiar with the rules of the category you are racing, including the [glitchless ruleset](./Glitchless-Ruleset).
+2. Go to  ⁠Channels & Roles channel that is located at the top of the [discord](https://discord.dk64randomizer.com) and react to add the roles you would like. Season 3.5 is for official tournaments and the weekly races. S3.5 racing is for pick up or friendly races that anyone may offer and join. This will allow you to be pinged when people are proposing a race
+3. Make sure you are familiar with the rules of the category you are racing, including the [glitchless ruleset](./Glitchless-Ruleset).\
+
+## Streaming Setup
+1. As streaming is required, you may be curious as to how to get set up with streaming. We'd recommend utilizing [OBS](https://obsproject.com/). A video guide is listed below:
+
+<ytvideo yt-id="EygAwWRN_G0">[![How To Stream On Twitch With OBS](https://img.youtube.com/vi/EygAwWRN_G0/0.jpg)](https://www.youtube.com/watch?v=EygAwWRN_G0)</ytvideo>
+
+2. To have a timer on-screen for your stream, we'd recommend using [Livesplit](https://livesplit.org/).
 
 ## Race Day
 1. When someone proposes a race that you want to join, you will see them post a raceroom. Click the link, and then hit the join button.
-2. Racetime seeds will mostly be generated through the racetime bot, generally 15 minutes before the start of the race. The `Racecar` bot will post a link in the discord and update the information on the racetime to include the link to the seed. Once you visit the seed link, you can hit the button which says "Download Seed". **MAKE SURE IT SAYS "DOWNLOAD SEED" BEFORE CLICKING**.
+2. Racetime seeds will mostly be generated through the racetime bot, generally 15 minutes before the start of the race. The `Racecar` bot will post a link in the discord and update the information on the racetime to include the link to the seed. Once you visit the seed link, you can hit the button which says "Download Seed".
+
+<alertwarning>MAKE SURE IT SAYS "DOWNLOAD SEED" BEFORE CLICKING</alertwarning>
+
 3. Go live and make sure the hash matches what is posted in the channel, or in the raceroom title (if using the bot).
 4. When you have everything ready, and racetime detects you are live, you then hit the ready button.
 
