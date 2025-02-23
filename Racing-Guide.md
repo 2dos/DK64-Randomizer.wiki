@@ -4,7 +4,7 @@ This article covers the rules of participating in races on [racetime.gg](https:/
 ## One-time preparations
 1. You need to first create an account on [racetime](https://racetime.gg/dk64r), and you need to connect your twitch account. Streaming is required to join in the raceroom, however you may always choose to async the race on your own.
 2. Go to  ⁠Channels & Roles channel that is located at the top of the [discord](https://discord.dk64randomizer.com) and react to add the roles you would like. Season 3.5 is for official tournaments and the weekly races. S3.5 racing is for pick up or friendly races that anyone may offer and join. This will allow you to be pinged when people are proposing a race
-3. Make sure you are familiar with the rules of the category you are racing, including the [glitchless ruleset](./Glitchless-Ruleset).\
+3. Make sure you are familiar with the rules of the category you are racing, including the [glitchless ruleset](./Glitchless-Ruleset).
 
 ## Streaming Setup
 1. As streaming is required, you may be curious as to how to get set up with streaming. We'd recommend utilizing [OBS](https://obsproject.com/). A video guide is listed below:
