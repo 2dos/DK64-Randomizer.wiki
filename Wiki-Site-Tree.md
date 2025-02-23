@@ -44,6 +44,7 @@ console.log(txt.join("\n"));
 - Lesser known game knowledge
 - Logic Tips and Tricks
 - NSAK Racing Rules
+- Racing Guide
 - Random Helm Door Changes
 - Random Setting Info
 - Random Settings Distributions
@@ -75,6 +76,7 @@ Logic, Hints and Game Info
 - Distributions
 
 Racing and Sharing Seeds
+- Racing Guide
 - Season 3 Preset Settings and Rules
 - NSAK Racing Rules
 - Glitchless Ruleset
