@@ -12,7 +12,7 @@ for (el of els) {
 }
 console.log(txt.join("\n"));
 ```
-- To update the "New? Starting Here" menu, select entries from the article list. Titles should **not** be preceded by "- ", sub-categories should.
+- To update the "New? Starting Here" menu, select entries from the article list. Titles should **not** be preceded by "- ", sub-categories should. Each category should be separated by a line break.
 
 ## Article List
 - Advanced Homebrew ROM Header
@@ -63,6 +63,7 @@ Setting up DK64 Randomizer
 - Advanced Homebrew ROM Header
 - Trackers
 - Bad Browser Extensions
+
 Logic, Hints and Game Info
 - Logic Tips and Tricks
 - All About Hints
@@ -72,12 +73,14 @@ Logic, Hints and Game Info
 - Vanilla Item Locations
 - Custom Location Lists
 - Distributions
+
 Racing and Sharing Seeds
 - Season 3 Preset Settings and Rules
 - NSAK Racing Rules
 - Glitchless Ruleset
 - Async Races
 - Sharing a seed
+
 Custom Music and Cosmetics
 - Creating Cosmetics Data packs
 - Recommendations on Music Editors
