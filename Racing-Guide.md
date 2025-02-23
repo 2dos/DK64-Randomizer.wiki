@@ -18,9 +18,9 @@ This article covers the rules of participating in races on [racetime.gg](https:/
 2. Visit the generator page and tailor your cosmetics to your desires. This step should be done before clicking the seed link that'll be mentioned in the next step, as doing it after can cause the generator to produce the wrong seed.
 3. Racetime seeds will mostly be generated through the racetime bot, generally 15 minutes before the start of the race. The `Racecar` bot will post a link in the discord and update the information on the racetime to include the link to the seed. Once you visit the seed link, you can hit the button which says "Download Seed".
 
-<alertwarning>MAKE SURE IT SAYS "DOWNLOAD SEED" BEFORE CLICKING</alertwarning>
+<alertwarning>Make sure the button says "Download Seed" before clicking.</alertwarning>
 
-4. Go live and make sure the hash matches what is posted in the channel, or in the raceroom title (if using the bot).
+4. Go live and make sure the seed hash matches what is posted in the channel, or in the raceroom title (if using the bot).
 5. When you have everything ready, and racetime detects you are live, you then hit the ready button.
 
 ## The Race
