@@ -1,4 +1,4 @@
-Do NOT edit this page to change formatting. Only update this page if you're adding or removing an article. This controls the native copy of the wiki
+Do NOT edit this page to change formatting. Only update this page if you're adding or removing an article. This controls the native copy of the wiki. Unfortunately this has been spawned from GitHub not offering the ability to read the list of wiki articles from their API.
 
 # Updating this page
 - To update the article list, go to the [GH Wiki home](https://github.com/2dos/DK64-Randomizer/wiki), expand the pages dropdown and then click "show x more pages" button to ensure all pages are populated on the list. Then open the google chrome console, run the following JS command and paste the results into the article list section:
