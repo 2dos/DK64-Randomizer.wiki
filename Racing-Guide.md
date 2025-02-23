@@ -21,6 +21,6 @@ This article covers the rules of participating in races on [racetime.gg](https:/
 ## Post-race etiquette
 1. If you want to discuss the race, go to ⁠`race-spoilers` channel, and find the race you just completed! Each race has their own post, and you can add your comments to the race post!
 
-> Whilst you're allowed to post about the race elsewhere in the context of bug reports, please ensure that any information that's about the seed in particular is put into spoiler tags by surrounding the message in double pipe characters: `||text||`.
+<alertinfo>Whilst you're allowed to post about the race elsewhere in the context of bug reports, please ensure that any information that's about the seed in particular is put into spoiler tags by surrounding the message in double pipe characters: `||text||`.</alertinfo>
 
 2. If you have any questions, don't hesitate to ask, we are happy to answer questions.
