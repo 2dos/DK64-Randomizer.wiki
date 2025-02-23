@@ -252,7 +252,7 @@ If the location is not tied to a kong, it will instead state the type of locatio
 `"You would be better off looking for {item type} with in {level} for this"`  
 - Location types include Kasplats, dirt patches, fairies, battle arenas, melon crates, and hint doors.  
 ## Some
-- Monkeyport: Touching the Monkeyport pad at the back of Krem Isle while holding enough items to enter the B. Lockers of Levels 1-7 will give you a hint to its location. If Switchsanity has randomized this pad, you will receive a hint for that item instead.
+- Monkeyport: Touching the Monkeyport pad at the back of Krem Isle while holding enough items to enter the B. Lockers of any 7 levels (often, but not always, levels 1-7) will give you a hint to its location. If Switchsanity has randomized this pad, you will receive a hint for that item instead.
 - Gorilla Gone: Touching the Gorilla Gone pad in Helm Lobby while holding enough items to enter the Level 8 B. Locker will give you a hint to that move's location. If Switchsanity has randomized this pad, you will receive a hint for that item instead.
 - Slam: Entering the Chunky phase of K. Rool without the level of slam needed to beat the encounter will have the announcer tell you what levels you can find slam upgrades in. If two slams are in the same level, the level will only be listed once.  
 Note that K. Rool progress is saved. You can progress up to this phase, get the hint, get a slam, and return straight to Chunky phase.
