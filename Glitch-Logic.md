@@ -1,10 +1,8 @@
 Glitch Logic is a logic option which makes DK64 Randomizer expect you to perform glitches in order to beat your seed. This article will cover what each option entails
 
+For advanced platforming logic, visit [here](./Advanced-Platforming)
+
 **THIS PAGE IS WIP**
-
-# Advanced Platforming
-
-Memes
 
 # B Locker Skips
 
