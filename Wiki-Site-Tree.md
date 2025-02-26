@@ -16,6 +16,7 @@ console.log(txt.join("\n"));
 
 ## Article List
 - Advanced Homebrew ROM Header
+- Advanced Platforming
 - All About Hints
 - Async Races
 - Bad Browser Extensions
