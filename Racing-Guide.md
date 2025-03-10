@@ -21,6 +21,7 @@ This article covers the rules of participating in races on [racetime.gg](https:/
 <alertwarning>Make sure the button says "Download Seed" before clicking.</alertwarning>
 
 4. Go live and make sure the seed hash matches what is posted in the channel, or in the raceroom title (if using the bot).
+5. If the seed is password protected, keep an eye on the raceroom and/or discord for the race moderator to post the password. Passwords are generally only utilized for tournament play. For more information, see [Seed Password Protection](./Seed-Password-Protection).
 5. When you have everything ready, and racetime detects you are live, you then hit the ready button.
 
 ## The Race
