@@ -51,6 +51,7 @@ console.log(txt.join("\n"));
 - Random Settings Distributions
 - Recommendations on Music Editors
 - Season 3 Preset Settings and Rules
+- Seed Password Protection
 - Sharing a seed
 - Switchsanity Switches
 - Trackers
