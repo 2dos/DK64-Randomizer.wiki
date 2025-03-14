@@ -29,11 +29,7 @@ Season 3 abides by the Glitchless Ruleset, which can be found [here](./Glitchles
 
 ---
 
-Anything not listed is turned off/left vanilla by default. For the entire detailed list of settings, apply the **Season 3 Race Settings** on the DK64 Randomizer website or import the following settings string:
-
-```
-bKEGiRqzxNXnerKEDRAejpFjAIbiDLWIQXr5/ANnj4YTRzu6leyszOKbOrYvhTgfVA4IhkQlS2Nc+EaePxGj12ly+IU5Ym04IUBR6QJE0Z4q+ApBbqevwJIBk0UJooZBdZLLBQF0AIMBOoCBwN2AYQCO4ECQV4AoUDPIGCwd6A4YEKENQHtkKRKitZyJTqZcklmi3gRwdItIuCn6KiLAImIoAr1rjkbtV/vsigcxYigDNZsyqMSRYAExgAExoADxwADx4ACyAACyIAByQAByYABygABqcuUOS4VOmEJIIvoE5IMMJUzG0xg4tC0rlgVocthoTiwVGAmDAjKY4p5FJkRqUAVQCXAwwpMJwhCAkKCw2lIisPEBEjLBMUFSQtFxgZJS4bHB0mLx8gISco
-```
+Anything not listed is turned off/left vanilla by default. For the entire detailed list of settings, apply the **Season 3 Race Settings** on the DK64 Randomizer website.
 
 * Item Randomizer enabled. The following items are shuffled amongst each other:
   * Shops
