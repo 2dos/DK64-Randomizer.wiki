@@ -1,16 +1,15 @@
-## Summary
 This is a summary of distributions with the random settings button, currently available on the [dev branch](https://dev.dk64randomizer.com).
 
-## Links
+# Links
 Jump to:
 - [Easy](#easy)
 - [Standard](#standard)
 - [Difficult](#difficult)
 - [Difficult (With QoL Shuffle)](#difficult-with-qol-shuffle)
 
-## Easy
+# Easy
 Back to top: [Click](#links)
-### Always On
+## Always On
 * Item Randomizer
 * Move Randomizer: Cross-Kong Purchases
 * Shuffle Kongs
@@ -39,7 +38,7 @@ Back to top: [Click](#links)
 * Troff N' Scoff Portal Numbers
 * Item Reward Previews
 
-### Always Off
+## Always Off
 * Dropsanity
 * Shuffle Dirt Patches
 * Shuffle Banana Fairies
@@ -62,7 +61,7 @@ Back to top: [Click](#links)
 * Hard Troff N' Scoff
 * Complex Level Progression
 
-### Randomizers
+## Randomizers
 * Random Starting Move Count: 4-10, usually close to 4
 * Shuffle Colored Bananas: 30%
 * Shuffle Banana Coins: 50%
@@ -92,7 +91,7 @@ Back to top: [Click](#links)
     * 20% Shuffle
     * 50% Start With
 
-* ### Overworld
+* ## Overworld
 * Auto-Complete Bonus Barrels: 50%
 * Open Lobbies: 90%
 * Open Levels: 75%
@@ -125,7 +124,7 @@ Back to top: [Click](#links)
     * 50% Easy
     * 30% Medium
 
-### Progression
+## Progression
 * Helm Has Max B. Locker Value: 15%
 * Max B. Locker Requirement: 30-70, usually close to 50
 * Max Troff N' Scoff Requirement: 100-300, usually close to 200
@@ -142,7 +141,7 @@ Back to top: [Click](#links)
     * 60% Opened
     * 20% Random
 
-### Quality of Life
+## Quality of Life
 * Helm Start Location:
     * 70% Skip Start
     * 30% Skip All
@@ -156,7 +155,7 @@ Back to top: [Click](#links)
     * 75% All
 * FPS Display: 50%
 
-### Item Randomizer
+## Item Randomizer
 * Shops: 95%
 * Golden Bananas: 95%
 * Battle Crowns: 70%
@@ -169,9 +168,9 @@ Back to top: [Click](#links)
 * Miscellaneous Items: 50%
 * Junk items: 50%
 
-## Standard
+# Standard
 Back to top: [Click](#links)
-### Always On
+## Always On
 * Item Randomizer
 * Shuffle Kongs
 * Logic: Glitchless Logic
@@ -194,12 +193,12 @@ Back to top: [Click](#links)
 * Troff N' Scoff Portal Numbers
 * Item Reward Previews
 
-### Always Off
+## Always Off
 * Helm Hurry Mode
 * Hard Mode
 * Irondonk
 
-### Randomizers
+## Randomizers
 * Dropsanity: 25%
 * Move Randomizer:
     * 30% Shuffle
@@ -247,7 +246,7 @@ Back to top: [Click](#links)
     * 30% In-Level
     * 20% Cross-Map (Coupled)
 
-### Overworld
+## Overworld
 * Auto-Complete Bonus Barrels: 30%
 * Open Lobbies: 60%
 * Open Levels: 75%
@@ -293,7 +292,7 @@ Back to top: [Click](#links)
     * 40% Medium
     * 20% Hard
 
-### Progression
+## Progression
 * Helm Has Max B. Locker Value: 15%
 * Max B. Locker Requirement: 40-100, usually close to 60
 * Max Troff N' Scoff Requirement: 150-400, usually close to 300
@@ -310,7 +309,7 @@ Back to top: [Click](#links)
     * 20% Opened
     * 60% Random
 
-### Quality of Life
+## Quality of Life
 * Enable Shop Hints: 90%
 * Kongless Hint Doors: 90%
 * Helm Start Location:
@@ -332,7 +331,7 @@ Back to top: [Click](#links)
     * 35% All
 * FPS Display: 50%
 
-### Item Randomizer
+## Item Randomizer
 * Shops: 95%
 * Golden Bananas: 95%
 * Tough Golden Bananas: 50%
@@ -349,9 +348,9 @@ Back to top: [Click](#links)
 * Junk items: 50%
 * Melon Crates: 50%
 
-## Difficult
+# Difficult
 Back to top: [Click](#links)
-### Always On
+## Always On
 * Item Randomizer
 * Shuffle Kongs
 * Random B. Locker Values
@@ -392,7 +391,7 @@ Back to top: [Click](#links)
 * Troff N' Scoff Portal Numbers
 * Item Reward Previews
 
-### Randomizers
+## Randomizers
 * Dropsanity: 60%
 * Move Randomizer: 
     * 30% Shuffle
@@ -445,7 +444,7 @@ Back to top: [Click](#links)
     * 10% Cross-Map (Coupled)
     * 10% Cross-Map (Decoupled)
 
-### Overworld
+## Overworld
 * Auto-Complete Bonus Barrels: 10%
 * Open Lobbies: 60%
 * Open Levels: 75%
@@ -501,7 +500,7 @@ Back to top: [Click](#links)
     * 50% Medium
     * 30% Hard
 
-### Progression
+## Progression
 * Helm Has Max B. Locker Value: 50%
 * Max B. Locker Requirement: 50-140, usually close to 80
 * Max Troff N' Scoff Requirement: 150-450, usually close to 300
@@ -516,7 +515,7 @@ Back to top: [Click](#links)
     * 30% Vanilla
     * 70% Random
 
-### Quality of Life
+## Quality of Life
 * Shorten Boss Fights: 80%
 * Enable Shop Hints: 50%
 * Kongless Hint Doors: 75%
@@ -538,7 +537,7 @@ Back to top: [Click](#links)
     * 35% All
 * FPS Display: 50%
 
-### Item Randomizer
+## Item Randomizer
 * Shops: 95%
 * Golden Bananas: 95%
 * Tough Golden Bananas: 95%
@@ -555,19 +554,19 @@ Back to top: [Click](#links)
 * Junk items: 70%
 * Melon Crates: 70%
 
-### Misc Changes
+## Misc Changes
 * Calm Caves: 50%
 * Remove Wrinkly Puzzles: 50%
 * Homing Balloons: 50%
 
-### Hard Mode
+## Hard Mode
 * Hard Bosses: 60%
 * Extra Hard Bosses: 25%
 * Hard Enemies: 60%
 * Water is Lava: 25%
 * Reduced Fall Damage Threshold: 50%
 
-### Helm Hurry
+## Helm Hurry
 * Starting Time: 15-30 minutes, usually close to 20
 * Banana Medals: gain 30-120 seconds, usually close to 60
 * Battle Crowns: gain 30-150 seconds, usually close to 90
@@ -584,9 +583,9 @@ Back to top: [Click](#links)
 * Pearls: gain 30-120 seconds, usually close to 50
 * Rainbow Coins: gain 5-30 seconds, usually close to 15
 
-## Difficult (With QoL Shuffle)
+# Difficult (With QoL Shuffle)
 Back to top: [Click](#links)
-### Always On
+## Always On
 * Item Randomizer
 * Shuffle Kongs
 * Random B. Locker Values
@@ -603,7 +602,7 @@ Back to top: [Click](#links)
 * Misc Changes: Vanilla Bug Fixes
 * Misc Changes: Global Instrument
 
-### Randomizers
+## Randomizers
 * Dropsanity: 60%
 * Move Randomizer: 
     * 30% Shuffle
@@ -656,7 +655,7 @@ Back to top: [Click](#links)
     * 10% Cross-Map (Coupled)
     * 10% Cross-Map (Decoupled)
 
-### Overworld
+## Overworld
 * Auto-Complete Bonus Barrels: 10%
 * Open Lobbies: 60%
 * Open Levels: 75%
@@ -712,7 +711,7 @@ Back to top: [Click](#links)
     * 50% Medium
     * 30% Hard
 
-### Progression
+## Progression
 * Helm Has Max B. Locker Value: 50%
 * Max B. Locker Requirement: 50-140, usually close to 80
 * Max Troff N' Scoff Requirement: 150-450, usually close to 300
@@ -727,7 +726,7 @@ Back to top: [Click](#links)
     * 30% Vanilla
     * 70% Random
 
-### Quality of Life
+## Quality of Life
 * Shorten Boss Fights: 80%
 * Enable Tag Anywhere: 90%
 * Enable Shop Hints: 50%
@@ -759,7 +758,7 @@ Back to top: [Click](#links)
 * Troff N' Scoff Portal Numbers: 50%
 * Item Reward Previews: 75%
 
-### Item Randomizer
+## Item Randomizer
 * Shops: 95%
 * Golden Bananas: 95%
 * Tough Golden Bananas: 95%
@@ -776,7 +775,7 @@ Back to top: [Click](#links)
 * Junk items: 70%
 * Melon Crates: 70%
 
-### Misc Changes
+## Misc Changes
 * Auto Dance Skip: 80%
 * Fast Boot: 75%
 * Calm Caves: 50%
@@ -797,14 +796,14 @@ Back to top: [Click](#links)
 * Raise Fungi Dirt Patch: 75%
 * Fast Pause Transitions: 90%
 
-### Hard Mode
+## Hard Mode
 * Hard Bosses: 60%
 * Extra Hard Bosses: 25%
 * Hard Enemies: 60%
 * Water is Lava: 25%
 * Reduced Fall Damage Threshold: 50%
 
-### Helm Hurry
+## Helm Hurry
 * Starting Time: 15-30 minutes, usually close to 20
 * Banana Medals: gain 30-120 seconds, usually close to 60
 * Battle Crowns: gain 30-150 seconds, usually close to 90
