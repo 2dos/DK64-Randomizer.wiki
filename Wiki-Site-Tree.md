@@ -55,7 +55,6 @@ console.log(txt.join("\n"));
 - Sharing a seed
 - Switchsanity Switches
 - Trackers
-- Upcoming Features
 - Using the Program and Patching Information
 - Vanilla CB Logical Move Requirements
 - Vanilla Item Locations
