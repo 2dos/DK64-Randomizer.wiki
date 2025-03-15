@@ -29,3 +29,8 @@ This changes various paintings across the game to be something else:
 Painting images can be of any size, but it is recommended that the images are at least 128px x 128px to work with the bigger paintings (namely those in the museum). All images that do not match the target painting size will be rescaled to that size. Any image that doesn't match the aspect ratio of the target painting will take a portion of your selected image that is the correct aspect ratio to ensure no undesirable axis stretching.
 
 All painting images need to be placed in the `textures/paintings/` directory.
+
+# Troubleshooting
+## My textures aren't being picked up by the game
+- Make sure they're in the correct directories in your pack
+- Make sure all images that you're putting in your pack are `PNG` files. If they're other formats (eg. `JPEG`/`WEBP`), then those will not be picked up by the system that is used to pull textures into the patcher
