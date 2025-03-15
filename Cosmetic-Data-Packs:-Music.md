@@ -281,3 +281,7 @@ The following strings are acceptable tags:
 - Calm
 - Happy
 - Gloomy
+
+# Troubleshooting
+## Music selection (Music Plando) file isn't working
+- Check the structure of your music pack. If, when you view the contents of the zip file, it contains a master pack directory, and then the bgm/events etc subdirectories, this might interfere with the music selections file. Make sure there is no `pack` master directory
