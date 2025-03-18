@@ -23,7 +23,7 @@ This ruleset is based off the official glitchless speedrun ruleset for the vanil
 
 # Banned
 
-* Entering a lobby without opening it ~~in K Lumsy~~ (**Keys get auto turned-in upon grabbing them under Season 2 settings.**)
+* Entering a lobby without opening it ~~in K Lumsy~~ (**Keys get auto turned-in upon grabbing them under Season 3.5 settings.**)
 * Entering a level without removing the B. Locker
 * Going Out of Bounds/Through Walls
 * Low Gravity Abuse Tricks (Moon Kicks, Moon Lanks)
@@ -42,7 +42,7 @@ This ruleset is based off the official glitchless speedrun ruleset for the vanil
 * Duplication in any form
 * Remote blueprint collection
 * Spawn Snags
-* Collecting objects not belonging to that specific kong (**Randomizer change clarification**: any kong can collect any collectable dropped by a Kasplat under Season 2 settings)
+* Collecting objects not belonging to that specific kong (**Randomizer change clarification**: any kong can collect any collectable dropped by a Kasplat under Season 3.5 settings)
 * No Clip
 * Feather Corruption
 * Skew Walking
