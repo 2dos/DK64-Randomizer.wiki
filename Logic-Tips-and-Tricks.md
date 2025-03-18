@@ -105,6 +105,7 @@ This can include level 4's lobby in some circumstances.
   - Rocketbarrel to fly straight to the top
   - All 5 guns to activate the cannons inside the Giant Mushroom to blast to the top
 - If you have Dusk on, beware of the Spider Boss! Because of Tag Anywhere not being in logic, you need a Kong's corresponding gun to defeat the boss. This leads to a major either/or situation specifically in Dusk where either `Feather + Mini` OR `Pineapple + Punch` will be enough to logically beat the Spider Boss.
+- If you die in the Spider Boss room, you will be placed in the back of the Mill outside the vanilla Spider Boss entrance. *This is not shuffled in LZR!*
 
 # Crystal Caves
 - **(S3.5)** There is a Strong Kong barrel added to the Donkey Igloo. Because of that barrel, this location now logically requires Strong Kong.
