@@ -75,6 +75,7 @@ This can include level 4's lobby in some circumstances.
 - The Guitar pad to open the back of Aztec logically requires both Climbing and one of either Rocketbarrel or Vines to reach it. Unlike the abilities needed to enter the level at all, this requirement is NOT assumed by the hints! See the All About Hints page for details on hint assumptions.
 - **(S3.5)** While you can tactically Chimpy Charge to charge onto the Gong Tower as it rises, the Aztec Diddy Ram Gongs location (and the subsequent Beetle Race) always logically requires Rocketbarrel in case you did not do so.
 - **(S3.5)** The most notorious piece of Tag Anywhere logic is the Tiny Temple. It is easy to access with any of the four guns, but each Kong logically requires their gun for anything they do inside the Tiny Temple. For example, Feather is always logically required for Aztec Tiny Klaptrap Room.
+- **(S3.5)** Candy's shop in Aztec does **not** require Vines to access. The quicksand gap is narrow enough near the Tiny Temple side for anyone to jump across.
 
 # Frantic Factory
 - **(S3.5)** Similar to the Diddy-freeing-Kong scenario (see Jungle Japes), the Chunky cage works the same way.
