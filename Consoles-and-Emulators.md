@@ -34,6 +34,8 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 <imgbtn img="https://i.imgur.com/UNOFQvP.png" href="./Consoles-and-Emulators:-Rosalies-Mupen-GUI" text="Rosalie's Mupen GUI">[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalies-Mupen-GUI)</imgbtn>
 
+<imgbtn img="https://i.imgur.com/nKI7Gpx.png" href="./Consoles-and-Emulators:-RetroArch" text="RetroArch">[RetroArch](./Consoles-and-Emulators:-RetroArch)</imgbtn>
+
 </flex>
 
 ## Steamdeck
