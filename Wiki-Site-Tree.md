@@ -18,6 +18,7 @@ console.log(txt.join("\n"));
 - Advanced Homebrew ROM Header
 - Advanced Platforming
 - All About Hints
+- Archipelago
 - Async Races
 - Bad Browser Extensions
 - Banana Coin Locations
@@ -26,6 +27,7 @@ console.log(txt.join("\n"));
 - Consoles and Emulators: N64
 - Consoles and Emulators: Parallel Launcher
 - Consoles and Emulators: Project 64
+- Consoles and Emulators: Project 64 4.0
 - Consoles and Emulators: RetroArch
 - Consoles and Emulators: Rosalies Mupen GUI
 - Consoles and Emulators: Wii U
@@ -65,6 +67,7 @@ Setting up DK64 Randomizer
 - Advanced Homebrew ROM Header
 - Trackers
 - Bad Browser Extensions
+- Archipelago
 
 Logic, Hints and Game Info
 - Logic Tips and Tricks
