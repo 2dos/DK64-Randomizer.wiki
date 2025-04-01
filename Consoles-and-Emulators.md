@@ -1,6 +1,6 @@
 The DK64 Randomizer is able to be played on many different consoles and emulators. We will list more emulators in here as we test them; both ones that are recommended and ones to avoid.
 
-# Supported
+# Regular DK64 Randomizer
 
 ## Consoles
 
@@ -43,5 +43,15 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 <flex>
 
 <imgbtn img="https://i.imgur.com/UNOFQvP.png" href="./Consoles-and-Emulators:-Rosalies-Mupen-GUI" text="Rosalie's Mupen GUI">[Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalies-Mupen-GUI)</imgbtn>
+
+</flex>
+
+# Archipelago & Crowd Control
+
+## Windows
+
+<flex>
+
+<imgbtn img="https://i.imgur.com/XcTa5Vz.png" href="./Consoles-and-Emulators:-Project-64-4.0" text="Project64 4.0">[Project64 4.0](Consoles-and-Emulators:-Project-64-4.0)</imgbtn>
 
 </flex>
