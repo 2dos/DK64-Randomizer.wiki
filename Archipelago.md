@@ -1,7 +1,7 @@
 Archipelago is a way to randomize several games together into one cohesive experience. The items from all games are placed into a pool and distributed out to all games in that session. This means you might find someone else's grenade eggs in a cage in DK64, and someone else might find the bean in Water Temple for your seed.
 
 # Requirements list
-- Project64 4.0
+- [Project64 4.0](./Consoles-and-Emulators:-Project-64-4.0)
 - Archipelago 0.6
 
 # Resources
