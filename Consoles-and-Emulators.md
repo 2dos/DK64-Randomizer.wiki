@@ -52,6 +52,6 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 <flex>
 
-<imgbtn img="https://i.imgur.com/XcTa5Vz.png" href="./Consoles-and-Emulators:-Project-64-4.0" text="Project64 4.0">[Project64 4.0](Consoles-and-Emulators:-Project-64-4.0)</imgbtn>
+<imgbtn img="https://i.imgur.com/XcTa5Vz.png" href="./Consoles-and-Emulators:-Project-64-4.0" text="Project64 4.0">[Project64 4.0](./Consoles-and-Emulators:-Project-64-4.0)</imgbtn>
 
 </flex>
