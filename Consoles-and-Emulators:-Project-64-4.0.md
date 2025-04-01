@@ -1,4 +1,4 @@
-<alertwarning>This emulator is only fully supported at this point in the context of Archipelago and Crowd Control. Whilst we're aiming to support it for the main randomizer, it is not quite at that stage yet.</alertwarning>
+<alertwarning>**NOTE**: This emulator is only fully supported at this point in the context of Archipelago and Crowd Control. Whilst we're aiming to support it for the main randomizer, it is not quite at that stage yet.</alertwarning>
 
 This article covers how to run the 4.0 version of Project64 for DK64 Randomizer, which is a popular N64 emulator for Windows.
 
