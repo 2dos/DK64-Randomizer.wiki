@@ -28,7 +28,9 @@ Archipelago is a way to randomize several games together into one cohesive exper
 3. Download the APworld file from https://dev.dk64randomizer.com/dk64.apworld.
 
 4. Using the AP launcher, hit "Install AP World" and point it to the dk64.apworld file you downloaded.
-   4a. NOTE: we HIGHLY suggest you run Archipelago as Administrator for the first time run of it, it helps automatically set up your Project 64 Installation.
+
+
+**NOTE**: We HIGHLY suggest you run Archipelago as Administrator for the first time run of it, it helps automatically set up your Project 64 Installation.
 
 ## Create a Config (.yaml) File
 
