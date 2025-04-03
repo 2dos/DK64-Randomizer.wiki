@@ -51,7 +51,7 @@ Run the ArchipelagoLauncher.exe from your Archipelago install and click `Generat
 3. Navigate to the Archipelago website and go to the Host Game page
 4. Click upload file and pass it the .zip created in your output folder
 5. Click the "Create New Room" link.
-6. Go to the [DK64 Randomizer](https://dk64randomizer.com) site and click on 'Generate from Patch File'. Load in your DK64 ROM and select your '.lanky' file. You can also select your cosmetics before clicking `Generate Seed`. Once you are ready, click on `Generate Seed`
+6. Go to the [DK64 Randomizer](https://dev.dk64randomizer.com) site and click on 'Generate from Patch File'. Load in your DK64 ROM and select your '.lanky' file. You can also select your cosmetics before clicking `Generate Seed`. Once you are ready, click on `Generate Seed`
    - The patch will be placed in the same folder as your patch file by default.
 7. Open the `DK64 Randomizer` client in the AP window
     - This will load `adapter.js` into your emulator folder on first time launch for ease of use
