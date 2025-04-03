@@ -46,7 +46,6 @@ Run the ArchipelagoLauncher.exe from your Archipelago install and click `Generat
 ## Generating a Seed and Setting up the Client
 
 1. After modifying your yaml, place it into your Archipelago/player folder
-   - Alternately, navigate to the [Player Settings](../player-settings) page, configure your options and click the "Generate Game" button.
 2. Open the Archipelago Launcher and click "Generate". This will create a zip file in Archipelago output
    - You will need to open this .zip to get your `.lanky` patch file
 3. Navigate to the Archipelago website and go to the Host Game page
