@@ -23,7 +23,7 @@ Archipelago is a way to randomize several games together into one cohesive exper
 
 1. Download and install the Archipelago Multiworld Suite from the link above, making sure to install the most recent version.
 
-2. Download and install the Project 64 4.0 Emulator from the link above, making sure to install the most recent version. Run the emulator at least once to make sure it is working.
+2. Download and install the Project 64 4.0 Emulator from the link above, making sure to install the specific version referenced. Run the emulator at least once to make sure it is working.
 
 3. Download the [APworld file](https://dev.dk64randomizer.com/dk64.apworld).
 
