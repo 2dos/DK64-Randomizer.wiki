@@ -58,3 +58,6 @@ The ParaLLEI core does not have the graphical spiking bugs, but instead has vari
 
 ## Steam Version
 The steam version of RetroArch is an older version of the software which does not properly support DK64 Randomizer
+
+## Nintendo Switch
+The version of RetroArch that's compatible with the Nintendo Switch is too old to have the necessary changes to support DK64 Randomizer.
