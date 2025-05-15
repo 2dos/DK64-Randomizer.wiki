@@ -52,4 +52,4 @@ This is a symptom of an incorrectly set up emulator, generally `Project64.rdb` n
 Visit `Options > Graphics Settings > Emulation`, and then uncheck `Enable N64-style mip-mapping`
 
 ## Severe lag whilst taking warps/talking to B. Lockers
-Visit `Options -> Graphical Settings -> Texture enhancement`, and then ensure Filter is set to `None` and Enhancement is set to `None`.
+Visit `Options > Graphical Settings > Texture enhancement`, and then ensure Filter is set to `None` and Enhancement is set to `None`.
