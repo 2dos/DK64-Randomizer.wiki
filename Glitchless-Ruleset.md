@@ -71,7 +71,7 @@ This ruleset is based off the official glitchless speedrun ruleset for the vanil
 * Accessing the Helm Lobby loading zone without using the Monkeyport pad to get there is **banned**.
     * For Switchsanity, you cannot enter Helm Lobby without using the pad that replaces the lower Monkeyport pad in Isles.
 * If Helm Lobby warps are NOT preactivated, clearing the Hideout Helm B Locker without using Chunky, Gorilla Gone and Vines is **banned**.
-    * For Switchsanity, you cannot enter Helm without Vines and using the pad that replaces the lower Gorilla Gone pad in Helm Lobby.
+    * For Switchsanity, if helm lobby warps are NOT pre-activated, you cannot enter Helm without Vines and using the pad that replaces the lower Gorilla Gone pad in Helm Lobby.
 
 ## Grabbing Items
 * Getting an item to go through a wall so you can collect it without the kong clipping through walls is **banned**
