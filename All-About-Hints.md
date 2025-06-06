@@ -35,8 +35,8 @@ The goal with path hints is to pare down to the bare essentials (within reason) 
     "Factory Dirt Patch (Dark Room)": "Key 7",
     "Isles Vines Training Barrel": "Shockwave",
     "Isles Dirt Patch (Under Caves Lobby)": "Bongos",
-    "Japes Diddy Medal": "Coconut",
-    "Castle Tiny Medal": "Homing Ammo",
+    "Japes Cranky Donkey": "Coconut",
+    "Castle Candy Tiny": "Homing Ammo",
     "Caves Donkey 5 Door Cabin": "Peanut",
     "Aztec Diddy 5 Door Temple": "Primate Punch"
 }
