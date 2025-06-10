@@ -219,8 +219,8 @@ The hints have a 50/50 chance to be either:
   - Eligible items that are on the Way of the Hoard
   - A slam if you have not received a slam hint from the above priority and you don't start with Slam 2
   - Eligible items that are not on the Way of the Hoard
-- This priority means that if a move is hinted, it is more likely to be required.
-- If a move is not hinted, it is NOT required unless your seed has so many required items that not everything could get a hint (this is rare unless you're actively trying to make a seed awful).
+
+This priority means that if a move is hinted, it is more likely to be required. If a move is not hinted, it is NOT required unless your seed has so many required items that not everything could get a hint (this is rare unless you're actively trying to make a seed awful).
 
 ## Item Hinting Hint Placement
 - Every hint door available will be taken by these item hinting hints.
