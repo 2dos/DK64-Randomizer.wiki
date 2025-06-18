@@ -25,8 +25,8 @@ This page also covers general rules regarding seasonal presets
 * For VODs, the following rules only apply if you're participating in a race:
   * VODs must not have significant outages
     * "Significant" depends on the context.
-      * In tournament play, any gaps in a VOD with more than a minute of downtime or you acquired a significant item during that downtime, you must have a local recording to fill in that gap.
-      * In non-tournament play, we're more forgiving of gaps in VODs. If your VOD is missing several minutes, or if you acquire a significant item during that downtime, you should have a local recording to fill in that gap.
+    * In tournament play, any gaps in a VOD with more than a minute of downtime or you acquired a significant item during that downtime, you must have a local recording to fill in that gap.
+    * In non-tournament play, we're more forgiving of gaps in VODs. If your VOD is missing several minutes, or if you acquire a significant item during that downtime, you should have a local recording to fill in that gap.
   * Your VOD must have an on-screen timer at all times from seed start to seed completion
 
 # Glitchless Ruleset
