@@ -40,7 +40,7 @@ Anything not listed is turned off/left vanilla by default. For the entire detail
     * Forest and Caves Baboon Blast Courses
     * All 4 Critter Obstacle Courses (Aztec Diddy Vulture, Galleon DK Seal, Forest Lanky Rabbit, Forest Diddy Owl)
     * Arcade Round 1 (note - this check has been moved to the Baboon Blast course. Arcade then starts at Round 2)
-    * Rareware Golden Banana (note - requires only 4 fairies instead of 20)
+    * Rareware Golden Banana (note - requires only 6 fairies instead of 20)
   * Blueprints
   * Keys
   * Banana Medals
@@ -52,7 +52,7 @@ Anything not listed is turned off/left vanilla by default. For the entire detail
   * Miscellaneous Items
   * Junk Items
 * Move Randomizer: Cross Kong Purchases. Kongs can purchase other kong's moves.
-* Training Barrels: Shuffled. Fairy camera/shockwave (treated as 1 move) plus 3 random starting moves are given at the start of every seed.
+* Training Barrels: Shuffled. Fairy camera plus 3 random starting moves are given at the start of every seed.
 * No shuffled custom locations.
 * Entrance randomizer: Level Order. Only the lobby entrance loading zones are shuffled. Hideout Helm is always level 8.
   * Switches inside each level will always match the level slot the levels gets randomized to: levels 1-4 will only require Simian Slam, 5-6 requires Super Simian Slam, 7 requires Super Duper Simian Slam
@@ -83,7 +83,7 @@ Anything not listed is turned off/left vanilla by default. For the entire detail
 * K Rool phase length: 3 random.
 * Helm room length: 2 random.
 * DK Portal Location Randomizer
-* Key settings: 8 keys required to unlock K Rool fight, always start with keys 1 and 3. Key 8 is locked in Helm.
+* Key settings: 8 keys required to unlock K Rool fight, always start with keys 2 and 6. Key 8 is locked in Helm.
 * Starting kongs: 2 random.
 * Helm door requirements: first one is opened, second one requires 64 Golden Bananas.
 * Balanced K. Rool Phases: DK's phase requires Baboon Blast and Chunky's phase only requires Simian Slam (green).
