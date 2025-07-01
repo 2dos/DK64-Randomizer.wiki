@@ -54,7 +54,8 @@ Run the ArchipelagoLauncher.exe from your Archipelago install and click `Generat
 6. Go to the [DK64 Randomizer](https://dev.dk64randomizer.com) site and click on 'Generate from Patch File'. Load in your DK64 ROM and select your '.lanky' file. You can also select your cosmetics before clicking `Generate Seed`. Once you are ready, click on `Generate Seed`
    - The patch will be placed in the same folder as your patch file by default.
 7. Open the `DK64 Randomizer` client in the AP window
-    - This will load `adapter.js` into your emulator folder on first time launch for ease of use
+    - This will load `ap_adapter.js` into your emulator folder on first time launch for ease of use
+    - If ap_adapter.js is not loaded, please make sure you launched Archipelago as an Admin and then launched the client. This will place the file there for you.
 8. Once you have loaded into the game, click the `Connect` button at the top of the DK64 Client. You are now connected and ready to play!
 
 ## Joining a MultiWorld Game
