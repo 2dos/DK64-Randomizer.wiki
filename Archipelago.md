@@ -3,7 +3,11 @@ Archipelago is a way to randomize several games together into one cohesive exper
 # Requirements list
 - [Project64 4.0](./Consoles-and-Emulators:-Project-64-4.0)
 - [Archipelago 0.6+](https://github.com/ArchipelagoMW/Archipelago/releases)
-- [The DK64R APWorld File](https://dev.dk64randomizer.com/dk64.apworld)
+
+- AP World Files
+    - [Dev Release Track](https://github.com/2dos/DK64-Randomizer-dev/releases)
+    - [Master Release Track](https://github.com/2dos/DK64-Randomizer-Release/releases)
+
 
 # Resources
 
