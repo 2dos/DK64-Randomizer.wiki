@@ -1,4 +1,4 @@
-Archipelago is a way to randomize several games together into one cohesive experience. The items from all games are placed into a pool and distributed out to all games in that session. This means you might find someone else's grenade eggs in a cage in DK64, and someone else might find the bean in Water Temple for your seed.
+Archipelago is a way to randomize several games together into one cohesive experience. The items from all games are placed into a pool and distributed out to all games in that session. This means you might find someone else's Grenade Eggs in a cage in DK64, and someone else might find the Bean in the Water Temple for your seed.
 
 # Requirements list
 - [Project64 4.0](./Consoles-and-Emulators:-Project-64-4.0)
@@ -9,11 +9,16 @@ Archipelago is a way to randomize several games together into one cohesive exper
     - [Master Release Track](https://github.com/2dos/DK64-Randomizer-Release/releases)
 
 
-# Resources
+# Supported Trackers
 
 ## Poptracker
 <flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;UmedMuzl
 <fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/AmedMusl/dk64pt)
+
+## Universal Tracker
+
+Download: [Link](https://github.com/FarisTheAncient/Archipelago/releases)
+
 </flex>
 
 # Tutorials
@@ -29,7 +34,9 @@ Archipelago is a way to randomize several games together into one cohesive exper
 
 2. Download and install the Project 64 4.0 Emulator from the link above, making sure to install the specific version referenced. Run the emulator at least once to make sure it is working.
 
-3. Download the [APworld file](https://dev.dk64randomizer.com/dk64.apworld).
+3. Download the APWorld file. You can select one of two tracks:
+   1. The [master release track](https://github.com/2dos/DK64-Randomizer-Release/releases) remains stable, but does not update actively during dev cycles. This is currently based on 4.0 of the standalone randomizer.
+   2. The [dev release track](https://github.com/2dos/DK64-Randomizer-dev/releases), which gets active updates, but may have stability issues sometimes. This is currently based on 5.0 of the standalone randomizer.
 
 4. Using the AP launcher, hit "Install AP World" and point it to the dk64.apworld file you downloaded.
 
@@ -49,14 +56,16 @@ Run the ArchipelagoLauncher.exe from your Archipelago install and click `Generat
 
 ## Generating a Seed and Setting up the Client
 
-1. After modifying your yaml, place it into your Archipelago/player folder
+1. After modifying your yaml, place it into your `Archipelago/Players` folder
 2. Open the Archipelago Launcher and click "Generate". This will create a zip file in Archipelago output
    - You will need to open this .zip to get your `.lanky` patch file
 3. Navigate to the Archipelago website and go to the Host Game page
 4. Click upload file and pass it the .zip created in your output folder
 5. Click the "Create New Room" link.
-6. Go to the [DK64 Randomizer](https://dev.dk64randomizer.com) site and click on 'Generate from Patch File'. Load in your DK64 ROM and select your '.lanky' file. You can also select your cosmetics before clicking `Generate Seed`. Once you are ready, click on `Generate Seed`
-   - The patch will be placed in the same folder as your patch file by default.
+6. Navigate to the correct site based on your apworld version. **If you do not select the correct site, you WILL get errors, either during patching or in the game.**
+   1. **Master release track:** Go to the [**REGULAR** DK64 Randomizer](https://dk64randomizer.com) site.
+   2. **Dev release track:** Go to the [**DEV** DK64 Randomizer](https://dev.dk64randomizer.com) site.
+7. Click on 'Generate from Patch File'. Load in your DK64 ROM and select your '.lanky' file. You can also select your cosmetics before clicking `Generate Seed`. Once you are ready, click on `Generate Seed`.
 7. Open the `DK64 Randomizer` client in the AP window
     - This will load `ap_adapter.js` into your emulator folder on first time launch for ease of use
     - If ap_adapter.js is not loaded, please make sure you launched Archipelago as an Admin and then launched the client. This will place the file there for you.
@@ -64,9 +73,11 @@ Run the ArchipelagoLauncher.exe from your Archipelago install and click `Generat
 
 ## Joining a MultiWorld Game
 
+**Make sure the version of the DK64 APWorld is the same for both you and the host.** You will run into issues if they don't match, especially if one of you is using a master release and one of you is using a dev release!
+
 ### Obtain your patch file and create your ROM
 
-When you join a multiworld game, you will be asked to provide your config file to whoever is hosting Once that is done, the host will provide you with either a link to download your patch file, or with a zip file containing everyone's patch files. Your patch file should have a `.lanky` extension.
+When you join a multiworld game, you will be asked to provide your config file to whoever is hosting. Once that is done, the host will provide you with either a link to download your patch file, or with a zip file containing everyone's patch files. Your patch file should have a `.lanky` extension.
 
 Put your patch file on your desktop or somewhere convenient. Open the DK64 Randomizer site as mentioned above, and Generate your seed.
 
@@ -75,6 +86,6 @@ Put your patch file on your desktop or somewhere convenient. Open the DK64 Rando
 1. When you launch the client, go to Project64 and run the `adapter.js` script in the emulator.
 2. In the server page, there will be a port number. Copy this port number into the top of your DK64 Client. 
    - The field should read `archipelago.gg:<port number>`
-3. Click the `Connect` button at the top of the LMClient. Once you have loaded into the game, the client should log that Project64 has been connected. you are now connected and ready to play!
+3. Click the `Connect` button at the top of the DK64Client. Once you have loaded into the game, the client should log that Project64 has been connected. you are now connected and ready to play!
 
-You will know everything is working when you see `Archipelago Connected` on the save file
+You will know everything is working when you see `Archipelago Connected` on the save file.
