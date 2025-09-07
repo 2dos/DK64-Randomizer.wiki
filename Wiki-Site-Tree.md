@@ -18,7 +18,8 @@ console.log(txt.join("\n"));
 - Advanced Homebrew ROM Header
 - Advanced Platforming
 - All About Hints
-- Archipelago
+- Archipelago Dev Setup Guide
+- Archipelago Master Setup Guide
 - Async Races
 - Bad Browser Extensions
 - Banana Coin Locations
