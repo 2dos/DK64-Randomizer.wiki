@@ -5,7 +5,6 @@ Archipelago is a way to randomize several games together into one cohesive exper
 - [Archipelago 0.6+](https://github.com/ArchipelagoMW/Archipelago/releases)
 
 - AP World Files
-    - [Dev Release Track](https://github.com/2dos/DK64-Randomizer-dev/releases)
     - [Master Release Track](https://github.com/2dos/DK64-Randomizer-Release/releases)
 
 
