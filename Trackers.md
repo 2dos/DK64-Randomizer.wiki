@@ -42,6 +42,13 @@ Basic Tracker which allows you to track what items you have obtained. Has multip
 
 Web-based tracker enabling you to track obtained items, region hints and checked locations.
 
+## Obsidian Tracker
+<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;Sirtucx
+<fa-icon class="fa-solid fa-link fa-lg">| Visit:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/Sirtucx/DK64-Obsidian-Tracker)
+</flex>
+
+Graph node tracker using the Obsidian platform to show paths.
+
 # Excel Based Trackers
 
 ## Kremling Kapture Tracker
