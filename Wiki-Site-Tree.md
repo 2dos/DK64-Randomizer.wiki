@@ -69,7 +69,7 @@ Setting up DK64 Randomizer
 - Advanced Homebrew ROM Header
 - Trackers
 - Bad Browser Extensions
-- Archipelago
+- Archipelago Master Setup Guide
 
 Logic, Hints and Game Info
 - Logic Tips and Tricks
