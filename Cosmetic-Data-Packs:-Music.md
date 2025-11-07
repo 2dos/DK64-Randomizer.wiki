@@ -25,7 +25,7 @@ It's recommended that you visit [the discord](https://discord.dk64randomizer.com
 ### Acquire other soundfonts
 
 1. Open N64 SoundBank Tool (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/tree/master)
-  - Be sure to download & install both the 2008 and 2013 C++ Redistributables as well
+1a. Be sure to download & install both the 2008 and 2013 C++ Redistributables as well
 2. Select the game of your choice in the dropdown and load the relevant ROM
 3. Select `"Write all DLS Soundfont Banks"`, and select a folder. It should write a file called `ExtractedSoundbank_00.dls` in there
 4. Go to this page and [download the installation package for Viena64](http://www.synthfont.com/Downloads.html)
