@@ -14,26 +14,27 @@ It's recommended that you visit [the discord](https://discord.dk64randomizer.com
 
 ## Acquiring the DK64 Soundfont
 1. Open `N64 SoundBank Tool` (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/releases/latest)
-2. Select `Donkey Kong 64 (U)` in the dropdown and load your DK64 US ROM
-3. Select "Write all DLS Soundfont Banks", and select a folder. It should write a file called `ExtractedSoundbank_00.dls` in there
-4. Visit the [online version of N64 Midi Tool](https://theballaam96.github.io/music_converter) and click `"Fix Soundfont"`.
-5. Load `ExtractedSoundbank_00.dls` as your DLS Soundfont
-6. Select either `DLS` or `SF2` as the output format. Different pieces of software will support either one or both of these, so feel free to download both the `DLS` version and the `SF2` version if you're unsure.
-7. Click `Download`.
-8. Happy Donkin'
+2. Be sure to download & install both the [2008](https://www.microsoft.com/en-us/download/details.aspx?id=26368) and [2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784) C++ Redistributables as well, if you haven't already
+3. Select `Donkey Kong 64 (U)` in the dropdown and load your DK64 US ROM
+4. Select "Write all DLS Soundfont Banks", and select a folder. It should write a file called `ExtractedSoundbank_00.dls` in there
+5. Visit the [online version of N64 Midi Tool](https://theballaam96.github.io/music_converter) and click `"Fix Soundfont"`.
+6. Load `ExtractedSoundbank_00.dls` as your DLS Soundfont
+7. Select either `DLS` or `SF2` as the output format. Different pieces of software will support either one or both of these, so feel free to download both the `DLS` version and the `SF2` version if you're unsure.
+8. Click `Download`.
+9. Happy Donkin'
 
 ### Acquire other soundfonts
 
 1. Open N64 SoundBank Tool (Note "Soundbank" not "Sound"), which can be found [here](https://github.com/jombo23/N64-Tools/tree/master)
-1a. Be sure to download & install both the 2008 and 2013 C++ Redistributables as well
-2. Select the game of your choice in the dropdown and load the relevant ROM
-3. Select `"Write all DLS Soundfont Banks"`, and select a folder. It should write a file called `ExtractedSoundbank_00.dls` in there
-4. Go to this page and [download the installation package for Viena64](http://www.synthfont.com/Downloads.html)
-5. Do all the installation setup. You will only need this program for the next 5-10 minutes.
-6. `File > Import Soundfonts > Click "Ok" > Files > Select the ExtractedSoundbank_00.dls file > Open`
-7. In the prompt that has popped up: `Select all in all Soundfonts > Ok`
-8. `File > Save as > Save as a .sf2 file`
-9. The SF2 file you just saved should now be the relevant soundfont you can work from. Feel free to uninstall Viena64 as you will no longer need it.
+2. Be sure to download & install both the [2008](https://www.microsoft.com/en-us/download/details.aspx?id=26368) and [2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784) C++ Redistributables as well, if you haven't already
+3. Select the game of your choice in the dropdown and load the relevant ROM
+4. Select `"Write all DLS Soundfont Banks"`, and select a folder. It should write a file called `ExtractedSoundbank_00.dls` in there
+5. Go to this page and [download the installation package for Viena64](http://www.synthfont.com/Downloads.html)
+6. Do all the installation setup. You will only need this program for the next 5-10 minutes.
+7. `File > Import Soundfonts > Click "Ok" > Files > Select the ExtractedSoundbank_00.dls file > Open`
+8. In the prompt that has popped up: `Select all in all Soundfonts > Ok`
+9. `File > Save as > Save as a .sf2 file`
+10. The SF2 file you just saved should now be the relevant soundfont you can work from. Feel free to uninstall Viena64 as you will no longer need it.
 
 ## Common Problems
 
