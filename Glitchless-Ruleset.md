@@ -70,7 +70,7 @@ This ruleset is based off the official glitchless speedrun ruleset for the vanil
     * **If you have the diving move**, animation quick dives (excl. gun dives) like orange dives, uncrouch dives or punch dives are allowed.
 
 ## Endgame Access
-* If not doing an LZR seed:
+* If **not** doing an LZR seed:
     * Accessing the Helm Lobby loading zone without using the Monkeyport pad to get there is **banned**.
         * For Switchsanity, you cannot enter Helm Lobby without using the pad that replaces the lower Monkeyport pad in Isles.
     * If Helm Lobby warps are NOT preactivated, clearing the Hideout Helm B Locker without using Chunky, Gorilla Gone and Vines is **banned**.
