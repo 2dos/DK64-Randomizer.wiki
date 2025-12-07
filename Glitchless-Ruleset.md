@@ -55,6 +55,7 @@ This ruleset is based off the official glitchless speedrun ruleset for the vanil
 * Taking fairy pictures through an object/wall/door/etc
     * We do know that fairies have a wonderful tendency to fly behind a wall at a moment's notice. If you are in a position where you're intending to capture it legally, and you accidentally capture it from behind a wall, it's acceptable.
 * Using transform barrels without their moves by entering them as they spawn. Example: [Link](https://www.youtube.com/watch?v=db2F5Aoxmao)
+* [Pausing or using a monkeyport pad 1501 times within a single map load, or sitting idle in a level for 4 hours to trigger a hidden warp to the level's lobby.]((https://tcrf.net/Donkey_Kong_64#Squawks_Hint_System)
 
 **Caveat to banned glitches: We know DK64 is incredibly buggy. Accidental glitches that save no or very minimal time will not invalidate a run.**
 
