@@ -46,7 +46,7 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 </flex>
 
-# Archipelago & Crowd Control
+# Crowd Control
 
 ## Windows
 
