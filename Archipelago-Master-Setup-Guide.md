@@ -15,7 +15,7 @@ Archipelago is a way to randomize several games together into one cohesive exper
 <fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/AmedMusl/dk64pt)
 </flex>
 
-## Universal Tracker
+## Integration with Universal Tracker
 <flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;GreenBean
 <fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/FarisTheAncient/Archipelago/releases)
 </flex>
