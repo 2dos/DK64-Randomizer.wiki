@@ -37,7 +37,7 @@ Basic Tracker which allows you to track what items you have obtained. Has multip
 
 ## Lanky Tracker
 <flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;Wolfman2000
-<fa-icon class="fa-solid fa-link fa-lg">| Visit:</fa-icon>&nbsp;&nbsp;[Link](https://wolfman2000.github.io/)
+<fa-icon class="fa-solid fa-link fa-lg">| Visit:</fa-icon>&nbsp;&nbsp;[Link](https://lonegraywolf2000.github.io/)
 </flex>
 
 Web-based tracker enabling you to track obtained items, region hints and checked locations.
@@ -49,6 +49,12 @@ Web-based tracker enabling you to track obtained items, region hints and checked
 
 Graph node tracker using the Obsidian platform to show paths.
 
+## Pancake Tracker
+<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;Wolfman2000
+<fa-icon class="fa-solid fa-link fa-lg">| Visit:</fa-icon>&nbsp;&nbsp;[Link](https://lonegraywolf2000.github.io/pancakes/)
+</flex>
+
+Web-based tracker for tracking entrances in Loading Zone Rando.
 
 # Excel Based Trackers
 
