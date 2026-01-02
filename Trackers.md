@@ -49,6 +49,7 @@ Web-based tracker enabling you to track obtained items, region hints and checked
 
 Graph node tracker using the Obsidian platform to show paths.
 
+
 # Excel Based Trackers
 
 ## Kremling Kapture Tracker
