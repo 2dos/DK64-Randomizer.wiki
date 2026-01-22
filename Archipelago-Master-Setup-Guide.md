@@ -1,4 +1,4 @@
-<alertdanger>**NOTE**: Master Branch Archipelago is no longer supported. Please follow the [dev guide](Archipelago-Dev-Setup-Guide) instead.</alertdanger>
+<alertwarning>**NOTE**: Master Branch Archipelago is no longer supported. Please follow the [dev guide](Archipelago-Dev-Setup-Guide) instead.</alertwarning>
 
 Archipelago is a way to randomize several games together into one cohesive experience. The items from all games are placed into a pool and distributed out to all games in that session. This means you might find someone else's Grenade Eggs in a cage in DK64, and someone else might find the Bean in the Water Temple for your seed.
 
