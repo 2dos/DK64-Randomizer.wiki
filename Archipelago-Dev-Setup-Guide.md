@@ -2,7 +2,6 @@ Archipelago is a way to randomize several games together into one cohesive exper
 
 # Requirements list
 - One of the following supported emulators:
-  - [Project64 4.0](./Consoles-and-Emulators:-Project-64-4.0)
   - [Project64 3.0](./Consoles-and-Emulators:-Project-64)
   - [Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalies-Mupen-GUI)
   - [Parallel Launch](./Consoles-and-Emulators:-Parallel-Launcher)
@@ -45,8 +44,6 @@ Archipelago is a way to randomize several games together into one cohesive exper
    2. The [dev release track](https://github.com/2dos/DK64-Randomizer-dev/releases), which gets active updates, but may have stability issues sometimes. This is currently based on 5.0 of the standalone randomizer.
 
 4. Using the AP launcher, hit "Install AP World" and point it to the dk64.apworld file you downloaded.
-
-**IMPORTANT: If you are running DK64 AP version <1.2.0, [Project64 4.0](./Consoles-and-Emulators:-Project-64-4.0) is needed to run the Archipelago**
 
 ## Create a Config (.yaml) File
 
