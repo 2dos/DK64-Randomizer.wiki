@@ -39,9 +39,8 @@ Archipelago is a way to randomize several games together into one cohesive exper
 
 2. Download and install one of the supported emulators from the requirements list above. Run the emulator at least once to make sure it is working.
 
-3. Download the APWorld file. You can select one of two tracks:
-   1. The [master release track](https://github.com/2dos/DK64-Randomizer-Release/releases) remains stable, but does not update actively during dev cycles. This is currently based on 4.0 of the standalone randomizer.
-   2. The [dev release track](https://github.com/2dos/DK64-Randomizer-dev/releases), which gets active updates, but may have stability issues sometimes. This is currently based on 5.0 of the standalone randomizer.
+3. Download the APWorld file:
+   - The [APWorld](https://github.com/2dos/DK64-Randomizer-dev/releases). This is currently based on 5.0 of the standalone randomizer.
 
 4. Using the AP launcher, hit "Install AP World" and point it to the dk64.apworld file you downloaded.
 
@@ -60,14 +59,13 @@ Run the ArchipelagoLauncher.exe from your Archipelago install and click `Generat
 
 1. After modifying your yaml, place it into your `Archipelago/Players` folder
 2. Open the Archipelago Launcher and click "Generate". This will create a zip file in Archipelago output
-   - You will need to open this .zip to get your `.lanky` patch file
+   - You will need to open this .zip to get your `.chunky` patch file
 3. Navigate to the Archipelago website and go to the Host Game page
 4. Click upload file and pass it the .zip created in your output folder
 5. Click the "Create New Room" link.
-6. Navigate to the correct site based on your apworld version. **If you do not select the correct site, you WILL get errors, either during patching or in the game.**
-   1. **Master release track:** Go to the [**REGULAR** DK64 Randomizer](https://dk64randomizer.com) site.
-   2. **Dev release track:** Go to the [**DEV** DK64 Randomizer](https://dev.dk64randomizer.com) site.
-7. Click on 'Generate from Patch File'. Load in your DK64 ROM and select your '.lanky' file. You can also select your cosmetics before clicking `Generate Seed`. Once you are ready, click on `Generate Seed`.
+6. Navigate to the dev site. **If you do not select the dev site, you WILL get errors, either during patching or in the game.**
+   - **Dev Site:** Go to the [**DEV** DK64 Randomizer](https://dev.dk64randomizer.com) site.
+7. Click on 'Generate from Patch File'. Load in your DK64 ROM and select your `.chunky` file. You can also select your cosmetics before clicking `Generate Seed`. Once you are ready, click on `Generate Seed`.
 8. Start your supported emulator and load the generated ROM.
 9. Open the `DK64 Randomizer` client in the AP window
    - The client will automatically detect and connect to your running emulator
@@ -75,11 +73,11 @@ Run the ArchipelagoLauncher.exe from your Archipelago install and click `Generat
 
 ## Joining a MultiWorld Game
 
-**Make sure the version of the DK64 APWorld is the same for both you and the host.** You will run into issues if they don't match, especially if one of you is using a master release and one of you is using a dev release!
+**Make sure the version of the DK64 APWorld is the same for both you and the host.** You will run into issues if they don't match!
 
 ### Obtain your patch file and create your ROM
 
-When you join a multiworld game, you will be asked to provide your config file to whoever is hosting. Once that is done, the host will provide you with either a link to download your patch file, or with a zip file containing everyone's patch files. Your patch file should have a `.lanky` extension.
+When you join a multiworld game, you will be asked to provide your config file to whoever is hosting. Once that is done, the host will provide you with either a link to download your patch file, or with a zip file containing everyone's patch files. Your patch file should have a `.chunky` extension.
 
 Put your patch file on your desktop or somewhere convenient. Open the DK64 Randomizer site as mentioned above, and Generate your seed.
 
