@@ -10,6 +10,8 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 <imgbtn img="https://i.imgur.com/LjmOF2E.png" href="./Consoles-and-Emulators:-Wii-U" text="Wii U">[Wii U](./Consoles-and-Emulators:-Wii-U)</imgbtn>
 
+<imgbtn img="https://i.imgur.com/TcDCeYY.png" href="./Consoles-and-Emulators:-Analogue3D" text="Analogue3D">[Analogue3D](./Consoles-and-Emulators:-Analogue3D)</imgbtn>
+
 </flex>
 
 ## Windows
