@@ -28,3 +28,14 @@ Versions other than the latest version of the Wii U OS have issues running DK64 
 | -------------- | ---------- |
 | US             | 5.5.6      |
 | Europe & Japan | 5.5.5      |
+
+# Troubleshooting
+
+## I'm getting a "your emulator setup is wrong" error on the main menu
+This is due to an error you made in the injection process. Make sure to include the `.ini` file
+
+## My injection failed
+This is due to an error you made in the injection process. Make sure to include the common key.
+
+## I'm getting a weirdly glitchy camera or frequent crashes
+This is due to an error you made in the injection process. Make sure to include the config file
