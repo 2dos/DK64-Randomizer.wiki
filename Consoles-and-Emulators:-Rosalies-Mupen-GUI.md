@@ -29,3 +29,9 @@ If you are running this via Steamdeck, this setting will be located under the Qu
 # Troubleshooting
 ## My kong's eyes are gone
 Go to `Settings > Graphics > Emulation`, then uncheck `Enable N64-style mip-mapping`
+
+## Archipelago isn't detecting RMG
+If you're on Linux, you need to be running the [AppImage version of RMG](https://github.com/Rosalie241/RMG/releases/download/v0.8.8/RMG-Portable-Linux64-v0.8.8.AppImage) as opposed to something installed via flatpak.
+
+## Getting a config_option_get error
+This seems to happen with RMG 0.8.9. Try 0.8.8 instead
