@@ -19,7 +19,6 @@ console.log(txt.join("\n"));
 - Advanced Platforming
 - All About Hints
 - Archipelago Dev Setup Guide
-- Archipelago Master Setup Guide
 - Async Races
 - Bad Browser Extensions
 - Banana Coin Locations
