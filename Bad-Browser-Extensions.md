@@ -9,5 +9,10 @@ It's worth noting that the websites we operate do not have any advertisements or
 - **AdBlock Plus**: Seed Generation
 - **PrivacyBadger**: Resets some settings, namely Plandomizer, back to their default state. Causing issues with seed generation and displaying images
 
+# Extensions that significantly slow site loading
+- **Dashlane - Password Manager**
+  - Dashlane scans the site for all of the input fields, which significantly slows down load.
+  - To remedy this, log into dashlane through the extension, then click `Autofill`, and then you should see an option to pause autofill for the website you're on. Click pause and you should notice a significant boost in performance.
+
 # Prior Extension Issues
 - **Dashlane - Password Manager**: Seed Generation
