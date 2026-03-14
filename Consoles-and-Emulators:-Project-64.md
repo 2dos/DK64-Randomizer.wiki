@@ -55,4 +55,4 @@ Visit `Options > Graphics Settings > Emulation`, and then uncheck `Enable N64-st
 Visit `Options > Graphical Settings > Texture enhancement`, and then ensure Filter is set to `None` and Enhancement is set to `None`.
 
 ## Reduced emulator performance
-Ensure that the PJ64 debugger is disabled, and that your emulation core is set to `Recompiler`
+Ensure that the PJ64 debugger is disabled, and that your emulation core is set to `Recompiler` (instead of `Interpreter`)
