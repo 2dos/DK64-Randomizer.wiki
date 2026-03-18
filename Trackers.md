@@ -1,89 +1,24 @@
 The following wiki article serves as a list of all trackers which have been made by the community for DK64 Randomizer
 
-# Autotrackers
-## GST
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;JXJacob
-<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/jxjacob/GSTHD/releases/latest)
-</flex>
+# Tracker Table
+Each tracker is best at something in particular. See the below table for what each tracker can and can't do.
+| Tracker Name                                                                                                               | Developers        | Docs                                                                                | Supported Operating Systems               | Can Autotrack | Can display played song | KEVIN Support | Has hint note-taking | Map Display | Item Graph Node Tracking | LZR Tracking | Kremling Kapture Tracking |
+|----------------------------------------------------------------------------------------------------------------------------|-------------------|-------------------------------------------------------------------------------------|-------------------------------------------|---------------|-------------------------|---------------|----------------------|-------------|--------------------------|--------------|---------------------------|
+| [GST](https://github.com/jxjacob/GSTHD/releases/latest)                                                                    | JXJacob           |                                                                                     | Windows                                   | Yes           | Yes                     | Yes           | Yes                  | No          | No                       | No           | No                        |
+| [Track-o-Matic](https://github.com/Brian0255/Track-O-Matic/releases)                                                       | OnlySpaghettiCode | [Instructions](https://github.com/Brian0255/Track-O-Matic#track-o-matic)            | Windows                                   | PJ64/RMG Only | PJ64/RMG Only           | Yes           | Yes                  | No          | No                       | No           | No                        |
+| [Map Tracker](https://github.com/Electric-Fortune/bananatracker/releases/)                                                 | ElectricFortune   | [Instructions](https://github.com/Electric-Fortune/bananatracker#map-tracker-usage) | Windows                                   | No            | No                      | No            | No                   | Yes         | No                       | No           | No                        |
+| [EmoTracker](https://github.com/2dos/bananatracker/archive/refs/heads/master.zip)                                          | JXJacob, 2dos     | [Instructions](https://github.com/2dos/bananatracker)                               | Windows                                   | No            | No                      | No            | No                   | No          | No                       | No           | No                        |
+| [Lanky Tracker](https://lonegraywolf2000.github.io/)                                                                       | Wolfman2000       |                                                                                     | All (Browser Based)                       | No            | No                      | No            | Yes                  | No          | No                       | No           | No                        |
+| [Obsidian Tracker](https://github.com/Sirtucx/DK64-Obsidian-Tracker)                                                       | Sirtucx           |                                                                                     | Windows 10/11, MacOS, Linux, iOS, Android | No            | No                      | No            | No                   | No          | Yes                      | No           | No                        |
+| [Pancake Tracker](https://lonegraywolf2000.github.io/pancakes/)                                                            | Wolfman2000       |                                                                                     | All (Browser Based)                       | No            | No                      | No            | No                   | No          | No                       | Yes          | No                        |
+| [Krossbones](https://github.com/theballaam96/Krossbones/archive/refs/heads/main.zip)                                       | Ballaam           |                                                                                     | All (Python Based)                        | Yes           | No                      | No            | No                   | No          | No                       | No           | No                        |
+| [Kremling Kapture Tracker](https://docs.google.com/spreadsheets/d/1nTZYi36dFaTB1XCgB7dJJffMsaKz-wOFmP5nDo8l3Uo/edit#gid=0) | Ballaam, Umed     |                                                                                     | All (Browser Based)                       | No            | No                      | No            | No                   | No          | No                       | No           | Yes                       |
+| [LZR Tracker](https://docs.google.com/spreadsheets/d/14jxaHbj4fIvNZPtOnT-L6Iyx7FCIXQwnadlmgUFtdU0/edit?usp=sharing)        | Mizuiro Fox       |                                                                                     | All (Browser Based)                       | No            | No                      | No            | No                   | No          | No                       | Yes          | No                        |
+| [Cave Logic](https://cavelogic.app/play/)                                                                                  | Sebulous          |                                                                                     | All (Browser Based)                       | No            | No                      | No            | No                   | No          | Yes                      | Yes          | No                        |
 
-A tracker based off of Gossip Stone Tracker that allows for keeping track of all hints and also supports autotracking for all platforms supported for DK64R
-
-## Track-o-Matic
-
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;OnlySpaghettiCode
-<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/Brian0255/Track-O-Matic/releases)
-<fa-icon class="fa-regular fa-file-lines fa-lg">| Instructions:</fa-icon>&nbsp;&nbsp;[Instructions](https://github.com/Brian0255/Track-O-Matic#track-o-matic)
-</flex>
-
-An autotracker for Project64 and RMG that supports all playstyles of DK64R, such as using Spoiler Hints. Contains large sections for hint notetaking as well as showing what levels items have been obtained in.
-
-# Other Trackers
-
-## Map Tracker
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;ElectricFortune
-<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/Electric-Fortune/bananatracker/releases/)
-<fa-icon class="fa-regular fa-file-lines fa-lg">| Instructions:</fa-icon>&nbsp;&nbsp;[Instructions](https://github.com/Electric-Fortune/bananatracker#map-tracker-usage)
-</flex>
-
-An EmoTracker pack for Donkey Kong 64 randomizer that allows you to keep track of checks on a map
-
-## Emotracker
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;JXJacob, 2dos
-<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/2dos/bananatracker/archive/refs/heads/master.zip)
-<fa-icon class="fa-regular fa-file-lines fa-lg">| Instructions:</fa-icon>&nbsp;&nbsp;[Instructions](https://github.com/2dos/bananatracker)
-</flex>
-
-Basic Tracker which allows you to track what items you have obtained. Has multiple layouts for you to choose from based on your preference
-
-## Lanky Tracker
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;Wolfman2000
-<fa-icon class="fa-solid fa-link fa-lg">| Visit:</fa-icon>&nbsp;&nbsp;[Link](https://lonegraywolf2000.github.io/)
-</flex>
-
-Web-based tracker enabling you to track obtained items, region hints and checked locations.
-
-## Obsidian Tracker
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;Sirtucx
-<fa-icon class="fa-solid fa-link fa-lg">| Visit:</fa-icon>&nbsp;&nbsp;[Link](https://github.com/Sirtucx/DK64-Obsidian-Tracker)
-</flex>
-
-Graph node tracker using the Obsidian platform to show paths.
-
-## Pancake Tracker
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;Wolfman2000
-<fa-icon class="fa-solid fa-link fa-lg">| Visit:</fa-icon>&nbsp;&nbsp;[Link](https://lonegraywolf2000.github.io/pancakes/)
-</flex>
-
-Web-based tracker for tracking entrances in Loading Zone Rando.
-
-# Excel Based Trackers
-
-## Kremling Kapture Tracker
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;Ballaam
-<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://docs.google.com/spreadsheets/d/1nTZYi36dFaTB1XCgB7dJJffMsaKz-wOFmP5nDo8l3Uo/edit#gid=0)
-</flex>
-
-Excel based tracker to keep track of enemy captures
-
-## Loading Zone Tracker
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;Mizuiro Fox
-<fa-icon class="fa-solid fa-download fa-lg">| Download:</fa-icon>&nbsp;&nbsp;[Link](https://docs.google.com/spreadsheets/d/14jxaHbj4fIvNZPtOnT-L6Iyx7FCIXQwnadlmgUFtdU0/edit?usp=sharing)
-</flex>
-
-Excel based tracker to keep track of every Loading Zone Entrances
-
-# Kevin Trackers
-
-Trackers used for the KEVIN Preset
-
-**Track-o-Matic**: [Made by OnlySpaghettiCode](https://github.com/Brian0255/Track-O-Matic/releases/latest)
-
-**GST**: [Made by JXJacob](https://github.com/jxjacob/GSTHD/releases/latest)
-
-# Other Misc Tools
-## Cave Logic
-<flex><fa-icon class="fa-solid fa-code fa-lg">Developers:</fa-icon>&nbsp;&nbsp;sebulous
-<fa-icon class="fa-solid fa-link fa-lg">| Visit:</fa-icon>&nbsp;&nbsp;[Link](https://cavelogic.app/play/)
-</flex>
-
-Web-based spoiler log and logic explorer, enabling a more visualized way to figure out the logical decisions to make within a seed post-playthrough.
+# Troubleshooting
+## Autotracker has been detected as a virus
+- All autotrackers featured on this article are from trusted developers who we trust are not packaging any malicious code with their trackers. Anti-virus programs, especially Windows Defender, tend to falsely flag them as Trojans due to them scanning the process memory of your emulator to track your game progress.
+- For Windows Defender:
+  - Go to `Virus & Threat Protection Settings > Exclusions > Add or remove exclusions`
+  - Then add the zip or exe of your autotracker to the Windows Defender exclusion list
