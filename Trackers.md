@@ -1,7 +1,7 @@
 The following wiki article serves as a list of all trackers which have been made by the community for DK64 Randomizer
 
 # Tracker Table
-Each tracker is best at something in particular. See the below table for what each tracker can and can't do.
+Each tracker is best at something in particular, and no "one" tracker will support absolutely everything. See the below table for what each tracker can and can't do.
 | Tracker Name                                                                                                               | Developers        | Docs                                                                                | Supported Operating Systems               | Can Autotrack | Can display played song | KEVIN Support | Has hint note-taking | Map Display | Item Graph Node Tracking | LZR Tracking | Kremling Kapture Tracking |
 |----------------------------------------------------------------------------------------------------------------------------|-------------------|-------------------------------------------------------------------------------------|-------------------------------------------|---------------|-------------------------|---------------|----------------------|-------------|--------------------------|--------------|---------------------------|
 | [GST](https://github.com/jxjacob/GSTHD/releases/latest)                                                                    | JXJacob           |                                                                                     | Windows                                   | Yes           | Yes                     | Yes           | Yes                  | No          | No                       | No           | No                        |
