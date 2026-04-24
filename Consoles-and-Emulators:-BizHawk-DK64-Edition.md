@@ -2,7 +2,7 @@
 
 # Pre-Requisites
 
-<alertdanger>BizHawk DK64 Edition is no longer fully supported anymore due to persistent issues with more recent versions of Windows.</alertdanger>
+<alertdanger>**WARNING**: BizHawk DK64 Edition is no longer fully supported anymore due to persistent issues with more recent versions of Windows.</alertdanger>
 
 In order to run BizHawk, you may need to install the [pre-requisites](https://github.com/TASEmulators/BizHawk-Prereqs/releases/tag/1.4). Other versions of the pre-requisites *may* work if you have newer versions of BizHawk installed, but it's not guaranteed.
 
