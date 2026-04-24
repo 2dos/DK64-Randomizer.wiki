@@ -26,8 +26,6 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 <imgbtn img="https://i.imgur.com/nKI7Gpx.png" href="./Consoles-and-Emulators:-RetroArch" text="RetroArch">[RetroArch](./Consoles-and-Emulators:-RetroArch)</imgbtn>
 
-<imgbtn img="https://i.imgur.com/TSxp5D0.png" href="./Consoles-and-Emulators:-BizHawk-DK64-Edition" text="BizHawk DK64 Edition">[BizHawk DK64 Edition](./Consoles-and-Emulators:-BizHawk-DK64-Edition)</imgbtn>
-
 </flex>
 
 ## Linux
