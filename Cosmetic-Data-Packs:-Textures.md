@@ -30,8 +30,6 @@ Painting images can be of any size, but it is recommended that the images are at
 
 All painting images need to be placed in the `textures/paintings/` directory.
 
-# Dev-Only Customizable Elements
-
 ## Arcade Sprites
 Most of the arcade sprite-set is customizable with DK64 Randomizer. The structure of arcade sprites are as follows
 ```
