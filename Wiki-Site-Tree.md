@@ -24,7 +24,9 @@ console.log(txt.join("\n"));
 - Banana Coin Locations
 - Consoles and Emulators
 - Consoles and Emulators: Analogue3D
+- Consoles and Emulators: Ares
 - Consoles and Emulators: BizHawk DK64 Edition
+- Consoles and Emulators: Gopher64
 - Consoles and Emulators: N64
 - Consoles and Emulators: Parallel Launcher
 - Consoles and Emulators: Project 64
