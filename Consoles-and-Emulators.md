@@ -26,6 +26,10 @@ The DK64 Randomizer is able to be played on many different consoles and emulator
 
 <imgbtn img="https://i.imgur.com/nKI7Gpx.png" href="./Consoles-and-Emulators:-RetroArch" text="RetroArch">[RetroArch](./Consoles-and-Emulators:-RetroArch)</imgbtn>
 
+<imgbtn img="https://www.emu-france.com/wp-content/uploads/2020/05/ares-large.png" href="./Consoles-and-Emulators:-Ares" text="Ares">[Ares](./Consoles-and-Emulators:-Ares)</imgbtn>
+
+<imgbtn img="https://imgproxy.flathub.org/insecure/dpr:1/f:avif/q:100/rs:fit:128:128/aHR0cHM6Ly9kbC5mbGF0aHViLm9yZy9tZWRpYS9pby9naXRodWIvZ29waGVyNjQuZ29waGVyNjQvNjdiYzc1ZmRkZmE4OGZhMmY5MzcyODA2OTE0MzFjMWEvaWNvbnMvMTI4eDEyOC9pby5naXRodWIuZ29waGVyNjQuZ29waGVyNjQucG5n" href="./Consoles-and-Emulators:-Gopher64" text="Gopher64">[Gopher64](./Consoles-and-Emulators:-Gopher64)</imgbtn>
+
 </flex>
 
 ## Linux
