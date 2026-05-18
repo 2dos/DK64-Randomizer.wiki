@@ -6,7 +6,8 @@ Archipelago is a way to randomize several games together into one cohesive exper
   - [Rosalie's Mupen GUI](./Consoles-and-Emulators:-Rosalies-Mupen-GUI)
   - [Parallel Launch](./Consoles-and-Emulators:-Parallel-Launcher)
   - [Retroarch](./Consoles-and-Emulators:-RetroArch)
-  - [Bizhawk (DK64 Specific Version)](./Consoles-and-Emulators:-BizHawk-DK64-Edition)
+  - [Ares](./Consoles-and-Emulators:-Ares)
+  - [Gopher64](./Consoles-and-Emulators:-Gopher64)
 - [Archipelago 0.6.5+](https://github.com/ArchipelagoMW/Archipelago/releases)
 
 **Note:** Retroarch and Rosalie's Mupen GUI are also supported on Linux.
