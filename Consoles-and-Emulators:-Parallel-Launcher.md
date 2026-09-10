@@ -2,7 +2,7 @@
 
 # Setup Notes
 
-- In the settings menu (which can be accessed with the hamburger menu on the top-right) in the `User Interface` sub-section, enable `Show advanced ROM options`. This is a 1-time change, and will not need to be performed on every ROM load.
+- At the bottom of the launcher window, click `Show Advanced Options`. This is a 1-time change, and will not need to be performed on every ROM load.
 - For each ROM you add, you will need to enable the `Force 16kB EEPROM` setting. This is the only way to get the game to save correctly with Parallel Launcher.
 - You will need to set the tab to be `ParallelN64` as opposed to `Mupen64plus-next`. Then set the Graphics Plugin to `GlideN64`.
 
